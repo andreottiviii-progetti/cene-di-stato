@@ -214,6 +214,8 @@ def breve_estero(m):
     if m.get('id') in BREVI_PER_ID:
         return BREVI_PER_ID[m['id']]
     o = m.get('ospite')
+    if speciale(m) == 'noospite':
+        return breve_senza_ospite(m)
     if not o:
         n = re.search(r"esempio n\. (\d+)", m.get('occasione') or '')
         if (m.get('occasione') or '').startswith('Menù-tipo'):
@@ -224,16 +226,50 @@ def breve_estero(m):
             return corta
     s = TRA_PARENTESI.sub('', o)
     s = ' '.join(re.split(r"[,:;]| - ", s)[0].split())
-    return re.sub(r'^Presidente (?=[A-Z])', '', s)
+    s = re.sub(r'^Presidente (?=[A-Z])', '', s)
+    # ospiti scritti in francese come "Nome Cognome Président de ...": resta il nome
+    x = re.match(r"^((?:M\.? |Mme |S\.E\. )?[A-ZÉ][\w'’.-]+(?: (?:[A-ZÉ][\w'’.-]+|de|van|von|bin|ben|al|el|da|di|du))+?) "
+                 r"(?:Président|Présidente|Premier [Mm]inistre|Chancelier|Chancelière|chancelier|Ministre|Secrétaire|Vice-Président|Chef|Prince héritier)\b", s)
+    if x:
+        s = re.sub(r"^(M\.? |Mme |S\.E\. )", '', x.group(1))
+    if len(s) > 64:      # etichette troppo lunghe: si tagliano all'ultima parola intera
+        s = s[:62].rsplit(' ', 1)[0] + '…'
+    return s
+
+
+OSPITI_ROTTI = ('Très',)          # ospiti letti male dal programma di raccolta: valgono come "non indicato"
+OCCASIONI_NUDE = ('Pranzo ufficiale', 'Cena ufficiale', 'Pranzo', 'Cena')   # senza ospite e senza altro: non si sa se era un pasto di Stato
+MESI_CORTI = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic']
+
+
+def fuori_dai_conti(m, sp):
+    """Le schede segnate non entrano nei conti dei riassunti; quelle senza ospite sì, ma solo se l'occasione
+    dice che era un pasto ufficiale preciso (un vertice, una visita, un anniversario)."""
+    if sp == 'noospite':
+        return (m.get('occasione') or '').strip() in OCCASIONI_NUDE
+    return bool(sp)
+
+
+def breve_senza_ospite(m):
+    """Etichetta per le schede senza ospite: luogo e data, per esempio 'Eliseo, 26 ott 1963'."""
+    l = re.split(r"[(,]", m.get('luogo') or m['paese'])[0].strip()
+    l = re.sub(r"^(Palazzo dell'|Palazzo di |Palazzo del |Castello di |Hôtel de |Palazzo )", '', l)
+    d = (m.get('data') or '').split('-')
+    quando = ('%d %s %s' % (int(d[2]), MESI_CORTI[int(d[1]) - 1], d[0])) if len(d) == 3 else ('%s %s' % (MESI_CORTI[int(d[1]) - 1], d[0]) if len(d) == 2 else (d[0] or 'senza data'))
+    return '%s, %s' % (l[0].upper() + l[1:], quando)
 
 
 def speciale(m):
     """Voci che restano nello schedario ma non sono cene di Stato del paese: vanno segnate sulla scheda
     e non entrano nei confronti tra paesi (decisione del committente, 2/12/2026).
-    'tipo' = menù-tipo senza data né ospite; 'nocena' = non è una cena di Stato; 'fuori' = cena offerta all'estero."""
+    'tipo' = menù-tipo senza data né ospite; 'nocena' = non è una cena di Stato; 'fuori' = cena offerta all'estero;
+    'noospite' = la fonte non dice chi era l'ospite (quarto giro: 75 menù dell'archivio dell'Eliseo; vale anche
+    per gli ospiti letti male, come 'Très')."""
     occ = m.get('occasione') or ''
     if occ.startswith('Menù-tipo'):
         return 'tipo'
+    if m.get('ospite_non_indicato') or (m.get('ospite') or '').strip() in OSPITI_ROTTI:
+        return 'noospite'
     if 'non è una cena di Stato' in occ:
         return 'nocena'
     if m['paese'] == 'Canada' and 'visita di Stato in Svezia' in occ:
@@ -330,7 +366,7 @@ def campo_pubblico(t, vuoto_se_resta=False):
         return t
     for a, b in SOSTITUZIONI:
         t = re.sub(a, b, t)
-    t = re.sub(r"\s*\(([^()]*)\)", lambda x: '' if (VIETATE.search(x.group(1)) or re.search(r"non lett|non letto|troncat|riassunt|ricerca", x.group(1))) else x.group(0), t)
+    t = re.sub(r"\s*\(([^()]*)\)", lambda x: '' if (VIETATE.search(x.group(1)) or re.search(r"non lett|non letto|troncat|riassunt|ricerca|dalla fonte|dedott", x.group(1))) else x.group(0), t)
     if VIETATE.search(t):
         if vuoto_se_resta:
             return None
@@ -391,6 +427,10 @@ def carica_mondo():
             scartate += 1      # né piatti né vini: restano in esteri_tutti.json, non entrano nella pagina
             continue
         note = nota_pubblica(m.get('note'))
+        sp = speciale(m)
+        breve = breve_estero(m)
+        if sp == 'noospite':
+            m['ospite'] = None
         for k in ('ospite', 'ospitante', 'occasione', 'luogo'):
             m[k] = campo_pubblico(m.get(k))
         m['piatti'] = [x for x in (campo_pubblico(x) for x in m['piatti']) if x]
@@ -403,17 +443,19 @@ def carica_mondo():
             v['nota'] = campo_pubblico(v.get('nota'), True)
             v['cb'] = TRA_PARENTESI.sub('', v['cantina']).strip() if v.get('cantina') else None
         x = {
-            'id': m['id'], 'paese': m['paese'], 'data': m['data'], 'breve': breve_estero(m),
+            'id': m['id'], 'paese': m['paese'], 'data': m['data'], 'breve': campo_pubblico(breve) or breve_senza_ospite(m),
             'ospitante': m['ospitante'], 'ospite': m['ospite'], 'op': paese_ospite(m),
             'cat': (m.get('categoria') or '').replace('_', ' ').replace('stato', 'Stato'),
             'occasione': m['occasione'], 'luogo': m['luogo'], 'piatti': m['piatti'], 'vini': m['vini'],
             'fonti': m['fonti'], 'tipo_fonte': m['tipo_fonte'], 'affidabilita': m['affidabilita'], 'note': note,
             'da_confermare': m['da_confermare'], 'sintesi': 'sintesi' in m['sigle'] and m['da_confermare'],
-            'oi': m['ospite_italiano'], 'vi': m['vino_italiano'], 'vuota': m['vuota'], 'sp': speciale(m), 'org': m.get('organismo'),
+            'oi': m['ospite_italiano'], 'vi': m['vino_italiano'], 'vuota': m['vuota'], 'sp': sp, 'fc': fuori_dai_conti(m, sp), 'org': m.get('organismo'),
             'ver': m.get('verifica'),
         }
         if m['paese'] == 'Italia':   # menù del Quirinale trovato nelle fonti estere (es. Saragat per Nixon, 1969)
-            x.update({'pres': re.sub(r"\s*\(.*", '', m['ospitante'] or '').split()[-1], 'ev': 'quirinale', 'op': None, 'oi': False, 'vi': False})
+            del_presidente = 'presidente della Repubblica' in (m['ospitante'] or '')
+            x.update({'pres': re.sub(r"\s*\(.*", '', m['ospitante'] or '').split()[-1] if del_presidente else None,
+                      'ev': 'quirinale' if del_presidente else 'altri', 'op': None, 'oi': False, 'vi': False})
             italia_estere.append(x)
         else:
             tutte.append(x)
@@ -423,14 +465,15 @@ def carica_mondo():
     tutte = italiane + tutte[n_it:]
     for m in tutte:
         leggi_piatti(m)
-    print('schede segnate e fuori dai confronti:', ', '.join('%s (%s)' % (m['id'], m['sp']) for m in tutte if m.get('sp')))
+    segni = collections.Counter(m['sp'] for m in tutte if m.get('sp'))
+    print('schede segnate:', dict(segni), '- fuori dai conti dei riassunti:', sum(1 for m in tutte if m.get('fc')))
     print('schedario mondo: %d schede (%d Italia, %d estero); lasciate fuori %d voci estere vuote e %d doppie' % (
         len(tutte), len(italiane), len(tutte) - len(italiane), scartate, doppie))
     return tutte
 
 
 # --- i riassunti della home: tutto calcolato dai dati, niente scritto a mano tranne le frasi-modello ---
-NON_VINO = ('altro', 'liquore', 'distillato')      # bevande che non contano come vino nei conti
+NON_VINO = ('altro', 'liquore', 'distillato', 'analcolico')      # bevande che non contano come vino nei conti
 VITIGNI_ITALIANI = re.compile(r"arneis|nebbiolo|moscato|vermentino|sangiovese|barbera|dolcetto|pinot grigio|fiano|primitivo|trebbiano", re.I)
 MESI_IT = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre']
 
@@ -538,7 +581,7 @@ def curiosita(p, lista, conta, r):
 
 
 def riassunto_paese(p, lista):
-    conta = [m for m in lista if not m.get('sp')]
+    conta = [m for m in lista if not m.get('fc')]
     anni = sorted(anno_di(m) for m in lista if anno_di(m))
     noti = [v for m in conta for v in vini_veri(m) if v.get('paese_vino')]
     r = {'p': p, 'n': len(lista), 'anni': ('%d' % anni[0] if anni and anni[0] == anni[-1] else '%d–%d' % (anni[0], anni[-1])) if anni else '',
@@ -573,7 +616,7 @@ def scoperte(tutte):
         out.append({'t': 'Persepoli %d: Lafite 1945' % anno_di(m), 'id': m['id'],
                     'x': '%s, %s. In tavola: %s.%s' % (data_lunga(m).capitalize(), (m['occasione'] or '').rstrip('.'), ', '.join('%s %d' % (TRA_PARENTESI.sub('', v['vino']).strip().split(',')[0], v['annata']) for v in con), cautela(m))})
     # numeri sui vini italiani fuori dall'Italia (paesi veri, non vertici)
-    estere = [m for m in tutte if m['paese'] != 'Italia' and not m.get('org') and not m.get('sp')]
+    estere = [m for m in tutte if m['paese'] != 'Italia' and not m.get('org') and not m.get('fc')]
     con_vi = [m for m in estere if m.get('vi')]
     # 3. La Poja a Londra
     m = next((m for m in con_vi if m['paese'] == 'Regno Unito'), None)
@@ -590,7 +633,7 @@ def scoperte(tutte):
         out.append({'t': 'Moscato d’Asti a Copenaghen' if 'Moscato' in v['vino'] else 'Un vino italiano in Danimarca', 'id': m['id'],
                     'x': 'In %d menù della casa reale danese c’è un solo vino italiano: %s, servito il %s.' % (len(per['Danimarca']), v['vino'], data_lunga(m))})
     # 5. la Casa Bianca
-    usa = [m for m in per.get('Stati Uniti', []) if not m.get('sp')]
+    usa = [m for m in per.get('Stati Uniti', []) if not m.get('fc')]
     v_usa = [v for m in usa for v in vini_veri(m) if v.get('paese_vino')]
     if usa and not any(v['paese_vino'] == 'Italia' for v in v_usa):
         oi = [m for m in usa if m.get('oi')]
@@ -602,7 +645,7 @@ def scoperte(tutte):
                             len(v_usa), len(usa), len(oi), ' e '.join('%s (%d)' % (m['breve'].split(',')[0].split()[-1], anno_di(m)) for m, g in vit),
                             '; '.join(', '.join(g) for m, g in vit))})
     # 6. la Danimarca e il Cahors
-    dk = [m for m in per.get('Danimarca', []) if not m.get('sp')]
+    dk = [m for m in per.get('Danimarca', []) if not m.get('fc')]
     cahors = [m for m in dk if any('Cahors' in (v.get('regione_vino') or '') + v['vino'] for v in m['vini'])]
     if dk and len(cahors) > len(dk) / 2:
         cayx = sum(1 for m in dk for v in m['vini'] if 'Cayx' in (v.get('cantina') or ''))
@@ -619,7 +662,7 @@ def riassunti(tutte):
         per.setdefault(m['paese'], []).append(m)
     paesi = [riassunto_paese(p, l) for p, l in per.items()]
     paesi.sort(key=lambda r: (r['p'] != 'Italia', r['org'], -r['n'], r['p']))
-    conta = [m for m in tutte if not m.get('sp')]
+    conta = [m for m in tutte if not m.get('fc')]
     it = [m for m in conta if m['paese'] == 'Italia']
     es = [m for m in conta if m['paese'] != 'Italia']
     cl = {}

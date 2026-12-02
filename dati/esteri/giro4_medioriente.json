@@ -1,0 +1,335 @@
+[
+ {
+  "paese": "Israele",
+  "data": "2020-11-19",
+  "ospitante": "Cantina Psagot (Sha'ar Binyamin, Cisgiordania), per conto della visita ufficiale",
+  "ospite": "Mike Pompeo (segretario di Stato USA), sua moglie e rappresentanti dell'ambasciata USA",
+  "occasione": "Pasto festivo alla cantina Psagot durante la visita di Pompeo in Israele (data = quella dell'articolo, 19/11/2020)",
+  "luogo": "Cantina Psagot, Sha'ar Binyamin (Cisgiordania)",
+  "piatti": [
+   "Antipasti: carpaccio di filetto di manzo; Salmon Cevichi Pani Puri; sigari croccanti di pollastrello; pane e salse al vino",
+   "Primo: salmone alle erbe; aglio confit su crema di topinambur; costolette d'agnello doppie",
+   "Piatto principale: filetto di manzo e foie gras in salsa al vino rosso; cipolline in crema di mais; asparagi grigliati",
+   "Dessert: tartelletta al cioccolato e torrone con nocciole candite"
+  ],
+  "vini": [
+   {
+    "vino": "Psagot Winery Chardonnay (con gli antipasti)",
+    "cantina": "Psagot",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Israele",
+    "regione_vino": "Binyamin (Cisgiordania)"
+   },
+   {
+    "vino": "Cabernet Franc (stampato 'Cabernet France') - Psagot (con il primo)",
+    "cantina": "Psagot",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Israele",
+    "regione_vino": "Binyamin (Cisgiordania)"
+   },
+   {
+    "vino": "Psagot 'Prat' (con il piatto principale; nome come stampato sul menù)",
+    "cantina": "Psagot",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Israele",
+    "regione_vino": "Binyamin (Cisgiordania)"
+   }
+  ],
+  "fonti": [
+   "https://www.israelnationalnews.com/news/291597"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menù stampato della cantina riportato da Israel National News. Nessuna annata. La cantina e' in un insediamento in Cisgiordania: luogo politicamente sensibile, da citare con prudenza. Non e' una cena di Stato ma un pasto ufficiale del segretario di Stato USA. [aperta]"
+ },
+ {
+  "paese": "Israele",
+  "data": "2017-05-22",
+  "ospitante": "Benjamin e Sara Netanyahu",
+  "ospite": "Donald e Melania Trump (presidente USA, visita in Israele)",
+  "occasione": "Cena privata kosher nella residenza del primo ministro; chef Moshe Segev, tema 'pace, amore e oro'",
+  "luogo": "Residenza del primo ministro, Gerusalemme",
+  "piatti": [
+   "Cocktail a base di anguria e antipasti",
+   "Primo: mini hamburger con riso e chips di cavolo nero, ketchup di barbabietola e senape tipo aioli ('il sapore dell'America')",
+   "Intermedio 'la strada della pace': filetto di salmone caramellato in salsa miso",
+   "Piatto principale 'sollevare il mondo': filetto di manzo in salsa barbecue (altre fonti: foie gras al curry rosso)",
+   "Dolci con foglia d'oro: 'la grande mela' a forma dei profili dei due leader, torta di mele viola, soufflé al cioccolato con foglia d'oro, malabi"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.ynetnews.com/articles/0,7340,L-4966386,00.html",
+   "https://www.breitbart.com/middle-east/2017/05/24/netanyahus-host-trumps-in-elaborate-meal-served-by-celebrity-chef/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menu riassunto dalla stampa (ynet, Breitbart); i vini non sono nominati nei due articoli letti (una ricerca parla di 'vino israeliano' senza marche). Le fonti non coincidono su alcuni piatti (foie gras al curry rosso o filetto al barbecue); un blog di Times of Israel parla di polpettone ma e' inattendibile. Cena privata, non di Stato. [aperta]"
+ },
+ {
+  "paese": "Israele",
+  "data": "2013-03-21",
+  "ospitante": "Shimon Peres, presidente di Israele",
+  "ospite": "Barack Obama (presidente USA), visita in Israele",
+  "occasione": "Cena di Stato alla residenza del presidente (Obama riceve la Medaglia presidenziale di distinzione)",
+  "luogo": "Residenza del presidente, Gerusalemme",
+  "piatti": [
+   "Primo (chef Meggi e Tuly): polpette di falafel e hummus con salsa di tahina",
+   "Piatto principale: costolette d'agnello e fiori di zucchina ripieni di funghi",
+   "Dessert: frutta e cioccolato israeliano"
+  ],
+  "vini": [
+   {
+    "vino": "Flam Blanc (kosher, certificato OK)",
+    "cantina": "Flam Winery",
+    "annata": 2012,
+    "tipo": "bianco",
+    "paese_vino": "Israele",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.timesofisrael.com/chefs-clash-over-obamas-menu/",
+   "https://www.ok.org/article/thats-the-spirit",
+   "https://obamawhitehouse.archives.gov/node/204821"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Il menu e' quello ANNUNCIATO dall'ufficio di Peres a Maariv prima della cena (polemica con chef palestinesi per hummus e falafel 'israeliani'); non e' il menu verificato a cena avvenuta. Il vino (Flam Blanc, annata 2012 secondo le cronache) viene da un articolo di OK Kosher del 2016 che racconta Obama a cena con Peres. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "2012-06-13",
+  "ospitante": "Barack Obama",
+  "ospite": "Shimon Peres (presidente di Israele), Medaglia presidenziale della Liberta'",
+  "occasione": "Cena kosher alla Casa Bianca dopo la consegna della Medaglia della Liberta' a Peres (circa 120-140 invitati)",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Insalata mista estiva con condimento al limone e miele della Casa Bianca (summer chopped salad)",
+   "Salmone scottato con aioli agli agrumi, zucche e farro",
+   "Sorbetti di mora, fragola e mango con biscotti di zucchero"
+  ],
+  "vini": [
+   {
+    "vino": "Hagafen Roussanne 'Lodi' (Ripken Vineyard; 85% Roussanne, 15% Marsanne)",
+    "cantina": "Hagafen Cellars",
+    "annata": 2010,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Lodi)"
+   },
+   {
+    "vino": "Hagafen Pinot Noir 'Napa Valley' (Mayeri Vineyard, Yountville)",
+    "cantina": "Hagafen Cellars",
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa Valley)"
+   }
+  ],
+  "fonti": [
+   "https://www.sdjewishworld.com/?p=28952",
+   "https://www.sdjewishworld.com/?p=29043"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menu e vini da San Diego Jewish World (Donald Harrison); il menu non e' ripreso da un comunicato ufficiale trovato da me. Dinner kosher con vini kosher californiani. Non nella lista US del giro 3. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "2025-11-18",
+  "ospitante": "Donald e Melania Trump",
+  "ospite": "Mohammed bin Salman, principe ereditario dell'Arabia Saudita (con Cristiano Ronaldo, Elon Musk, Gianni Infantino tra gli invitati)",
+  "occasione": "Cena di gala alla Casa Bianca per la visita del principe ereditario saudita (abito nero)",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Zuppa di zucca 'honeynut' con salsa di mirtilli rossi, nocciole speziate e crema al burro nocciola",
+   "Carré d'agnello in crosta di pistacchi con purè di patate dolci, cime di rapa (broccoli rabe) e salsa di melograno e limone",
+   "Datteri di varie qualita' (tocco arabo)",
+   "Mousse di cioccolato a forma di pera con gelato alla vaniglia"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://bangla.thedailystar.net/international/news-715561",
+   "https://www.freepressjournal.in/lifestyle/what-was-served-at-donald-trumps-dinner-with-saudi-crown-prince-ronaldo-elon-musk-full-menu-revealed",
+   "https://www.annahar.com/lifestyle/arts/257449/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menu uguale in tre articoli (Daily Star, Free Press Journal, An-Nahar). Nessuna fonte letta nomina vini o altre bevande: da cercare nel comunicato della Prima Dama. Non nella lista US esistente. [aperta]"
+ },
+ {
+  "paese": "Cipro",
+  "data": "2025-03-04",
+  "ospitante": "Nikos Christodoulides, presidente di Cipro, e la moglie Philippa Karsera",
+  "ospite": "Re Willem-Alexander e regina Maxima dei Paesi Bassi (visita di Stato 4-5 marzo 2025)",
+  "occasione": "Banchetto di Stato al Palazzo Presidenziale (prima visita di Stato di un monarca olandese a Cipro)",
+  "luogo": "Palazzo Presidenziale, Nicosia",
+  "piatti": [
+   "Antipasto: insalata di prodotti locali con crumble di olive nere, miele di carrube e olio d'oliva",
+   "Piatti: verdure varie, un purè e diversi piatti di pesce (dettaglio non dato)",
+   "Dolce: tra gli altri il dolce al cucchiaio di noci (walnut spoon sweet), tradizionale",
+   "Caffe' e cioccolatini a fine pasto (4 portate)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://blauwbloed.eo.nl/royaltynieuws/staatsbanket-cyprus"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dettaglio dal sito olandese Blauw Bloed (menu annunciato 'vanavond' prima della cena). Vini non nominati; i piatti principali non sono nominati. [aperta]"
+ },
+ {
+  "paese": "Cipro",
+  "data": "2026-04-24",
+  "ospitante": "Nikos Christodoulides, presidente di Cipro",
+  "ospite": "Capi di Stato e di governo europei (vertice informale UE a Nicosia); lo stesso giorno ospiti anche leader di Egitto, Libano, Giordania, Siria e il segretario del Consiglio di cooperazione del Golfo",
+  "occasione": "Pranzo del vertice informale dei leader UE (presidenza cipriota)",
+  "luogo": "Centro congressi Filoxenia, Nicosia",
+  "piatti": [
+   "Antipasto: tartare di orata reale con uova di pesce greche, finocchio, spuma di zafferano, gelatina di fumetto con vino Xynisteri e condimento di dragoncello",
+   "Antipasto vegetariano: cannelloni di zucchina con ripieno tipo briam in salsa di zucchina e basilico",
+   "Piatto principale: vitello di allevamento ripieno di spugnole con verdure di stagione e jus al vino Commandaria",
+   "Principale vegetariano: melanzana grigliata con composta di pomodoro confit, verdure, condimento di prezzemolo",
+   "Dessert: tartelletta al pistacchio con composta di rabarbaro e sorbetto di lampone, oppure macedonia"
+  ],
+  "vini": [
+   {
+    "vino": "Vino Xynisteri (usato nella gelatina di fumetto, ingrediente del piatto)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Cipro",
+    "regione_vino": null
+   },
+   {
+    "vino": "Commandaria (usato nel jus del vitello, ingrediente del piatto)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Cipro",
+    "regione_vino": "Commandaria (Troodos)"
+   }
+  ],
+  "fonti": [
+   "https://www.cbn.com.cy/article/128301/lunch-menu-for-eu-leaders-at-informal-summit-at-nicosia-s-filoxenia-conference-center-revealed-pics"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menu preparato dallo chef Andreas Mavrommatis (definito 'il compianto chef stellato'). I due vini ciprioti compaiono solo come ingredienti di cucina; nessuna bevanda a tavola e' nominata nell'articolo. [aperta]"
+ },
+ {
+  "paese": "Turchia",
+  "data": "1934",
+  "ospitante": "Mustafa Kemal Ataturk, presidente della Repubblica (e' implicito nell'articolo: era lui a controllare tutto il menu)",
+  "ospite": "Principe Carlo (Gustavo) di Svezia, in visita in Turchia nel 1934 (la foto d'archivio del ministero dell'Istruzione turco data al 3/10/1934 la visita del principe ereditario svedese Gustavo Adolfo a Ankara)",
+  "occasione": "Pranzo/cena ufficiale in visita ufficiale (esempio di 'gastrodiplomazia' di Ataturk)",
+  "luogo": "Non indicato; l'articolo parla delle cene ufficiali di Cankaya e dell'Ankara Palas",
+  "piatti": [
+   "Specialita' turche (non elencate)",
+   "Crema di asparagi (servita per il gusto occidentale; Ataturk aveva promosso la coltura degli asparagi vicino a Yalova come 'verdura dei re')",
+   "Dolce in onore dell'ospite: Parfait Glace' Stockholm (non e' un gelato svedese, ma un gesto verso l'ospite)"
+  ],
+  "vini": [
+   {
+    "vino": "Perle d'Ankara (bianco)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Turchia",
+    "regione_vino": "Ankara"
+   },
+   {
+    "vino": "Rubis de Cankaya (rosso, in turco 'Yakut')",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Turchia",
+    "regione_vino": "Ankara"
+   }
+  ],
+  "fonti": [
+   "https://hurriyetdailynews.com/ataturk-used-gastro-diplomacy-despite-limited-means-in-ankara-147999",
+   "https://www.meb.gov.tr/belirligunler/Ataturk/Foto/011/Menu/Menu.htm"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Fonte unica: intervista di Hurriyet Daily News a un esperto citato solo come 'Tan', senza giorno, luogo ne' fonte primaria. Il nome del principe e' scritto 'Karl Gustave'; l'identificazione con la visita del 3/10/1934 e' mia (deduzione dalla foto d'archivio del ministero), da verificare. Le etichette 'Perle d'Ankara' e 'Rubis de Cankaya' sono vini della fattoria statale di Ataturk (da verificare). Pagina ministero: solo foto, nessun menu. [aperta]"
+ },
+ {
+  "paese": "Israele",
+  "data": "2008-06-22",
+  "ospitante": "Shimon Peres, presidente di Israele (secondo l'articolo; il titolo parla della casa del primo ministro)",
+  "ospite": "Nicolas Sarkozy, presidente della Francia, e Carla Bruni (visita di Stato, con sette ministri francesi)",
+  "occasione": "Cena ufficiale kosher per la visita di Stato di Sarkozy in Israele",
+  "luogo": "Gerusalemme (titolo: residenza del primo ministro; il testo non lo ribadisce)",
+  "piatti": [
+   "Antipasto: sashimi di tonno rosso con sorbetto di pomodoro e dragoncello, insalata di asparagi in vinaigrette, nocciole e lime",
+   "Piatto principale: ossobuco d'agnello brasato in vino rosso e rosmarino su purè di radici bianche, pomodori affumicati, okra e scalogni brasati; alternativa: filetto di spigola al forno con porri confit, spinaci e acetosa",
+   "Dessert: gelato di latte di cocco in brodo freddo di frutto della passione e frutta tropicale, con sigaro croccante ripieno di confit al miele speziato"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://finance.walla.co.il/item/1300899"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menu dal quotidiano finanziario Walla (22/6/2008): catering Mazal Taleh (azienda kosher gemella di Food Art), chef Avi Torgeman. Nessun vino o bevanda nominati; il luogo e l'ospitante non sono coerenti tra titolo e testo. Sarkozy in Israele: visita 22-24 giugno 2008 (data = quella dell'articolo). [aperta]"
+ },
+ {
+  "paese": "Francia",
+  "data": "1867",
+  "ospitante": "Napoleone III e imperatrice Eugenia (Esposizione universale di Parigi)",
+  "ospite": "Sultano Abdulaziz (Impero ottomano), con altri sovrani presenti a Parigi",
+  "occasione": "Banchetto durante l'Esposizione universale del 1867, raccontato come esempio di gastrodiplomazia ottomana",
+  "luogo": "Parigi",
+  "piatti": [
+   "Ostriche, salmone, sogliola, pollo al tartufo, selvaggina, filetto di vitello, asparagi, carciofi",
+   "Formaggi vari, frutta, gelato e dolci",
+   "A un'altra cena, i cuochi francesi prepararono per il gusto ottomano carne con melanzane arrostite e besciamella: piacque tanto al sultano che la ricetta divenne 'hunkar begendi' (leggenda gastronomica)"
+  ],
+  "vini": [
+   {
+    "vino": "Vino e champagne per gli altri ospiti (non per il sultano, a cui non fu servito vino ne' carne di maiale)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Francia",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.haberturk.com/ozel-icerikler/muhsin-kizilkaya-2291/3899456-sultan-abdulaziz-den-nato-zirvesi-ne-gastro-diplomasi"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Articolo di opinione (Haberturk) che cita lo storico Sehsuvaroglu ('Sultan Aziz'): senza date ne' elenco preciso degli ospiti. L'elenco di sovrani presenti (Alessandro II, Guglielmo I, Francesco Giuseppe) sembra fondere piu' cene (la famosa cena dei Tre Imperatori fu al Cafe Anglais il 7/6/1867 e il sultano arrivo' a Parigi dopo): attendibilita' bassa; la leggenda dell'hunkar begendi e' un racconto popolare. Il pasto va datato e verificato su fonti dell'epoca (Gallica). [aperta]"
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "1867-07",
+  "ospitante": "Regina Vittoria",
+  "ospite": "Sultano Abdulaziz (Impero ottomano), visita nel Regno Unito",
+  "occasione": "Banchetto per il sultano durante il viaggio in Europa del 1867 (raccontato in un articolo di storia della gastrodiplomazia)",
+  "luogo": "Regno Unito (luogo non indicato)",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Acqua (sulla tavola del sultano e nei brindisi in suo onore c'era solo acqua)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "analcolico",
+    "paese_vino": null,
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.haberturk.com/ozel-icerikler/muhsin-kizilkaya-2291/3899456-sultan-abdulaziz-den-nato-zirvesi-ne-gastro-diplomasi"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Solo un dettaglio sulle bevande (acqua) e sulla macellazione della carne controllata da cuochi portati da Bolu: nessun piatto elencato. Mese luglio 1867 dedotto dalla visita storica del sultano (12-23 luglio), non dall'articolo. [aperta]"
+ }
+]

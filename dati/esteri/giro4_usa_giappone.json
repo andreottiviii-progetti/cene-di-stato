@@ -1,0 +1,574 @@
+[
+ {
+  "paese": "Stati Uniti",
+  "data": "1956-12",
+  "ospitante": "Dwight D. Eisenhower (presidente degli Stati Uniti)",
+  "ospite": "Jawaharlal Nehru (primo ministro dell'India)",
+  "occasione": "Pranzo della domenica (Sunday lunch), non cena",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Oysters on the half shell (ostriche in guscio)",
+   "Roast leg of lamb (cosciotto d'agnello arrosto)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.today.com/news/60-years-white-house-meals-india-wbna34115951"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dall'articolo NBC/Today 'Sixty years of White House meals for India' (2009), che non dà vini né la data esatta. Include due soli piatti. Voce utile solo perché gli anni '50 sono quasi vuoti. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1961-09-19",
+  "ospitante": "John F. Kennedy e Jacqueline Kennedy (presidente degli Stati Uniti)",
+  "ospite": "Manuel Prado Ugarteche (presidente del Perù)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Almaden Pinot Noir",
+    "cantina": "Almaden Vineyards",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California"
+   }
+  ],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. Secondo il grafico fu il primo vino americano servito a una cena di Stato (Kennedy). Un'altra pagina trovata dice che Almaden Pinot Noir fu servito 'a due cene di Stato' del 1961 senza nominarle, quindi l'attribuzione a questa cena resta da verificare (cartoncino nel Kennedy Library, 403 al download). Menù dei piatti non trovato; l'annata non è nota. [sintesi]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1963-04-30",
+  "ospitante": "John F. Kennedy e Jacqueline Kennedy (presidente degli Stati Uniti)",
+  "ospite": "Granduchessa Charlotte del Lussemburgo",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Bombe glacée Grand Duchesse (bomba gelata 'Granduchessa', dessert)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. Del menù è nota solo la bomba gelata. La data è dall'elenco delle cene di Stato di Wikipedia già usato nei giri precedenti. [sintesi]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1964-10-05",
+  "ospitante": "Lyndon B. Johnson e Lady Bird Johnson (presidente degli Stati Uniti)",
+  "ospite": "Diosdado Macapagal (presidente delle Filippine)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Glace Macapagal (gelato 'Macapagal', dessert)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. Solo il dessert dedicato all'ospite è noto. Data dall'elenco di Wikipedia. [sintesi]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1965",
+  "ospitante": "Lyndon B. Johnson e Lady Bird Johnson (presidente degli Stati Uniti)",
+  "ospite": "Eisaku Sato (primo ministro del Giappone)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Bavarois Sato (bavarese 'Sato', dessert)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. Solo il dessert dedicato all'ospite è noto. Il grafico dà solo l'anno; la visita di Sato a Johnson fu in gennaio 1965 secondo la mia memoria, non verificato. [sintesi]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1965-05-17",
+  "ospitante": "Lyndon B. Johnson e Lady Bird Johnson (presidente degli Stati Uniti)",
+  "ospite": "Park Chung-hee (presidente della Corea del Sud)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Meringue Park (meringa 'Park', dessert)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. Solo il dessert dedicato all'ospite è noto. Data dall'elenco di Wikipedia. [sintesi]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1966-03",
+  "ospitante": "Lyndon B. Johnson e Lady Bird Johnson (presidente degli Stati Uniti)",
+  "ospite": "Indira Gandhi (primo ministro dell'India)",
+  "occasione": "Cena ufficiale",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Sliced pheasant breast (petto di fagiano affettato, piatto principale)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.today.com/news/60-years-white-house-meals-india-wbna34115951"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dall'articolo NBC/Today (2009): solo il piatto principale, senza vini né giorno. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1971-11-04",
+  "ospitante": "Richard Nixon (presidente degli Stati Uniti)",
+  "ospite": "Indira Gandhi (primo ministro dell'India)",
+  "occasione": "Cena ufficiale",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Poached dumpling of pike in puff pastry (gnocco di luccio in crosta di sfoglia)",
+   "Supreme of pheasant Véronique (petto di fagiano alla Véronique)",
+   "Asparagus in melted butter (asparagi al burro fuso)",
+   "Praline mousse and petits fours (mousse al croccante e pasticcini)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.today.com/news/60-years-white-house-meals-india-wbna34115951"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dall'articolo NBC/Today (2009), senza vini. Data dall'elenco di Wikipedia già usato. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1975-10-02",
+  "ospitante": "Gerald Ford e Betty Ford (presidente degli Stati Uniti)",
+  "ospite": "Imperatore Hirohito e imperatrice Nagako (Giappone), prima visita di Stato negli USA",
+  "occasione": "Cena di Stato (abito: cravatta bianca), con collegamento in diretta via satellite col Giappone",
+  "luogo": "Casa Bianca, Sala da pranzo di Stato, Washington",
+  "piatti": [
+   "Lobster en Bellevue (astice alla Bellevue)",
+   "Medallions of Veal with wild rice and green beans Niçoise (medaglioni di vitello con riso selvatico e fagiolini alla nizzarda)",
+   "Endive and watercress salad with Port Salut cheese (insalata di indivia e crescione con formaggio Port Salut)",
+   "Fresh raspberry mousse and petits fours (mousse di lamponi freschi e pasticcini)",
+   "Demitasse (caffè)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.fordlibrarymuseum.gov/library/document/0126/1489699.pdf",
+   "https://www.fordlibrarymuseum.gov/library/document/0036/pdd751002.pdf"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "alta",
+  "note": "Menù dal comunicato sulla cena (cartella 'State Dinners - 10/2/75 - Japan', Sheila Weidenfeld Files, Ford Library, scansione di 22 MB). Il testo parla di champagne e balli dopo la cena, ma nessun vino è nominato. Il sito della Ford Library, per questa cena, segna il cartoncino del menù come 'non trovato': il menù qui è dal comunicato stampa, non dal cartoncino. Orchestra di Howard Devron, concerto di Van Cliburn. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1981-10-18",
+  "ospitante": "Ronald Reagan (presidente degli Stati Uniti)",
+  "ospite": "François Mitterrand (presidente della Francia)",
+  "occasione": "Cena in stile settecentesco durante la visita di Mitterrand per le celebrazioni di Yorktown (non alla Casa Bianca)",
+  "luogo": "Palazzo del Governatore, Colonial Williamsburg, Virginia",
+  "piatti": [
+   "Essence of chicken and Clam Belvedere, Colonial Snippits (consommé di pollo e Clam Belvedere, 'Colonial Snippits')",
+   "Broiled double lamb chop, sautéed salsify with chanterelles, cherry tomatoes (doppia costoletta d'agnello alla griglia, salsifì saltati con gallinacci, pomodorini)",
+   "Salad of Belgian endive and watercress, English walnuts and pecans, vinegar and walnut oil dressing (insalata di indivia e crescione con noci e pecan, aceto e olio di noce)",
+   "Charlotte Russe Noir, petit fours (charlotte al cioccolato, pasticcini)",
+   "Demitasse and cordials (caffè e liquori)"
+  ],
+  "vini": [
+   {
+    "vino": "Sercial Madeira (del tipo bevuto da Washington e Franklin)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "fortificato",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Madeira"
+   },
+   {
+    "vino": "Cabernet Sauvignon (simile al claret dei coloni), con l'agnello",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": null,
+    "regione_vino": null
+   },
+   {
+    "vino": "Château d'Yquem (del tipo comprato da Jefferson nel 1787)",
+    "cantina": "Château d'Yquem",
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Francia",
+    "regione_vino": "Sauternes (Bordeaux)"
+   }
+  ],
+  "fonti": [
+   "https://www.upi.com/Archives/1981/10/17/President-Reagan-will-host-an-18th-Century-state-dinner/9951372139200"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo UPI del 17/10/1981 che annuncia la cena di 'domenica' (quindi 18/10/1981), ore 19:30. Brindisi di Reagan, Mitterrand e Lord Hailsham. Nessuna annata né cantina: l'articolo descrive solo il tipo di vino. Non è una cena di Stato classica ma una cena ufficiale offerta da Reagan; il legame con le celebrazioni di Yorktown (ottobre 1981) è da mia conoscenza, l'articolo parla solo di cena settecentesca. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1982-07-29",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Indira Gandhi (primo ministro dell'India)",
+  "occasione": "Cena ufficiale (Official Dinner)",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Seafood Neptune (frutti di mare 'Nettuno')",
+   "Lamb wrapped in golden pastry (agnello in crosta dorata)",
+   "Frozen black cherry bombe (bomba gelata alle ciliegie nere)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.today.com/news/60-years-white-house-meals-india-wbna34115951",
+   "https://www.reaganlibrary.gov/public/archives/textual/topics/statedin.pdf"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Menù dall'articolo NBC/Today (2009), senza vini. Data 29/7/1982 dal fascicolo 'Official Dinner, Prime Minister Indira Gandhi' del Reagan Library (OA 11536); l'indice del First Lady's Press Office scrive 19/7, probabile errore. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1983-03-03",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Regina Elisabetta II e principe Filippo (Regno Unito)",
+  "occasione": "Cena di Stato durante la visita in California (non alla Casa Bianca)",
+  "luogo": "M.H. de Young Memorial Museum, Hearst Court, Golden Gate Park, San Francisco",
+  "piatti": [
+   "Lobster terrine with golden caviar (terrina di astice con caviale dorato)",
+   "Truffled potato (patata tartufata)",
+   "Consommé of pheasant (consommé di fagiano)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.upi.com/Archives/1983/03/03/President-Reagans-dinner-for-Queen-Elizabeth-II-and-Prince/9948415515600/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "L'articolo UPI cita solo tre voci e 'vini californiani', senza nomi. Il fascicolo del Reagan Library 'Dinner (HM Queen Elizabeth)(SF) 03/03/1983' (OA 18466) è digitalizzato: il file (2 di 3) non contiene il menù nel testo riconosciuto; i file (1) e (3) non sono stati cercati. Il giorno dopo ci fu una cena privata sul Britannia (non inclusa). [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1984-05-15",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Miguel de la Madrid (presidente del Messico)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Lobster in port jelly with remoulade sauce, pita bread (astice in gelatina di porto con salsa remoulade, pane pita)",
+   "Tournedos with truffle sauce, spring potatoes, carrot rings and green peas (tournedos con salsa al tartufo, patate novelle, anelli di carota e piselli)",
+   "Bibb lettuce and bel paese cheese (lattuga bibb e formaggio bel paese)",
+   "Coconut sorbet (sorbetto al cocco)"
+  ],
+  "vini": [
+   {
+    "vino": "Franciscan Chardonnay Estate",
+    "cantina": "Franciscan Vineyards",
+    "annata": 1982,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa Valley)"
+   },
+   {
+    "vino": "Buena Vista Pinot Noir Special Selection",
+    "cantina": "Buena Vista Winery",
+    "annata": 1981,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma)"
+   },
+   {
+    "vino": "Schramsberg Crémant Demi-Sec",
+    "cantina": "Schramsberg Vineyards",
+    "annata": 1981,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa Valley)"
+   }
+  ],
+  "fonti": [
+   "https://www.upi.com/Archives/1984/05/15/Singer-Vikki-Carr-conductor-Fred-Waring-and-actor-Ricardo/7989453441600/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Elenco di piatti e vini dall'articolo UPI del 15/5/1984 (comunicato della Casa Bianca ripreso dalla stampa): l'articolo non numera le portate, l'ordine è quello dell'elenco. Esiste anche il fascicolo del Reagan Library 'Advisory on Mexican State Dinner 05/15/1984', non digitalizzato. Regioni dei vini aggiunte da me. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1985-06-12",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Rajiv Gandhi (primo ministro dell'India)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Crab and cucumber mousse (mousse di granchio e cetrioli)",
+   "Breasts of Cornish hen (petti di galletto)",
+   "Chocolate boxes with fruit sorbets and peach champagne sauce (scatoline di cioccolato con sorbetti di frutta e salsa di pesca e champagne)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.today.com/news/60-years-white-house-meals-india-wbna34115951"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dall'articolo NBC/Today (2009), senza vini. Data dall'elenco di Wikipedia già usato. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1985-10-08",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Lee Kuan Yew (primo ministro di Singapore)",
+  "occasione": "Cena ufficiale (Official Dinner)",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Jellied sole timbale, watercress sauce (timballo di sogliola in gelatina, salsa al crescione)",
+   "Sesame sticks (bastoncini al sesamo)",
+   "Filet of veal with ginger sauce (filetto di vitello con salsa allo zenzero)",
+   "Curried rice (riso al curry)",
+   "Zucchini crown and julienne carrots (corona di zucchine e carote a julienne)",
+   "Mandarin sunflower salad, rye points (insalata di mandarini e semi di girasole, triangoli di segale)",
+   "Cold lime soufflé with fresh figs (soufflé freddo al lime con fichi freschi)",
+   "Petits fours"
+  ],
+  "vini": [
+   {
+    "vino": "Jordan Chardonnay",
+    "cantina": "Jordan Vineyard & Winery",
+    "annata": 1982,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Alexander Valley, Sonoma)"
+   },
+   {
+    "vino": "Austin Cellars Pinot Noir",
+    "cantina": "Austin Cellars",
+    "annata": 1982,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California"
+   },
+   {
+    "vino": "Van der Kamp Brut",
+    "cantina": "Van der Kamp Champagne Cellars",
+    "annata": 1981,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma)"
+   }
+  ],
+  "fonti": [
+   "https://www.upi.com/Archives/1985/10/08/Actor-Sylvester-Stallone-promised-Tuesday-to-give-President-Reagan/1721497592000/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dall'articolo UPI dell'8/10/1985 (il nome è scritto 'Lee Kwan Yew'). Nell'articolo i piatti sono in un solo elenco, senza portate. Cantina e regione dei vini aggiunte da me (l'articolo dà solo i nomi). Cantante: Karen Akers, al posto di Peggy Lee. Fascicoli 'Singapore State Dinner 10/08/1985' presenti nel Reagan Library (indicati come aperti, non digitalizzati). [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1985-11-09",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Carlo, principe di Galles, e Diana, principessa di Galles",
+  "occasione": "Cena con ballo, 'tecnicamente non una cena di Stato' (Foreign Policy); famosa per il ballo di Diana con John Travolta",
+  "luogo": "Casa Bianca, Sala da pranzo di Stato, Washington",
+  "piatti": [
+   "Lobster mousseline (con granchio del Maryland) (mousseline di astice)",
+   "Glazed chicken capsicum (pollo glassato ai peperoni)",
+   "Brown rice (riso integrale)",
+   "Garden vegetables (verdure dell'orto)",
+   "Jicama salad (insalata di jícama)",
+   "Peach sorbet basket with Champagne sauce, petits fours (cestino di sorbetto di pesca con salsa allo champagne, pasticcini)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/",
+   "https://www.reaganlibrary.gov/virtual-exhibits/dinner-and-dancing-prince-charles-and-princess-diana"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. La mostra virtuale del Reagan Library conferma 'mousseline di astice con granchio del Maryland' e i cestini di sorbetto di pesca, ma non il resto. Nessun vino trovato. Dopo cena Leontyne Price cantò nella East Room. [sintesi]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1987-12-08",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Michail Gorbaciov (segretario generale del PCUS) e signora Raissa",
+  "occasione": "Cena di Stato (126 invitati, ore 19:30 secondo il cartoncino; 19:00 secondo il comunicato) per la firma del trattato INF",
+  "luogo": "Casa Bianca, Sala da pranzo di Stato, Washington",
+  "piatti": [
+   "Columbia River Salmon and Lobster Medallions en gelée, Caviar Sauce (salmone del fiume Columbia e medaglioni di astice in gelatina, salsa al caviale)",
+   "Fennel Seed Twists (grissini ritorti ai semi di finocchio)",
+   "Loin of Veal with Wild Mushrooms, Champagne Sauce (lonza di vitello con funghi selvatici, salsa allo champagne)",
+   "Tarragon Tomatoes (pomodori al dragoncello)",
+   "Corn Turban (turbante di mais)",
+   "Medley of Garden Greens, Brie Cheese with Crushed Walnuts, Vinegar and Avocado Oil Dressing (insalatina d'orto, brie con noci tritate, condimento con aceto e olio di avocado)",
+   "Tea Sorbet in Honey Ice Cream (sorbetto al tè dentro gelato al miele)"
+  ],
+  "vini": [
+   {
+    "vino": "Jordan Chardonnay",
+    "cantina": "Jordan Vineyard & Winery",
+    "annata": 1984,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Alexander Valley, Sonoma)"
+   },
+   {
+    "vino": "Stags' Leap Cabernet Sauvignon Lot 2",
+    "cantina": "Stags' Leap Wine Cellars",
+    "annata": 1978,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa Valley, Stags Leap)"
+   },
+   {
+    "vino": "Iron Horse Brut Summit Cuvée",
+    "cantina": "Iron Horse Vineyards",
+    "annata": 1984,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma, Green Valley)"
+   }
+  ],
+  "fonti": [
+   "https://www.reaganlibrary.gov/public/digitallibrary/smof/socialaffairs/socialaffairsrecords/oa18715/40-528-7890430-OA18715-003-2018.pdf",
+   "https://www.reaganlibrary.gov/public/digitallibrary/smof/firstladypressoffice/oa18757/40-739-7821343-oa18757-004-2017.pdf",
+   "https://www.reaganlibrary.gov/public/digitallibrary/smof/firstladypressoffice/oa18757/40-739-7821343-oa18757-001-2017.pdf",
+   "https://www.upi.com/Archives/1987/12/08/President-Reagan-and-Mikhail-Gorbachev-toasted-the-first-nuclear/1535565938000/"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "alta",
+  "note": "Cartoncino del menù originale (Ufficio Affari Sociali della Casa Bianca) e comunicato dell'ufficio stampa della First Lady: i due testi coincidono, e i vini con annata sono quelli che anche UPI riporta. Il testo è una scansione con riconoscimento automatico: i nomi dei piatti sono controllati sulle due copie. Regioni dei vini aggiunte da me in base alla cantina. Dopo cena Van Cliburn suonò nella East Room. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1988-05-31",
+  "ospitante": "Ronald Reagan e Nancy Reagan (presidente degli Stati Uniti)",
+  "ospite": "Michail Gorbaciov (segretario generale del PCUS) e signora Raissa",
+  "occasione": "Cena ufficiale offerta dai Reagan durante il vertice di Mosca",
+  "luogo": "Spaso House (residenza dell'ambasciatore USA), Mosca",
+  "piatti": [
+   "Lobster Bisque, Sesame Sticks (vellutata di astice, bastoncini al sesamo)",
+   "Supreme of Chicken with Truffle Sauce, Cherry Tomatoes with Fleurons, Carrot Soufflé, June Peas (petto di pollo con salsa al tartufo, pomodorini con sfoglie, sformatino di carote, piselli di giugno)",
+   "Mixed Green Salad, Brie Cheese (insalata mista, brie)",
+   "Frozen Chocolate Mousse, Vanilla Sauce, Petits Fours Sec (mousse gelata al cioccolato con salsa alla vaniglia, pasticcini secchi)"
+  ],
+  "vini": [
+   {
+    "vino": "La Crema Reserve Chardonnay",
+    "cantina": "La Crema Vinera",
+    "annata": 1986,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma)"
+   },
+   {
+    "vino": "Chalone Pinot Noir",
+    "cantina": "Chalone Vineyard",
+    "annata": 1981,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Monterey, Chalone)"
+   },
+   {
+    "vino": "Scharffenberger Summit Cuvée",
+    "cantina": "Scharffenberger Cellars",
+    "annata": 1984,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Mendocino)"
+   }
+  ],
+  "fonti": [
+   "https://www.reaganlibrary.gov/public/digitallibrary/smof/firstladypressoffice/oa18755/40-739-7821343-oa18755-001-2017.pdf",
+   "https://www.reaganlibrary.gov/public/digitallibrary/smof/firstladypressoffice/oa18755/40-739-7821343-oa18755-002-2017.pdf"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "alta",
+  "note": "Comunicato dell'ufficio stampa della First Lady (embargo 31/5/1988): menù, vini con annata, chef (Pietro Valot, capo cuoco di Spaso House dal 1973), musica (Dave Brubeck). Voce americana ma fuori dagli Stati Uniti: i Reagan fanno gli onori di casa a Mosca. Regioni dei vini aggiunte da me in base alla cantina. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1989-10-03",
+  "ospitante": "George H. W. Bush e Barbara Bush (presidente degli Stati Uniti)",
+  "ospite": "Carlos Salinas de Gortari (presidente del Messico)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Supreme of sole in Champagne (filetti di sogliola allo champagne)",
+   "Roast saddle of veal farci (sella di vitello arrosto farcita)",
+   "Marquise potatoes (patate marchesa)",
+   "Spinach timbale (timballo di spinaci)",
+   "Watercress and Belgian endive salad (insalata di crescione e indivia belga)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/",
+   "https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-white-house-menus"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. Data dall'elenco dei cartoncini della Bush Library (3/10/1989); Foreign Policy scrive solo 'ottobre 1989'. Nessun vino noto. Capo cuoco della Casa Bianca in quegli anni: Hans Raffert. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1991-05-14",
+  "ospitante": "George H. W. Bush e Barbara Bush (presidente degli Stati Uniti)",
+  "ospite": "Regina Elisabetta II e principe Filippo (Regno Unito)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca, Sala da pranzo di Stato, Washington",
+  "piatti": [
+   "Medallions of Maine lobster and cucumber mousse (medaglioni di astice del Maine con mousse di cetrioli)",
+   "Crown roast of lamb, dauphine potatoes, bouquets of vegetables (corona d'agnello arrosto, patate duchessa, mazzetti di verdure)",
+   "Herb galettes (galette alle erbe, secondo Foreign Policy)",
+   "Watercress and Belgian endive salad, St. André and chèvre cheeses (insalata di crescione e indivia belga, formaggi St. André e caprino)",
+   "Pistachio marquise with fresh raspberries (marquise al pistacchio con lamponi freschi; dessert di Roland Mesnier con ciottoli di marzapane e carrozza di cioccolato)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.upi.com/Archives/1991/05/14/Elite-guest-list-for-Queens-dinner/9440674193600/",
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/",
+   "https://www.whitehousehistory.org/photos/england-state-dinner-dessert-1991-pistachio-marquise-with-fresh-raspberries"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menù da UPI (14/5/1991, dà 'dauphine potatoes'); Foreign Policy aggiunge la mousse 'con salsa aurora', le galette alle erbe e le patate croquettes (le due fonti non coincidono sulle patate). Nessun vino nominato dalle fonti lette. Il Washington Post, citato da Foreign Policy, scrive che le salsicce preferite della regina rimasero a casa. Il cartoncino esiste (National Archives/Bush Library) ma il catalogo archives.gov vieta i programmi di scarico. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1991-09-26",
+  "ospitante": "George H. W. Bush e Barbara Bush (presidente degli Stati Uniti)",
+  "ospite": "Re Hassan II del Marocco",
+  "occasione": "Cena ufficiale (Cards-Menus, Dinner)",
+  "luogo": "Casa Bianca, Washington",
+  "piatti": [
+   "Medallions of salmon in aspic with caviar sauce (medaglioni di salmone in gelatina con salsa al caviale)",
+   "Cold pumpkin soufflé with crystallized ginger and blackberry sauce (soufflé freddo di zucca con zenzero candito e salsa di more)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://foreignpolicy.com/2019/02/16/all-the-presidents-meals-state-dinners-white-house-infographic/",
+   "https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-white-house-menus"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dati dal grafico 'All the President's Meals' di Foreign Policy (2019), che riprende archivi presidenziali e stampa ma quasi mai cita la fonte precisa: per questo affidabilità bassa. La data viene dall'elenco della Bush Library dei cartoncini di menù (22 cartoncini, di cui uno per questa cena); Foreign Policy dice solo 'settembre 1991'. Solo due piatti noti: salmone e dessert. [aperta]"
+ }
+]

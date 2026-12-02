@@ -97,9 +97,9 @@ a{color:inherit}
 .sch{display:grid;grid-template-columns:74px 1fr auto;gap:8px;align-items:center;width:100%;border:0;margin:0 0 2px;padding:11px 12px;text-align:left;min-height:48px;line-height:1.2}
 .perpaese .sch{grid-template-columns:96px 1fr auto}
 .sch .dt{font-weight:700;font-size:15px;letter-spacing:.02em}
-.sch .nm{font-family:"Red Hat Display",sans-serif;font-weight:700;font-size:18px;overflow-wrap:break-word;min-width:0}
+.sch .nm{font-family:"Red Hat Display",sans-serif;font-weight:700;font-size:18px;min-width:0}
 .sch .nm small{font-family:"Red Hat Text",sans-serif;font-weight:500;font-size:14px;display:block}
-.sch .st{font-size:13px;font-weight:700;letter-spacing:.08em;display:flex;gap:6px;align-items:center}
+.sch .st{font-size:13px;font-weight:700;letter-spacing:.08em;display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:76px}
 .sch .st .ita{font-size:0;gap:0}
 .sch .spm{display:table;background:var(--aranc);color:var(--nero);padding:2px 6px;margin-top:4px;font-family:"Red Hat Text",sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em}
 .sch .dub{background:var(--giallo);color:var(--nero);width:20px;height:20px;display:grid;place-items:center;font-size:14px;letter-spacing:0}
@@ -141,7 +141,7 @@ body.aperta{padding-bottom:64px}
 .vi li{display:grid;grid-template-columns:36px 1fr auto;gap:0 8px;padding:8px 0;border-bottom:1px solid #cfcfcf}
 .vi li:last-child{border-bottom:0}
 .q{width:26px;height:26px;border:2px solid var(--nero)}
-.q.bollicine{background:#fff7ae}.q.bianco{background:#ffd60a}.q.rosato{background:#ff8fb3}.q.rosso{background:#c40d1e}.q.dolce{background:#ff9500}.q.marsala{background:#7a3f10}.q.fortificato{background:#5b2a86}.q.liquore,.q.distillato{background:#3d3d3d}.q.altro{background:#bdbdbd}.q.non_noto{background:#fff;border-style:dashed}
+.q.bollicine{background:#fff7ae}.q.bianco{background:#ffd60a}.q.rosato{background:#ff8fb3}.q.rosso{background:#c40d1e}.q.dolce{background:#ff9500}.q.marsala{background:#7a3f10}.q.fortificato{background:#5b2a86}.q.liquore,.q.distillato{background:#3d3d3d}.q.altro,.q.analcolico{background:#bdbdbd}.q.non_noto{background:#fff;border-style:dashed}
 .vi b{font-weight:700;font-size:18px;line-height:1.25;display:block}
 .vi .an{font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:24px;line-height:1.1}
 .vi .an.sa{font-family:inherit;font-weight:500;font-size:14px;color:#333;padding-top:4px;text-align:right;line-height:1.2}
@@ -258,10 +258,10 @@ const R=/*RIASSUNTI*/;
 const $=id=>document.getElementById(id), N=MENU.length;
 const largo=()=>matchMedia("(min-width:1000px)").matches;
 const NOME_EV={quirinale:"Al Quirinale",viaggio:"In viaggio",altri:"Da altri"};
-const NOME_TIPO=Object.assign({fortificato:"fortificato",liquore:"liquore",distillato:"distillato",altro:"altra bevanda"},TIPO_VINO);
-const NON_VINO=["altro","liquore","distillato"];
-const NOME_FONTE={ufficiale:"Fonte ufficiale",archivio:"Archivio",stampa:"Dalla stampa","asta-collezione":"Da asta o collezione",cantina:"Dalla cantina",libro:"Da un libro",diario:"Fonte"};
-const SPECIALE={tipo:["MENÙ TIPO · SENZA DATA","esempio di menù, senza data né ospite"],nocena:["NON È UNA CENA DI STATO",""],fuori:["CENA ALL’ESTERO","offerta fuori dal paese, durante una visita"]};
+const NOME_TIPO=Object.assign({fortificato:"fortificato",liquore:"liquore",distillato:"distillato",analcolico:"analcolico",altro:"altra bevanda"},TIPO_VINO);
+const NON_VINO=["altro","liquore","distillato","analcolico"];
+const NOME_FONTE={ufficiale:"Fonte ufficiale",archivio:"Archivio",stampa:"Dalla stampa","asta-collezione":"Da asta o collezione",cantina:"Dalla cantina",libro:"Da un libro",blog:"Da un blog",diario:"Fonte"};
+const SPECIALE={tipo:["MENÙ TIPO · SENZA DATA","esempio di menù, senza data né ospite"],nocena:["NON È UNA CENA DI STATO",""],fuori:["CENA ALL’ESTERO","offerta fuori dal paese, durante una visita"],noospite:["OSPITE NON INDICATO","il menù non dice per chi era"]};
 const IT=m=>m.paese==="Italia", cls=m=>IT(m)?"t-"+m.ev:"t-estero";
 const annoDi=m=>m.data?m.data.slice(0,4):"senza data";
 MENU.forEach(m=>{m.piatti=m.piatti||[];m.vini=m.vini||[];m.ing=m.ing||[];m.pit=m.pit||[];m.fonti=m.fonti||[]});
@@ -352,7 +352,7 @@ function schedaHtml(i){
   if(m.vuota)segni.push(`<span class="segno">MENÙ NON TROVATO</span>`);
   if(m.da_confermare)segni.push(`<span class="segno">DA CONFERMARE</span><small>${m.sintesi?"fonte non verificata direttamente":"fonte poco affidabile"}</small>`);
   return `<div class="ling ${c}">${it?annoDi(m):esc(m.paese)+" "+(m.data?annoDi(m):"")}</div>
-<div class="capo ${c}"><div class="r1"><span>${it?NOME_EV[m.ev]+" · "+esc(m.pres):esc(m.paese)+(m.cat?" · "+esc(m.cat):"")}</span><span>${m._n}/${m._N}</span></div>
+<div class="capo ${c}"><div class="r1"><span>${it?NOME_EV[m.ev]+(m.pres?" · "+esc(m.pres):""):esc(m.paese)+(m.cat?" · "+esc(m.cat):"")}</span><span>${m._n}/${m._N}</span></div>
 <h2${m.breve.length>24?' class="lungo"':""}>${esc(m.breve)}</h2><p>${quando(m)}<br>${esc(m.luogo||"")}</p></div>
 <div class="corpo">${segni.length?`<div class="segni">${segni.join("")}</div>`:""}<p class="occ">${esc(m.occasione||"")}</p>
 ${it&&!m.ospite?"":`<p class="chi">${m.ospite?"Ospite: "+esc(m.ospite)+". ":""}${m.ospitante?"Ospita: "+esc(m.ospitante)+".":""}</p>`}
@@ -400,7 +400,7 @@ function disegnaCassetto(){
   $("conto").textContent=l.length+(l.length===1?" scheda":" schede");
   $("ambito").innerHTML=[["italia","Italia "+nIt],["estero","Estero "+(N-nIt)],["tutto","Tutto "+N]].map(a=>`<button type="button" data-amb="${a[0]}" aria-pressed="${F.amb===a[0]}">${a[1]}</button>`).join("");
   let f="";
-  if(F.amb==="italia"){const n=k=>MENU.filter(m=>m.ev===k).length,pres=[...new Set(PER.Italia.map(i=>MENU[i].pres))];
+  if(F.amb==="italia"){const n=k=>MENU.filter(m=>m.ev===k).length,pres=[...new Set(PER.Italia.map(i=>MENU[i].pres).filter(Boolean))];
     f=`<div class="f3">`+["quirinale","viaggio","altri"].map(k=>`<button type="button" data-ev="${k}" aria-pressed="${F.ev===k}"><i class="t-${k}"></i>${NOME_EV[k]} ${n(k)}</button>`).join("")+`</div><div class="${pres.length>2?"f3":"f2"}">`+pres.map(k=>`<button type="button" data-pres="${esc(k)}" aria-pressed="${F.pres===k}">${esc(k)} ${PER.Italia.filter(i=>MENU[i].pres===k).length}</button>`).join("")+`</div>`}
   if(F.amb==="estero"){const base=ESTERE.filter(m=>!F.paese||m.paese===F.paese),opz=p=>`<option value="${esc(p)}"${F.paese===p?" selected":""}>${esc(p)} (${PER[p].length})</option>`;
     f=`<div class="f1"><select id="paese" aria-label="Scegli il paese"><option value="">Tutti i paesi esteri (${ESTERE.length})</option><optgroup label="Paesi">${PAESI.map(opz).join("")}</optgroup><optgroup label="Vertici e organismi">${ORG.map(opz).join("")}</optgroup></select></div>
@@ -460,7 +460,7 @@ document.addEventListener("keydown",e=>{if(!inVista||/INPUT|SELECT/.test(e.targe
   if(e.key==="ArrowLeft")$("prima").click();if(e.key==="ArrowRight")$("dopo").click();if(e.key==="Escape")torna()});
 window.addEventListener("popstate",instrada);
 $("quante").textContent=N+" menù · "+(PAESI.length+1)+" paesi e "+ORG.length+" vertici";
-$("piede").innerHTML=PIEDE+" Menù degli altri paesi: casa reale danese (kongehuset.dk), Casa Bianca e biblioteche presidenziali degli Stati Uniti, altri siti ufficiali, archivi, raccolte di menù storici e stampa; ogni scheda porta il link alla sua fonte. Le schede segnate «da confermare» hanno una fonte debole o non verificata direttamente. «Sa d’Italia» e ingredienti sono riconosciuti dal nome del piatto: sono stime. I conti in cima alla home non comprendono le schede segnate in arancio.";
+$("piede").innerHTML=PIEDE+" Menù degli altri paesi: casa reale danese (kongehuset.dk), Casa Bianca e biblioteche presidenziali degli Stati Uniti, altri siti ufficiali, archivi, raccolte di menù storici e stampa; ogni scheda porta il link alla sua fonte. Le schede segnate «da confermare» hanno una fonte debole o non verificata direttamente. «Sa d’Italia» e ingredienti sono riconosciuti dal nome del piatto: sono stime. I conti in cima alla home lasciano fuori i menù tipo, le cene che non sono di Stato e i menù di cui non si conosce né l’ospite né l’occasione.";
 disegnaRiassunti();
 instrada();
 </script>

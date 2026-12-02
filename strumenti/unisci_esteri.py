@@ -5,7 +5,10 @@ e biblioteche presidenziali), archivi e stampa. Primo giro: danimarca.json, usa.
 area_nord.json, area_francese.json, area_mondo.json (note nei .md accanto). Secondo giro: giro2_asia_america.json,
 giro2_est.json, giro2_mediterraneo.json, giro2_storici.json (note in giro2_rapporto.md). Terzo giro: i sei
 file giro3_*.json (note in giro3_rapporto.md; "paese" può essere anche un organismo: G7, G20, NATO...).
-I file giro4_* NON sono ancora inclusi (lavoro in corso).
+Quarto giro: i sei file giro4_*.json (note in giro4_rapporto.md). I "completamenti" elencati in fondo a quel
+rapporto (per esempio i vini della cena per Pertini) sono scritti a parole, non in un file: qui NON sono applicati.
+Quando la fonte non dice chi era l'ospite ("non indicato dalla fonte": 75 menù dell'archivio dell'Eliseo)
+l'ospite diventa null e la voce è segnata con "ospite_non_indicato"; lo stesso testo nel luogo diventa null.
 
 Doppioni: due voci sono la stessa cena se hanno stesso paese, stesso giorno e ospite simile (almeno una
 parola lunga in comune) e stanno in file diversi. Vale la voce del file che viene dopo nell'elenco FILE,
@@ -40,7 +43,8 @@ Metodo: ogni voce viene portata allo stesso schema, senza cambiare i testi:
   da_confermare     true se affidabilita è "bassa", oppure se le note hanno la sigla [sintesi] e la voce
                     non è stata confermata, corretta o integrata dal ricontrollo
   verifica, verifica_dettaglio   esito e testo del ricontrollo del secondo giro (solo voci ricontrollate)
-  giro          1 o 2
+  ospite_non_indicato   true se la fonte non dice chi era l'ospite
+  giro          da 1 a 4
   doppia        id della voce del secondo giro che racconta la stessa cena (la voce resta, ma non va contata)
   file          file di provenienza
 Non scarta nulla. Si può rilanciare quante volte si vuole: riscrive il file da capo.
@@ -54,15 +58,19 @@ OUT = BASE / 'dati' / 'esteri_tutti.json'
 FILE = ['danimarca', 'usa', 'area_sud_uk', 'area_nord', 'area_francese', 'area_mondo',
         'giro2_asia_america', 'giro2_est', 'giro2_mediterraneo', 'giro2_storici',
         'giro3_africa', 'giro3_medioriente_asiacentrale', 'giro3_asia_oceania', 'giro3_europa_organismi',
-        'giro3_americhe', 'giro3_fonti_trasversali']
+        'giro3_americhe', 'giro3_fonti_trasversali',
+        'giro4_africa', 'giro4_balcani_est', 'giro4_europa_storica', 'giro4_medioriente', 'giro4_usa_giappone',
+        'giro4_francia_italiani']
 # tra due doppioni vale il file che viene dopo in FILE, tranne queste coppie (vale il primo dei due)
 PREFERITI = [('giro3_americhe', 'giro3_europa_organismi'), ('giro3_americhe', 'giro3_fonti_trasversali')]
 TIPI_VINO = {'spumante': 'bollicine', 'champagne': 'bollicine', 'liquoroso': 'fortificato'}   # nomi diversi per lo stesso tipo
 TIPI_FONTE = {'collezione/asta': 'asta-collezione'}
 ORGANISMI = {'G7', 'G20', 'NATO', 'Unione Europea', 'Comunità politica europea', 'Commonwealth (CHOGM)', 'Mercosur',
              'Vertice iberoamericano', 'Organizzazione di Shanghai per la cooperazione (SCO)'}
-ITALIANO = re.compile(r"\bital|mattarella|napolitano|ciampi|vittorio emanuele", re.I)
-PAESI = {'Comunita politica europea': 'Comunità politica europea', 'Cumbre Iberoamericana': 'Vertice iberoamericano'}
+ITALIANO = re.compile(r"\bital|mattarella|napolitano|ciampi|vittorio emanuele|emilio colombo|aldo moro", re.I)
+PAESI = {'Comunita politica europea': 'Comunità politica europea', 'Cumbre Iberoamericana': 'Vertice iberoamericano',
+         'Iugoslavia': 'Jugoslavia'}
+NON_DETTO = re.compile(r"^non indicat", re.I)   # "non indicato dalla fonte" al posto di un nome
 sys.stdout.reconfigure(encoding='utf-8')
 
 
@@ -181,6 +189,11 @@ def main():
         for m in per_file[nome]:
             note = m.get('note') or ''
             ospite = pulisci(m.get('ospite'))
+            senza_ospite = bool(ospite and NON_DETTO.search(ospite))
+            if senza_ospite:
+                ospite = None
+            if m.get('luogo') and NON_DETTO.search(m['luogo']):
+                m['luogo'] = None
             data = pulisci(m.get('data'))
             if data and not re.fullmatch(r'\d{4}(-\d{2}(-\d{2})?)?', data):
                 sys.exit('ERRORE: data in formato non previsto: %r (%s)' % (data, nome))
@@ -205,6 +218,7 @@ def main():
                 'vuota': not piatti and not vini,
                 'da_confermare': m.get('affidabilita') == 'bassa' or ('sintesi' in sigle and m.get('_verifica') not in ('confermata', 'corretta', 'integrata')),
                 'verifica': m.get('_verifica'), 'verifica_dettaglio': m.get('_verifica_dettaglio'),
+                'ospite_non_indicato': senza_ospite,
                 'giro': int(nome[4]) if nome.startswith('giro') else 1, 'doppia': None,
                 'file': nome + '.json',
             })
@@ -215,7 +229,7 @@ def main():
     print('scritto', OUT, '-', len(tutte), 'voci,', round(OUT.stat().st_size / 1024), 'KB')
     per = collections.Counter(m['paese'] for m in tutte)
     print('per paese:', ', '.join('%s %d' % x for x in per.most_common()))
-    for k in ('vuota', 'da_confermare', 'ospite_italiano', 'vino_italiano', 'doppia', 'organismo'):
+    for k in ('vuota', 'da_confermare', 'ospite_italiano', 'vino_italiano', 'doppia', 'organismo', 'ospite_non_indicato'):
         print(k + ':', sum(1 for m in tutte if m[k]))
     print('senza data o con data incompleta:', sum(1 for m in tutte if not m['data'] or len(m['data']) < 10))
     print('ospiti italiani:', '; '.join('%s %s %s' % (m['paese'], m['data'], (m['ospite'] or '')[:28]) for m in tutte if m['ospite_italiano']))

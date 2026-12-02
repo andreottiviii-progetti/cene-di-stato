@@ -1,0 +1,1069 @@
+[
+ {
+  "paese": "Paesi Bassi",
+  "data": "1970-06-02",
+  "ospitante": "Regina Giuliana (Paesi Bassi)",
+  "ospite": "Félix Houphouët-Boigny (presidente della Costa d'Avorio), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo Reale sulla Dam, Amsterdam (Krijgsraadzaal), 140 invitati",
+  "piatti": [
+   "Délices de homard à la Parisienne (tartine/delizie di astice)",
+   "Consommé aux nids d'hirondelles (consommé di nidi di rondine), paillettes al sbrinz",
+   "Paupiettes de sole Belle-Alliance (involtini di sogliola)",
+   "Selle d'agneau à la printanière (sella d'agnello primaverile)",
+   "Biscuit glacé Madeleine (semifreddo)",
+   "Friandises (piccola pasticceria)",
+   "Fruits (frutta)"
+  ],
+  "vini": [
+   {
+    "vino": "Champagne Brut",
+    "cantina": "Veuve Clicquot-Ponsardin",
+    "annata": 1964,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Pouilly-Fuissé",
+    "cantina": null,
+    "annata": 1964,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Mâconnais)"
+   },
+   {
+    "vino": "Château Nénin",
+    "cantina": "Château Nénin",
+    "annata": 1961,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pomerol)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:110612213:mpeg21:a0098"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menù e vini dall'articolo 'Vorstelijk diner' (giornale olandese, 3/6/1970, 'gisteravond' = 2 giugno; il giornale è un quotidiano nazionale di Delpher). Dettagli di tavola: tovaglia Hortensia del 1837, servizio Sèvres, argenteria con lo stemma dello Stato. Le portate sono scritte nell'articolo in abbinamento ai vini: champagne all'aperitivo/antipasto, Pouilly-Fuissé con la sogliola, Nénin con l'agnello. Data dedotta dal 'gisteravond'. [aperta]"
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1970-10-20",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Josip Broz Tito (presidente della Iugoslavia), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo Reale sulla Dam, Amsterdam (Krijgsraadzaal), 132 invitati",
+  "piatti": [
+   "Koude ham (prosciutto freddo, antipasto)",
+   "Koninginnesoep (zuppa alla regina)",
+   "Tongfilets (filetti di sogliola)",
+   "Selderie (sedano)",
+   "IJs (gelato)",
+   "Versnaperingen (dolcetti)",
+   "Fruit (frutta)"
+  ],
+  "vini": [
+   {
+    "vino": "Champagne Brut",
+    "cantina": "Veuve Clicquot-Ponsardin",
+    "annata": 1964,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ABCDDD:010836053:mpeg21:a0007"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo 'Gala-diner' del 20/10/1970, scritto la mattina stessa (annuncio del menù, non resoconto): 'vini francesi, a cominciare da uno champagne Veuve Clicquot-Ponsardin brut 1964'. Gli altri vini non sono nominati. Servizio Sèvres, musica della banda dei Marines. [aperta]"
+ },
+ {
+  "paese": "Iugoslavia",
+  "data": "1972-09-20",
+  "ospitante": "Josip Broz Tito (presidente)",
+  "ospite": "Regina Giuliana e principe Bernardo (Paesi Bassi), visita di Stato",
+  "occasione": "Cena di Stato offerta da Tito",
+  "luogo": "Palazzo Bianco, Belgrado, circa 30 invitati",
+  "piatti": [
+   "Caviale del Danubio da Kladovo",
+   "Trota di Ocrida (Ohrid)",
+   "Anatra selvatica dai boschi macedoni"
+  ],
+  "vini": [
+   {
+    "vino": "Vini iugoslavi (non nominati)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Iugoslavia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Champagne (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011198140:mpeg21:a0255"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Breve nota di giornale olandese del 21/9/1972: cena 'in piccolo gruppo di 30 persone' con specialità iugoslave 'annaffiate con vini iugoslavi e champagne'. La data della cena è dedotta dal giornale del giorno dopo (data della cena 20/9, da confermare). La stessa nota dice che la Regina avrebbe ricambiato con una cena in cui i vini arrivavano dai Paesi Bassi con l'aereo militare. [aperta]"
+ },
+ {
+  "paese": "Suriname",
+  "data": "1978-02",
+  "ospitante": "Presidente Johan Ferrier e signora (Suriname)",
+  "ospite": "Regina Giuliana e principe Bernardo (Paesi Bassi), visita ufficiale",
+  "occasione": "Galadiner e pasti ufficiali al palazzo presidenziale",
+  "luogo": "Palazzo presidenziale, Paramaribo",
+  "piatti": [
+   "Cocktail di gamberi jumbo del Suriname",
+   "Brodo ai profumi di erbe surinamesi",
+   "Pom (pollo con tuberi di tajer) con verdure e riso (piatto forte del galadiner)",
+   "Zuppa di verdure surinamese (tajerblad, okra), zuppa di arachidi, zuppa di pesce",
+   "Carne di cervo",
+   "Pollo in vari modi speziati, pasticcio di pollo surinamese",
+   "Heri-heri (pesce pescato dal principe con banane e tuberi), fagioli bruni con riso, riso con fagiolini"
+  ],
+  "vini": [
+   {
+    "vino": "Muscadet de Sèvre-et-Maine",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Loira"
+   },
+   {
+    "vino": "Beaujolais Flaminot",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Beaujolais"
+   },
+   {
+    "vino": "Chablis Moreau",
+    "cantina": "Moreau",
+    "annata": 1970,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Chablis)"
+   },
+   {
+    "vino": "Bordeaux rouge",
+    "cantina": null,
+    "annata": 1968,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux"
+   },
+   {
+    "vino": "Sauternes select",
+    "cantina": null,
+    "annata": 1968,
+    "tipo": "dolce",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Sauternes)"
+   },
+   {
+    "vino": "Château Capet",
+    "cantina": "Château Capet",
+    "annata": 1970,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux"
+   },
+   {
+    "vino": "Champagne Brut",
+    "cantina": "Pommery",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010639232:mpeg21:a0119"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo 'Koningin eet pom' (giornale olandese, 24/2/1978, da Paramaribo). Vini 'versati' durante i pasti ufficiali senza dire quale a quale: li metto tutti sotto questa voce. Le grafie di Sauternes e di Château Capet sono quelle dell'OCR e possono contenere errori. La data esatta del galadiner non è nell'articolo (febbraio 1978). [aperta]"
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1976-10-25",
+  "ospitante": "Regina Giuliana (Paesi Bassi)",
+  "ospite": "Re Carlo XVI Gustavo e regina Silvia (Svezia), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo Reale sulla Dam, Amsterdam (Krijgsraadzaal), 125 invitati",
+  "piatti": [
+   "Voorgerecht (antipasto, non specificato)",
+   "Soep (zuppa)",
+   "Schotel met vlees en groenten (piatto di carne con verdure)",
+   "IJs (gelato)",
+   "Fruit (frutta)"
+  ],
+  "vini": [
+   {
+    "vino": "Champagne (brindisi)",
+    "cantina": null,
+    "annata": 1969,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBPERS01:002930022:mpeg21:a00095"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo 'Koninklijk welkom' (giornale olandese, 26/10/1976): 'un semplice menù' e 'uno champagne millesimato 1969' per il brindisi dei due sovrani. Data = 'ieri sera'. Produttore non indicato. Ospite scandinavo, non italiano. [aperta]"
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1980-04-29",
+  "ospitante": "Regina Giuliana e principessa Beatrice (Paesi Bassi)",
+  "ospite": "Ospiti reali e capi di Stato per l'insediamento di Beatrice",
+  "occasione": "Galadiner alla vigilia dell'abdicazione/investitura",
+  "luogo": "Hotel Amstel, Amsterdam; menù dello chef I. L. Becu",
+  "piatti": [
+   "Artisjokbodems met kreeft (fondi di carciofo con astice)",
+   "Bouillon met kervel (brodo al cerfoglio)",
+   "Lamsrug op z'n Provençaals (sella d'agnello alla provenzale)",
+   "Vanille-ijs met aardbeien (gelato alla vaniglia con fragole)"
+  ],
+  "vini": [],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011200784:mpeg21:a1278"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo del 26/4/1980 ('Het galadiner: lichte maaltijd'): il cuoco ha preparato in anteprima il menù che la Regina offre 'martedì sera' (29/4) nell'Amstel Hotel. Consiglio del maresciallo di corte: menù sobrio, la Regina non ama i pasti pesanti. È un menù annunciato (foto di prova), non il resoconto della cena; vini non indicati. Non è un 'banchetto di Stato' ma una cena di gala per gli ospiti reali. [aperta]"
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1989-10",
+  "ospitante": "Regina Beatrice e principe Claus (Paesi Bassi)",
+  "ospite": "Mário Soares (presidente del Portogallo), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo reale, Paesi Bassi (luogo non indicato nel testo)",
+  "piatti": [
+   "Kreeft met groene kruidensaus (astice con salsa verde alle erbe)",
+   "Gebraden rundvleesfilet met groene peper saus, verse groenten en Parijse aardappeltjes (filetto di manzo arrosto con salsa al pepe verde)",
+   "IJsparfait met wilde bosaardbeitjes (parfait gelato con fragoline di bosco)"
+  ],
+  "vini": [
+   {
+    "vino": "Chablis",
+    "cantina": "Vau de Vey",
+    "annata": 1985,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Chablis)"
+   },
+   {
+    "vino": "Château Léoville Barton",
+    "cantina": "Léoville Barton",
+    "annata": 1976,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   },
+   {
+    "vino": "Champagne Lanson Black Label Brut",
+    "cantina": "Lanson",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010645888:mpeg21:a0518"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo 'Koninklijk onthaal licht verteerbaar' (6/10/1989). Il giornale dice che il galadiner 'è stato offerto questa settimana' al presidente portoghese (visita di Stato di Soares: ottobre 1989, data esatta non nell'articolo). Lo stesso articolo cita anche: pranzo/cena per Bush del 17/7/1989 (pasticcio di pesce con salsa all'aneto, zuppa chiara di quaglia, bistecca di vitello con funghi, gelato alle fragole; nessun vino) e un galadiner interamente vegetariano per il presidente dell'India (senza data). Vedi la voce a parte per Bush. [aperta]"
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1989-07-17",
+  "ospitante": "Regina Beatrice e principe Claus (Paesi Bassi)",
+  "ospite": "George H. W. Bush e signora (Stati Uniti), visita lampo",
+  "occasione": "Pasto ufficiale durante la visita-lampo",
+  "luogo": "Paesi Bassi (luogo non indicato)",
+  "piatti": [
+   "Vispasteitje met dillesaus (pasticcio di pesce con salsa all'aneto)",
+   "Heldere kwartelsoep (zuppa chiara di quaglia)",
+   "Kalfsbiefstuk met wilde paddestoelen (bistecca di vitello con funghi selvatici)",
+   "IJs met aardbeiensaus (gelato con salsa di fragole)"
+  ],
+  "vini": [],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010645888:mpeg21:a0518"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dallo stesso articolo del 6/10/1989: 'tijdens hun bliksembezoek aan Nederland' il 17 luglio dello stesso anno. Vini non indicati. Non è chiaro se pranzo o cena. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1986-05-13",
+  "ospitante": "Re Olav V (Norvegia)",
+  "ospite": "Regina Beatrice e principe Claus (Paesi Bassi), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo Reale, Oslo, dalle 20",
+  "piatti": [
+   "Ossestaartsoep (zuppa di coda di bue)",
+   "Visfilet (filetto di pesce)",
+   "Lamsvlees (agnello)",
+   "Ananas",
+   "Kaas (formaggi)",
+   "Fruit (frutta) e bonbons"
+  ],
+  "vini": [],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000028681:mpeg21:a0037",
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000028678:mpeg21:a0060"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo di NRC Handelsblad del 14/5/1986 (inviato a Oslo): menù descritto, nessun vino. Tavole con candelieri d'oro e rose arancioni. La corte non aveva ancora pubblicato il menù il giorno prima (articolo del 10/5). [aperta]"
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "1961-06-05",
+  "ospitante": "Regina Elisabetta II e principe Filippo",
+  "ospite": "John F. Kennedy e Jacqueline Kennedy (Stati Uniti)",
+  "occasione": "Cena a Buckingham Palace in onore dei Kennedy (dopo il viaggio a Parigi e Vienna), non un banchetto di Stato formale",
+  "luogo": "Buckingham Palace, Londra",
+  "piatti": [
+   "Cream of pea soup (crema di piselli)",
+   "Filet of sole with asparagus and hollandaise (sogliola con asparagi e olandese)",
+   "English saddle of lamb (sella d'agnello inglese)",
+   "Green beans in butter e pan-fried potatoes (fagiolini al burro, patate saltate)",
+   "Salade mimosa",
+   "Grand Marnier soufflé"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://westgarthwines.com/blogs/news/fit-for-a-president-state-dinner-pairings",
+   "https://blog.iwfs.org/?p=638"
+  ],
+  "tipo_fonte": "blog",
+  "affidabilita": "media",
+  "note": "Il menù (piatti) è dato in modo concordante da due blog di vino (Westgarth Wines, IWFS): pisello, sogliola con asparagi, agnello, soufflé al Grand Marnier. Per i vini il blog Westgarth dice espressamente che 'la lista non fu resa pubblica' e propone solo ipotesi: nessun vino registrato qui. La fonte primaria è un cartoncino fotografato (Flashbak lo mostra con una data sbagliata, 1951). I due blog non citano il documento originale. [aperta]"
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "1962-10-16",
+  "ospitante": "Regina Elisabetta II",
+  "ospite": "Re Olav V di Norvegia, visita di Stato in Gran Bretagna",
+  "occasione": "Banchetto di Stato a Holyrood House",
+  "luogo": "Palazzo di Holyroodhouse, Edimburgo, circa 100 invitati",
+  "piatti": [
+   "Flyndre (passera/sogliola di mare)",
+   "Oksefilet (filetto di manzo)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/48bf53a8ccded7494abecfbafbafae5b"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal quotidiano norvegese Fredriksstad Blad del 17/10/1962 (Biblioteca nazionale norvegese): 'il menù comprendeva tra l'altro passera e filetto di manzo'; 100 invitati, tavola con alzate e posate d'oro. Il giornale parla della cena 'al termine del programma di oggi' (quindi 16/10, data dedotta). Vini non indicati. Il testo OCR è confuso e il menù è solo 'tra l'altro'. [aperta]"
+ },
+ {
+  "paese": "Spagna",
+  "data": "1988-10-18",
+  "ospitante": "Felipe González (primo ministro)",
+  "ospite": "Regina Elisabetta II e principe Filippo (Regno Unito), visita di Stato (17-21 ottobre 1988)",
+  "occasione": "Pranzo ufficiale alla Moncloa nel corso della visita di Stato",
+  "luogo": "Palacio de La Moncloa, Salón de Columnas, Madrid",
+  "piatti": [
+   "Merluza de Fuenterrabía con almejas en salsa verde (nasello di Fuenterrabía con vongole in salsa verde, senza aglio)",
+   "Talos de txangurro al vino de uvas dulces (sfoglie di granchio al vino d'uve dolci)",
+   "Charlota de paloma torcaz (charlotte di colombaccio)",
+   "Pastas de canela / pastas de té (pasticcini alla cannella, fatti con panna invece del burro)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.directoalpaladar.com/cultura-gastronomica/menu-que-se-sirvio-unica-visita-isabel-ii-a-espana-se-me-advirtio-que-su-majestad-era-muy-exigente-pastas",
+   "https://en.wikipedia.org/wiki/State_visit_by_Elizabeth_II_to_Spain"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Cuochi: Julio González de Buitrago (Moncloa) e Juan Mari Arzak, che tolse l'aglio dalle ricette su richiesta della delegazione britannica. L'articolo di Directo al Paladar nomina solo alcune portate (non l'intero menù) e non cita vini. La cena di gala della sera prima (17/10, Palazzo Reale) e la cena di ricambio della Regina a El Pardo non hanno menù pubblicato. [aperta]"
+ },
+ {
+  "paese": "Spagna",
+  "data": "1988-10",
+  "ospitante": "Sindaco/autorità di Siviglia (ospitante non indicato)",
+  "ospite": "Regina Elisabetta II e principe Filippo (Regno Unito), visita di Stato",
+  "occasione": "Pranzo nell'Alcázar di Siviglia",
+  "luogo": "Real Alcázar, Siviglia (servizio Limoges del Comune, 1929)",
+  "piatti": [
+   "Gazpacho senza aglio né cetriolo",
+   "Fagiano (al posto dell'anatra delle paludi del Guadalquivir, già servita all'Escorial)",
+   "Altre portate non indicate: cucina andalusa dello chef Rafael Juliá"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://en.wikipedia.org/wiki/State_visit_by_Elizabeth_II_to_Spain"
+  ],
+  "tipo_fonte": "libro",
+  "affidabilita": "bassa",
+  "note": "Dalla pagina di Wikipedia sulla visita di Stato (che non cita la fonte del dettaglio e non dà la data del pranzo: tra il 19 e il 21 ottobre 1988). Pochi dettagli, nessun vino. [aperta]"
+ },
+ {
+  "paese": "Danimarca",
+  "data": "1991-10-28",
+  "ospitante": "Regina Margherita II e principe Henrik (Danimarca)",
+  "ospite": "Re Harald V e regina Sonja (Norvegia), visita di Stato",
+  "occasione": "Pranzo privato di arrivo",
+  "luogo": "Castello di Fredensborg",
+  "piatti": [
+   "Farsert piggvar (rombo chiodato farcito)",
+   "Skogduer med trøfler (colombacci con tartufi)",
+   "Ost og salat (formaggio e insalata)",
+   "Kaffe med småkaker (caffè con biscotti)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/f166bb714564b5e1da5c56450a657583"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal quotidiano norvegese Nordlandsposten del 29/10/1991 (Biblioteca nazionale): pranzo 'privato' con solo le due coppie regnanti, la regina madre Ingrid e i principi Frederik e Joachim. La sera ci fu il galadiner a Christiansborg: il menù non è nell'articolo. Data: 'lunedì' = 28/10/1991. [aperta]"
+ },
+ {
+  "paese": "Finlandia",
+  "data": "1993-03-23",
+  "ospitante": "Presidente Mauno Koivisto e signora Tellervo",
+  "ospite": "Re Harald V e regina Sonja (Norvegia), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo presidenziale, Helsinki, circa 230 invitati",
+  "piatti": [
+   "Klar vaktelsuppe (zuppa chiara di quaglia)",
+   "Strömming- og krepsgele (gelatina di aringhe del Baltico e gamberi di fiume)",
+   "Lammesadel (sella d'agnello)",
+   "Pærer kokt i multesaft (pere cotte nel succo di lampone artico)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/891d42d99f41928b50b277f41df5abc5"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal quotidiano norvegese Samhold-Velgeren del 24/3/1993 (Biblioteca nazionale). Primo giorno della visita di 3 giorni, ma l'articolo non dà la data della cena: 23/3 dedotta dal giorno di uscita. Musiche di Grieg e Sibelius; vino non menzionato. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1997-02-11",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Presidente Ólafur Ragnar Grímsson e signora Guðrún Katrín (Islanda), visita di Stato",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Castello di Akershus, Romerikssalen, Oslo, 152 invitati",
+  "piatti": [
+   "Tartar av ishavsrøye med urtesaus, omkranset av kamskjell (tartare di salmerino artico con salsa alle erbe, circondata da capesante)",
+   "Kalkunbryst med smørdampede grønnsaker, tranebærkompott og stekte nøttepoteter (petto di tacchino con verdure al vapore e burro, composta di mirtillo rosso, patate novelle fritte)",
+   "Norske oster (formaggi norvegesi)",
+   "Multekrem på multepuré (crema di lampone artico su purea di lampone artico)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/60e76591cec21a61f2e8fc9d41b7295b",
+   "https://www.nb.no/items/9941a79f4b169eb0df65fc46e2607b92",
+   "https://www.nb.no/items/0875ff7e0ef05fe89ef9362894fbb9c2"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dai giornali Fiskeribladet (13/2/1997), Fredriksstad Blad e Laagendalsposten (12/2/1997) della Biblioteca nazionale norvegese; 'martedì sera' = 11/2/1997. Il menù completo è nel Fredriksstad Blad. Colori dei fiori: blu, bianco e rosso, per la bandiera islandese e norvegese. Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "2010-06-01",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Regina Beatrice dei Paesi Bassi, visita di Stato di tre giorni",
+  "occasione": "Galadiner di Stato",
+  "luogo": "Palazzo Reale, Oslo, dalle 20",
+  "piatti": [
+   "Sjøkreps med asparges og kaviarmousseline (scampi con asparagi e mousseline di caviale)",
+   "Kalv med brisler og vårgrønnsaker (vitello con animelle e verdure primaverili)",
+   "Ost fra Munkeby og rabarbra fra Bygdø Kongsgård (formaggio di Munkeby e rabarbaro)",
+   "Rullekake fra Vesterålen med jordbærsorbet (rotolo dolce con sorbetto di fragola)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/670fad6724e79179bce3644b0f3b16e7"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Levanger-Avisa del 3/6/2010 (Biblioteca nazionale norvegese): 'martedì sera' = 1/6/2010. Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1978-07-02",
+  "ospitante": "Governo norvegese",
+  "ospite": "Re Olav V (75 anni), con circa 370 invitati",
+  "occasione": "Cena di gala del governo per il 75° compleanno del Re (non è un banchetto di Stato per un ospite straniero)",
+  "luogo": "Castello di Akershus, Oslo; banchettista: Per Sandberg del Grand Hotel",
+  "piatti": [
+   "Marinert røkelaks, farserte vaktelegg og spinat (salmone affumicato marinato, uova di quaglia farcite e spinaci)",
+   "Helstekt innbakt indrefilet med trøffelsaus (filetto intero in crosta con salsa al tartufo)",
+   "Ostekjeks, Bresse Bleu med reddik og selleri (formaggio Bresse Bleu con ravanelli e sedano)",
+   "Frisk fruktsalat Maraschino (macedonia al maraschino)",
+   "Petits fours"
+  ],
+  "vini": [
+   {
+    "vino": "Vve Amiot (grafia dell'OCR: 'Vve Amlot'; probabile spumante di Saumur)",
+    "cantina": "Veuve Amiot",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Loira (Saumur)"
+   },
+   {
+    "vino": "Château Tanesse",
+    "cantina": "Château Tanesse",
+    "annata": 1974,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Premières Côtes de Bordeaux)"
+   },
+   {
+    "vino": "Reiler vom heißen Stein (grafia OCR: 'Reiler vom hei3sen Stein')",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": "Mosella (Reil)"
+   },
+   {
+    "vino": "Champagne Brut",
+    "cantina": "Lanson",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.nb.no/items/fa944f95e61c950dec627ffa6af380c1"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dall'Østlands-Posten del 1/7/1978 (Biblioteca nazionale norvegese): menù e 'carta dei vini' pubblicati il giorno prima della cena del 2 luglio. Il testo OCR è sporco: i vini sono 'Vve Amlot', 'Ch. Tanesse 1974', 'Reiler vom hei3sen Stein', 'Champagne Lanson Brut'; le correzioni (Veuve Amiot, Heißen Stein) sono mie e vanno ricontrollate sulla pagina originale. L'annata 1974 è accanto a Château Tanesse. La radio trasmise la cena in diretta. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1983-04-26",
+  "ospitante": "Re Olav V di Norvegia (in visita di Stato in Spagna)",
+  "ospite": "Re Juan Carlos e regina Sofia (Spagna) e circa 300 invitati",
+  "occasione": "Cena di gala offerta dal Re di Norvegia ai sovrani spagnoli durante la sua visita di Stato a Madrid (menù solo annunciato; il paese ospitante è la Norvegia, il luogo è il palazzo spagnolo)",
+  "luogo": "Palazzo del Pardo, Madrid",
+  "piatti": [
+   "Salmone norvegese portato in aereo (altre portate non indicate)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/a2ac27e64d8330ad729c46927f1746ba"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Dal quotidiano norvegese Tønsbergs Blad del 23/4/1983 (Biblioteca nazionale): programma della visita, annunciato 'martedì sera' (26/4/1983) il galadiner offerto da Olav V a El Pardo (prima cena di questo tipo dopo che il palazzo è stato aperto come residenza ufficiale per le visite di Stato). Il menù, secondo l'articolo, 'comprenderà tra l'altro salmone norvegese portato per via aerea'. Voce solo di annuncio: va riconfermata con un resoconto del giorno dopo. [aperta]"
+ },
+ {
+  "paese": "Spagna",
+  "data": "2015-03-02",
+  "ospitante": "Re Felipe VI e regina Letizia",
+  "ospite": "Juan Manuel Santos (presidente della Colombia) e signora, visita di Stato",
+  "occasione": "Cena di gala",
+  "luogo": "Palazzo Reale, Madrid, circa 110 invitati",
+  "piatti": [
+   "Panceta ibérica en caldo de trufa con boletus (pancetta iberica in brodo di tartufo con porcini)",
+   "Carabinero con ensalada de contrastes y caviar de aceite (gambero carabinero con insalata di contrasti e caviale d'olio)",
+   "Bacalao confitado con zanahoria, naranja y changurro (baccalà confit con carota, arancia e granchio)",
+   "Postre de chocolate con toques de café colombiano (dessert al cioccolato con caffè colombiano)"
+  ],
+  "vini": [
+   {
+    "vino": "Vini nazionali spagnoli (non nominati)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Spagna",
+    "regione_vino": null
+   },
+   {
+    "vino": "Cava (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Spagna",
+    "regione_vino": "Catalogna"
+   }
+  ],
+  "fonti": [
+   "https://www.hola.com/realeza/casa_espanola/2015030277202/reyes-espana-cena-gala-colombia/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Rivista Hola, 2/3/2015: l'articolo dice solo 'vini nazionali e cava', senza nomi, cantine né annate. La data è quella dell'articolo (cena il giorno dopo il ricevimento a El Pardo). [aperta]"
+ },
+ {
+  "paese": "Messico",
+  "data": "2015-06-29",
+  "ospitante": "Enrique Peña Nieto e signora Angélica Rivera",
+  "ospite": "Re Felipe VI e regina Letizia (Spagna), visita di Stato",
+  "occasione": "Cena di Stato",
+  "luogo": "Palazzo Nazionale, Città del Messico (Patio de Honor)",
+  "piatti": [
+   "Ceviches (ceviche)",
+   "Crema de hoja santa con queso de cabra (crema di hoja santa con formaggio di capra)",
+   "Pescado a la veracruzana (pesce alla veracruzana)",
+   "Biscotti o crème brûlée de mamey (biscotti oppure crème brûlée di mamey)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.quien.com/realeza/2015/06/30/los-detalles-de-la-cena-de-gala-en-honor-a-los-reyes-de-espana"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Rivista messicana Quién, 30/6/2015: la cena è 'il giorno precedente' (data dedotta). Nessun vino nominato nell'articolo. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2013-03-11",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Abdullah Gül e signora Hayrünnisa Gül (Turchia), visita di Stato 11-13 marzo 2013",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Spetskålsrullad fylld med pilgrimsmousseline och Kamtjatka-krabba, forellromsvinägrett och jungfrusallad (involtino di cavolo cappuccio con mousseline di capesante e granchio reale, vinaigrette di uova di trota, insalata)",
+   "Gösfilé stekt på skinnsidan med smörsås, svart tryffelrisotto och karamelliserad endive (filetto di lucioperca con burro fuso, risotto al tartufo nero, indivia caramellata)",
+   "Helstekt oxfilé från Nobisgårdar med schalottenlökskrisp, oxsvanssås, sotad purjolök och syrliga Puy-linser (filetto di manzo intero con scalogno croccante, salsa di coda di bue, porro, lenticchie di Puy)",
+   "Körsbärsmousse med torronekärna och kaffeglass (mousse di ciliegie con torrone e gelato al caffè)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/aldre-nyheter/2013-03-13-statsbesok-fran-turkiet"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale (13/3/2013) con il menù; nessun vino indicato. Lista ospiti anche in PDF sulla stessa pagina. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2018-01-17",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Guðni Th. Jóhannesson e signora Eliza Reid (Islanda), visita di Stato 17-19 gennaio 2018",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Confit på röding med örter, picklade granskott, forellromsvinägrett och gräslöksolja (confit di salmerino con erbe, germogli d'abete sottaceto, vinaigrette di uova di trota, olio di erba cipollina)",
+   "Smörbakad torskfilé med rökta torskkinder, brandade och pepparrotssmörsås (filetto di merluzzo al burro con guanciale di merluzzo affumicato, brandade, salsa al burro e rafano)",
+   "Helstekt dovhjortytterfilé med bräckt anklever, potatisfondant, viltsky med svart Périgordtryffel och spröda spenatblad (filetto di daino con fegato d'anatra, patate fondant, salsa di selvaggina al tartufo nero, spinaci)",
+   "Citronmousse med yoghurtglass och maränger (mousse al limone con gelato allo yogurt e meringhe)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/aldre-nyheter/2018-01-17-statsbesok-fran-island---dag-1"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale (primo giorno della visita); nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2019-06-14",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Moon Jae-in e signora Kim Jung-sook (Corea del Sud), visita di Stato 14-15 giugno 2019",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Vit sparris med kräm på ramslök, älvdalsrom, crudité på rädisor och rågkrisp (asparagi bianchi con crema di aglio orsino, uova di coregone di Älvdalen, ravanelli, cracker di segale)",
+   "Smörbakad gös, Puylinser, saltbakade betor och blåmusselsås (lucioperca al burro, lenticchie di Puy, barbabietole al sale, salsa di cozze)",
+   "Svensk kalvfilénoisette med örttäcke, inkokt kronärtskocka, bakad lök och dragonsky (noisette di vitello svedese in crosta d'erbe, carciofo, cipolla al forno, salsa all'dragoncello)",
+   "Rabarbermousse med inkokt rabarber, glass på gräddfil och salta chokladsmulor (mousse di rabarbaro, gelato di panna acida, briciole di cioccolato salato)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/aldre-nyheter/2019-06-14-statsbesok-fran-republiken-korea---dag-1"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale (primo giorno della visita); nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2024-04-23",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Alexander Stubb e signora Suzanne Innes-Stubb (Finlandia), visita di Stato 23-24 aprile 2024",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Färsk stenbitsrom med blomkål, primörer, dillolja, hollandaise och citron (uova fresche di lompo con cavolfiore, verdure primaverili, olio d'aneto, olandese, limone)",
+   "Isländsk marulk med spritärter, confiterad potatis, svartvinbärsblad och lättrökt smörsås (rana pescatrice islandese con piselli, patate confit, foglie di ribes nero, salsa al burro leggermente affumicata)",
+   "Vårlamm från Mälardalen med salvia, rosmarin, ramslök, lavendel, kronärtskocka barigoule och lammsky (agnello primaverile del Mälardalen con salvia, rosmarino, aglio orsino, lavanda, carciofo alla barigoule)",
+   "Inkokt rabarber med tahitivanilj, citronverbena och myskmadra (rabarbaro cotto con vaniglia di Tahiti, cedrina e asperula)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/nyheter/2024-04-24-statsbesok-fran-finland"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale (24/4/2024); nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2025-05-06",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Halla Tómasdóttir e marito Björn Skúlason (Islanda), visita di Stato 6-8 maggio 2025",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Inkokt kronärtskocka och ramslök med Wrångebäcksost och timjansvinägrett (carciofo cotto e aglio orsino con formaggio Wrångebäck e vinaigrette al timo)",
+   "Lättrökt regnbågslax med nässlor, fänkålsfrön och primörer (trota iridea leggermente affumicata con ortiche, semi di finocchio e verdure primaverili)",
+   "Färserad skånsk kyckling med grillad kycklingsky, rostad vitlök och rosmarin (pollo scanese farcito con salsa di pollo grigliato, aglio arrostito e rosmarino)",
+   "Rabarber med vårblomster, brynt smörkaka, kardemumma och gräddfilssorbet (rabarbaro con fiori di primavera, torta al burro dorato, cardamomo, sorbetto di panna acida)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/nyheter/2025-05-06-statsbesok-fran-island"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale; la pagina è del 6/5/2025, giorno di apertura della visita; il galadinner è la sera del primo giorno (data della cena dedotta). Nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2013-10-01",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Aníbal Cavaco Silva e signora Maria (Portogallo), visita di Stato",
+  "occasione": "Galamiddag di Stato (circa 160 invitati)",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Anisdoftande havskräftssoppa med löjromsravioli och ångkokt fänkål (zuppa di scampi all'anice con ravioli di uova di coregone e finocchio al vapore)",
+   "Helstekt vildfångad piggvar med beurre blanc smaksatt med brynt smör, rostad spetskål och bakad gulbeta från Nobis gårdar (rombo selvatico intero con beurre blanc, cavolo cappuccio arrostito, barbabietola gialla)",
+   "Helstekt dovhjortytterfilé med sensommartryffelsky, höstens svampkompott, körsbärspotatis och krispig rödbeta (filetto di daino con salsa al tartufo estivo, composta di funghi, patatine, barbabietola croccante)",
+   "Äpple- och chokladterrin med äpplesorbet och Calvadoskaramell (terrina di mela e cioccolato con sorbetto di mela e caramello al calvados)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/aldre-nyheter/2013-10-03-statsbesok-fran-portugal"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale. Nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2015-11-04",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Béji Caïd Essebsi e signora Saida (Tunisia), visita di Stato",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Sotad och lättrökt öring med blomkålsvariation, syrligt höstäppelmos och Västervikssenapsdressing (trota affumicata con cavolfiore, purè di mele d'autunno, salsa di senape)",
+   "Torskfilé bakad i brynt smör med ingefärsdoftande räksås, karamelliserad svartrot och dillpotatispuré (merluzzo al burro con salsa ai gamberetti e zenzero, scorzonera caramellata, purè all'aneto)",
+   "Helstekt renkalvytterfilé med honungsstekt spetskål, timjanstekt säsongssvamp, viltsky smaksatt med grönpeppar från Madagaskar (filetto di vitello di renna con cavolo al miele, funghi al timo, salsa di selvaggina al pepe verde)",
+   "Hjortronmousse och sorbet med nougatkrisp, hjortronskum och karamell med Lakkalikör (mousse e sorbetto di lampone artico con croccante di nocciola e liquore Lakka)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/aldre-nyheter/2015-11-04-statsbesok-fran-tunisien---dag-1"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale. Tra gli invitati la rappresentante del Quartetto del dialogo nazionale tunisino (Nobel per la pace 2015). Nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2022-05-17",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Presidente Sauli Niinistö e signora Jenni Haukio (Finlandia), visita di Stato",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Charred mackerel from Bohuslän, iced consommé of cucumber and gooseberry with aromatic herbs and flowers (sgombro di Bohuslän scottato, consommé ghiacciato di cetriolo e uva spina)",
+   "Confit of rainbow trout from Åland with asparagus from Gotland, buttered asparagus juice and trout roe (trota iridea delle Åland con asparagi di Gotland e uova di trota)",
+   "Fillet of veal 'Oscar II' with langoustines from Fjällbacka, spring vegetables with tarragon and truffled veal gravy (filetto di vitello alla Oscar II con scampi di Fjällbacka)",
+   "Vanilla-infused forced rhubarb with rhubarb mousse, almonds, sorrel sorbet and wild chamomile (rabarbaro alla vaniglia, mousse di rabarbaro, mandorle, sorbetto di acetosa, camomilla)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/english/archive/news/2022-05-17-state-visit-from-finland"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale in inglese. Nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "2024-05-06",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Re Frederik X e regina Mary (Danimarca), visita di Stato",
+  "occasione": "Galamiddag di Stato",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Dillkokt havskräfta med pepparrot, aquavit, gräslök, västerbottenost och kummin (scampi all'aneto con rafano, aquavit, erba cipollina, formaggio Västerbotten e cumino)",
+   "Stekt mälargös med inkokt vit sparris, vilda örter och nässelvelouté (lucioperca del Mälaren con asparagi bianchi, erbe selvatiche, vellutata di ortica)",
+   "Färserad kalv med toppmurklor, dragonört, sherry, primörer och toppmurklor 'a la crème' (vitello farcito con spugnole, dragoncello, sherry, verdure primaverili)",
+   "Havtorn med pistagekrokant, örtsorbet och brynt smör (olivello spinoso con croccante di pistacchio, sorbetto alle erbe, burro nocciola)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kungahuset.se/arkiv/nyheter/2024-05-06-statsbesok-fran-danmark"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Pagina ufficiale della Casa reale. Nessun vino indicato. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1991-06-23",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Governo, Storting, Corte suprema, Chiesa, Parlamento sami e titolari del Gran Croce di Sant'Olav (Trondheim)",
+  "occasione": "Cena di gala dopo la benedizione del Re a Trondheim",
+  "luogo": "Stiftsgården, Trondheim; quattro sale con un membro della famiglia reale a ciascuna",
+  "piatti": [
+   "Andegalantine med grønn pepper og appelsinsaus (galantina d'anatra con pepe verde e salsa all'arancia)",
+   "Piggvar og laksefilet med frisk spinat og Noilly Prat-saus (rombo chiodato e filetto di salmone con spinaci freschi e salsa al Noilly Prat)",
+   "Ostesvaner (formaggi)",
+   "Grand Marnier-mousse med friske frukter"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/166e1ef824e09b3eca102900fef01c24"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Nationen del 24/6/1991 (Biblioteca nazionale). Il menù c'è, il vino no. Il servizio da tavola e i candelabri furono portati con il treno dal Palazzo di Oslo. Il giornale dice 'ieri' per la cerimonia della benedizione (23/6/1991, data dedotta dal giorno di uscita). 'Ostesvaner' è lettura incerta di una riga spezzata nel testo OCR. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1991-10-31",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Regina Margherita II e principe Henrik (Danimarca), cena di ricambio al termine della visita di Stato",
+  "occasione": "Galamiddag di ricambio offerta dal Re di Norvegia a Copenaghen",
+  "luogo": "Moltkes Palæ, Copenaghen, circa 200 invitati",
+  "piatti": [
+   "Norsk laks (salmone norvegese)",
+   "Sitronsorbet (sorbetto al limone)",
+   "Reinsdyrsadel (sella di renna)",
+   "Ostekanapeer (canapè al formaggio)",
+   "Soufflé à la Skaugum"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/206210f528d66ce99a0adba3f55b4c88"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Samhold-Velgeren del 31/10/1991 (Biblioteca nazionale): 'giovedì sera' = 31/10. Posate, bicchieri, servizio e candelabri portati da Oslo; i piatti da pesce erano un dono danese a Haakon VII e Maud del 1906. Vini non indicati. La cena di gala danese del 28/10 a Christiansborg: menù non trovato. [aperta]"
+ },
+ {
+  "paese": "Svezia",
+  "data": "1992-05-12",
+  "ospitante": "Re Carlo XVI Gustavo e regina Silvia (Svezia)",
+  "ospite": "Re Harald V e regina Sonja (Norvegia), visita di Stato",
+  "occasione": "Galamiddag di Stato (circa 160 invitati; prima cena ufficiale della principessa Victoria)",
+  "luogo": "Palazzo Reale di Stoccolma, Karl XI:s galleri (ricevimento nel Vita Havet)",
+  "piatti": [
+   "Gåslever- och grönsakspastej (pâté di fegato d'oca e verdure)",
+   "Ångkokt Vätternröding (salmerino del lago Vättern al vapore)",
+   "Fryst grapefrukt (pompelmo ghiacciato)",
+   "Stekt lammsadel (sella d'agnello arrosto)",
+   "Färska hjortron/multer (lamponi artici freschi)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/2a12be28251c6c79772c9fbd17a9ddfd",
+   "https://www.nb.no/items/02eaaf1d050f42da051cdc3809e74ca4"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dai giornali norvegesi Østlands-Posten e Haugesunds Avis del 13/5/1992 (Biblioteca nazionale): cena 'ieri sera' (12/5/1992, data dedotta). Servizio con motivi svedese-norvegesi. Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1992-05-13",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Re Carlo XVI Gustavo e regina Silvia (Svezia), cena di ricambio",
+  "occasione": "Galamiddag di ricambio offerta dal Re di Norvegia a Stoccolma",
+  "luogo": "Operakällaren, Stoccolma, circa 200 invitati",
+  "piatti": [
+   "Røkelaks (salmone affumicato)",
+   "Rypesufflé (soufflé di pernice bianca)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/36113625c8f769732ed6f327365de650"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Oppland Arbeiderblad del 14/5/1992 (Biblioteca nazionale): menù di soli prodotti norvegesi, 'tra l'altro' salmone affumicato e soufflé di pernice bianca (le altre portate non sono elencate). Servizi e fiori portati da Oslo. Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Islanda",
+  "data": "1992-09-07",
+  "ospitante": "Presidente Vigdís Finnbogadóttir",
+  "ospite": "Re Harald V e regina Sonja (Norvegia), visita di Stato",
+  "occasione": "Galamiddag di Stato (primo giorno di visita)",
+  "luogo": "Hotel Saga, Reykjavik, circa 200 invitati",
+  "piatti": [
+   "Viltbuljong (consommé di selvaggina)",
+   "Laks- og hummerrulade (rotolo di salmone e astice)",
+   "Lammesadel (sella d'agnello)",
+   "Kastanje- og sjokoladeplater (dolce di castagne e cioccolato)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/ea06acf350278f10cf810663b16351dd"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Romerikes Blad dell'8/9/1992 (Biblioteca nazionale): 'ieri, primo giorno della visita'; cena a mezzanotte quasi, con un tavolo d'onore e tavoli piccoli. Data dedotta (7/9/1992). Il giorno dopo il Re di Norvegia ricambiò con una cena (menù non trovato). Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1992-10-13",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Regina Margherita II e principe Henrik (Danimarca), visita di Stato",
+  "occasione": "Galamiddag di Stato (180 invitati)",
+  "luogo": "Palazzo Reale, Oslo, sala da ballo e sala delle feste",
+  "piatti": [
+   "Viltsuppe (zuppa di selvaggina)",
+   "Gratinert røkelaks og champagnesorbet (salmone affumicato gratinato e sorbetto allo champagne)",
+   "Elgfilet «Sikkilsdalen» (filetto d'alce della Sikkilsdalen)",
+   "Vaniljeisparfait med multer (parfait alla vaniglia con lamponi artici)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/dca5119f4d584143b30e58fc965d35e4",
+   "https://www.nb.no/items/92fb614f6766b8dce964415b4d5f84c2"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dai giornali Romerikes Blad e Hamar Arbeiderblad del 14/10/1992 (Biblioteca nazionale): 'solo piatti norvegesi'; l'alce, secondo il giornale, forse 'abbattuto dal Re stesso' (supposizione del cronista). Data dedotta (13/10/1992). Vini non indicati, salvo il sorbetto allo champagne. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1993-10-26",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Presidente Vigdís Finnbogadóttir (Islanda), visita di Stato",
+  "occasione": "Galamiddag di Stato (176 invitati)",
+  "luogo": "Palazzo Reale, Oslo, sala delle feste all'ultimo piano",
+  "piatti": [
+   "Høstsalat (insalata d'autunno)",
+   "Gratinert gravlaks fylt med kamskjell (salmone marinato gratinato farcito di capesante)",
+   "Elgfilet Sikkilsdalen (filetto d'alce)",
+   "Ostesymfoni (sinfonia di formaggi)",
+   "Multemousse-parfait (parfait di lampone artico)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/0a1b5d567e5faa00b22d35784b5303c5",
+   "https://www.nb.no/items/80e6b85980f0f4b6b4c4d343e149725d"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dai giornali Drammens Tidende e Telemark Arbeiderblad del 27/10/1993 (Biblioteca nazionale): l'alce fu abbattuto dal Re stesso (dato esplicito nel Telemark Arbeiderblad). Ultimo corteo guidato dal maresciallo di corte Langlete. Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1999-03-16",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Presidente Nelson Mandela (Sudafrica) e Graça Machel, visita di Stato",
+  "occasione": "Galamiddag di Stato (194 invitati)",
+  "luogo": "Palazzo Reale, Oslo, sala da pranzo grande",
+  "piatti": [
+   "Lettsaltet, røkt reinsdyrplomme (carne di renna leggermente salata e affumicata)",
+   "Hvitvinsdampet piggvarfilet (filetto di rombo chiodato al vapore di vino bianco)",
+   "Helstekt ytrefilet av kalv (controfiletto di vitello intero arrosto)",
+   "Snøfrisk mousse med pasjonsfrukt og friske bær (mousse al frutto della passione con frutti di bosco)"
+  ],
+  "vini": [
+   {
+    "vino": "Vino bianco sudafricano (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Sudafrica",
+    "regione_vino": null
+   },
+   {
+    "vino": "Vino rosso di origine spagnola (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Spagna",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.nb.no/items/30f8476f63aa71d8fd8458c0e9d1f223",
+   "https://www.nb.no/items/e086e9321db3903e85e105cd58974a28",
+   "https://www.nb.no/items/0a047ec4c843df864e5fc27d684a6d33"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dai giornali Dagsavisen, Varden e Tønsbergs Blad del 17/3/1999 (Biblioteca nazionale): 'ieri sera' (16/3/1999, data dedotta). 'In onore degli ospiti' fu servito un vino bianco sudafricano; il vino rosso era spagnolo; nomi e annate non indicati. Tra gli invitati Helge Ingstad e Thor Heyerdahl. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1999-03-22",
+  "ospitante": "Re Harald V e regina Sonja (Norvegia)",
+  "ospite": "Presidente Árpád Göncz (Ungheria), visita di Stato di tre giorni",
+  "occasione": "Galamiddag di Stato (194 invitati)",
+  "luogo": "Palazzo Reale, Oslo, dalle 20",
+  "piatti": [
+   "Terrine med røkelaks og trollkrabbe (terrina di salmone affumicato e granchio reale)",
+   "Butterdeigsinnbakt kveitefilet (filetto di halibut in crosta di pasta sfoglia)",
+   "Rosastekt reinsdyrfilet (filetto di renna al sangue)",
+   "Terte på aprikos og jordbær (crostata di albicocche e fragole)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/f4d82e1d2cdc00188fee87420d591a82"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Dagsavisen del 23/3/1999 (Biblioteca nazionale): cena 'alle 20' del giorno prima (22/3/1999, data dedotta dal tenore dell'articolo). Il giorno dopo il governo offrì un pranzo a Akershus. Vini non indicati. [aperta]"
+ },
+ {
+  "paese": "Norvegia",
+  "data": "1982-09-21",
+  "ospitante": "Governo norvegese (primo ministro Kåre Willoch)",
+  "ospite": "Re Olav V (25 anni di regno), con ministri e invitati",
+  "occasione": "Cena di gala del governo per il 25° anniversario di regno di Olav V (non è un banchetto per un ospite straniero)",
+  "luogo": "Castello di Akershus, Oslo",
+  "piatti": [
+   "Hummer Akershus (astice, antipasto)",
+   "Helstekt oksefilet Bordelaise (filetto di manzo intero con salsa bordolese)",
+   "Stangselleri Normanna (sedano a gambo)",
+   "Ananas Aurora med jordbærpuré (ananas con purea di fragole)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nb.no/items/9f9175ee63e94f65a9e58604e08c7837"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Dal giornale Hamar Arbeiderblad del 22/9/1982 (Biblioteca nazionale): menù della cena di gala 'ieri sera' (21/9/1982, data dedotta; 21/9/1957 fu l'inizio del regno di Olav V). Vini non indicati. [aperta]"
+ }
+]

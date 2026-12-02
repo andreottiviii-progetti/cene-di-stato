@@ -1,0 +1,442 @@
+[
+ {
+  "paese": "Etiopia",
+  "data": "1954-11-04",
+  "ospitante": "Haile Selassie I, imperatore d'Etiopia (cena di ricambio)",
+  "ospite": "Regina Giuliana e principe Bernardo dei Paesi Bassi, ministri e autorità olandesi",
+  "occasione": "Cena imperiale offerta dall'imperatore alla regina durante la sua visita di Stato nei Paesi Bassi (la sera dopo il banchetto di Corte)",
+  "luogo": "Hotel des Indes, L'Aia (sala arredata come una stanza del palazzo imperiale di Addis Abeba, 'territorio etiopico per una sera')",
+  "piatti": [
+   "Consommé double en tasse (consommé doppio in tazza)",
+   "Filets de sole Polignac (filetti di sogliola in bianco, salsa al vino bianco con funghi e tartufi)",
+   "Carré de veau Orloff (carré di vitello, purea Soubise, tartufi, verdure fini)",
+   "Céleris Bordelaise (cuori di sedano brasati in salsa al vino rosso, con midollo)",
+   "Soufflé glacé aux avelines (parfait gelato alle nocciole su zoccoli di ghiaccio, con piccola pasticceria)",
+   "Corbeille de fruits (cestino di frutta)",
+   "Moka, liqueurs (caffè e liquori)"
+  ],
+  "vini": [
+   {
+    "vino": "Johannisberger Erntebringer Riesling",
+    "cantina": null,
+    "annata": 1953,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": "Rheingau"
+   },
+   {
+    "vino": "Charmes-Chambertin",
+    "cantina": null,
+    "annata": 1947,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Côte de Nuits)"
+   },
+   {
+    "vino": "Taittinger Coronation Réservé Rosé Brut",
+    "cantina": "Taittinger",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000041434:mpeg21:a0042:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMHCO02:163750141:mpeg21:a00150:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000625030:mpeg21:a00098:ocr",
+   "http://resolver.kb.nl/resolve?urn=ABCDDD:010843688:mpeg21:a0168:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "Quattro giornali olandesi (5-6 novembre 1954, Delpher) riportano lo stesso menù e gli stessi tre vini: ottimo riscontro. Giovedì sera, 4 novembre 1954. L'albergo fu trasformato con 300-400 metri di stoffa per ricreare il palazzo di Addis Abeba; un giornale spiega che mancava il tipico idromele etiope e che si mangiava all'europea. La Corte olandese aveva dato il suo banchetto il giorno prima (già nei dati sotto Paesi Bassi). Tutti i testi letti da OCR di giornale: qualche lettera può essere errata, ma menù e annate coincidono nelle quattro versioni. Un solo dubbio: il Taittinger è scritto 'Coronation Réservé Rosé Brut' senza annata. [aperta]"
+ },
+ {
+  "paese": "Liberia",
+  "data": "1956-10-17",
+  "ospitante": "William V. S. Tubman, presidente della Liberia, e signora Tubman (cena di ricambio)",
+  "ospite": "Regina Giuliana, principe Bernardo e principessa Beatrice dei Paesi Bassi; ministro-presidente Drees e altre autorità",
+  "occasione": "Cena di gala offerta dal presidente liberiano al termine della sua visita di Stato nei Paesi Bassi",
+  "luogo": "Residenza del ministro (gezant) di Liberia, Wilhelminalaan 2, Wassenaar (Paesi Bassi)",
+  "piatti": [
+   "Caviar mallosol sur socle (caviale mallosol)",
+   "Consommé de queue de kangourou (consommé di coda di canguro)",
+   "Suprême de turbot Bayard (supreme di rombo)",
+   "Noisettes de chevreuil grand veneur, pommes Macaire (nocciole di capriolo, patate Macaire)",
+   "Joluf rice (riso jollof, piatto dell'Africa occidentale)",
+   "Timbale de camembert",
+   "Charlotte glacée sultane (charlotte gelata)",
+   "Corbeille de fruits (cestino di frutta)"
+  ],
+  "vini": [
+   {
+    "vino": "Krug Brut",
+    "cantina": "Krug",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Schloss Vollrads",
+    "cantina": "Schloss Vollrads",
+    "annata": 1952,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": "Rheingau"
+   },
+   {
+    "vino": "Nuits-Cailles",
+    "cantina": null,
+    "annata": 1929,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Nuits)"
+   },
+   {
+    "vino": "Heidsieck Monopole Red Top",
+    "cantina": "Heidsieck & Co Monopole",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMRHCE02:163622016:mpeg21:a00067:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMRANM03:048406016:mpeg21:a00051:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000389015:mpeg21:a00029:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "Serata di mercoledì 17 ottobre 1956 (stampa del 17 e 18 ottobre, Delpher). Un giornale del 17 dà il menù in anticipo, due del 18 lo confermano a cena avvenuta, con le annate (Krug 1947). Il menù-cartoncino aveva la copertina bianca con lo stemma della Liberia in oro. 'Nuits-Cailles 1929' è scritto così in tutti e tre i testi: probabilmente 'Nuits Les Cailles' (premier cru di Nuits-Saint-Georges), ma non è certo. Il banchetto della Corte olandese per Tubman (15/10/1956) è già nei dati sotto Paesi Bassi. [aperta]"
+ },
+ {
+  "paese": "Costa d'Avorio",
+  "data": "1970-06-03",
+  "ospitante": "Félix Houphouët-Boigny, presidente della Costa d'Avorio (contro-cena, 'contra-diner')",
+  "ospite": "Regina Giuliana e principe Bernardo dei Paesi Bassi; 90 invitati",
+  "occasione": "Cena di ricambio del presidente ivoriano durante la sua visita di Stato nei Paesi Bassi (2-4 giugno 1970)",
+  "luogo": "Sala degli Specchi (spiegelzaal), Amstel Hotel, Amsterdam; frutta e fiori fatti arrivare in aereo dalla Costa d'Avorio",
+  "piatti": [
+   "Avocat Ivoire (insalata di frutta con avocado, fondi di carciofo e cuori di palma)",
+   "Tassette Asperge (consommé di asparagi; secondo il giornale l'unico piatto olandese)",
+   "Pesce 'San Pedro' con scampi (piatto che prende il nome dal porto ivoriano di San Pedro; il testo OCR è incompleto)",
+   "Pintade rôtie forestière (faraona arrosto alla boscaiola con champignon; la faraona è molto allevata in Costa d'Avorio)",
+   "Ananas Grand-Bassam (gelato all'ananas ivoriano con frutta tipica come la papaia)",
+   "Caffè, cognac, liquori"
+  ],
+  "vini": [
+   {
+    "vino": "Château du Nozet (Pouilly-Fumé)",
+    "cantina": "Château du Nozet",
+    "annata": 1967,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Loira (Pouilly-sur-Loire)"
+   },
+   {
+    "vino": "Pouilly-Fumé",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Loira"
+   },
+   {
+    "vino": "Château Montrose",
+    "cantina": "Montrose",
+    "annata": 1962,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Estèphe)"
+   },
+   {
+    "vino": "Secondo vino rosso (nome troncato dall'OCR: 'St...')",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Pol Roger (champagne)",
+    "cantina": "Pol Roger",
+    "annata": 1961,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000033220:mpeg21:a0034:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Articolo di NRC del 5 giugno 1970 (Delpher), 'Onder de keizerskroon de vruchten van de Ivoorkust'. Il testo OCR è mutilato in più punti (colonne tagliate): il nome del secondo rosso è perso ('St...'), l'annata del Pol Roger è letta come 1961 ma il testo è sporco, il piatto di pesce 'San Pedro' è incompleto. 'Château du Nozet MC 1967' potrebbe essere un errore di lettura di 'Château du Nozet, Pouilly-Fumé 1967'. Il giornale aggiunge che il menù del giorno prima (cena della Corte al Palazzo sul Dam, nella Krijgsraadzaal) aveva cocktail, sogliola, agnello, ecc.: quella è già coperta sotto Paesi Bassi o da cercare. [aperta]"
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "2010-03-03",
+  "ospitante": "Regina Elisabetta II",
+  "ospite": "Jacob Zuma, presidente del Sudafrica (visita di Stato 2-5 marzo 2010)",
+  "occasione": "Banchetto di Stato per il presidente sudafricano",
+  "luogo": "Buckingham Palace, Londra",
+  "piatti": [
+   "Pavé de saumon Glamis (salmone)",
+   "Noisettes d'agneau Narbonnaise; courgettes jaunes et vertes sautées; pommes forestière; salade (nocciole di agnello alla narbonese, zucchine, patate, insalata)",
+   "Sablé aux pommes de Sandringham (frolla con mele di Sandringham)",
+   "Fruits de dessert"
+  ],
+  "vini": [
+   {
+    "vino": "Pol Roger White Label Brut Réserve NV",
+    "cantina": "Pol Roger",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Puligny-Montrachet 1er Cru Les Referts",
+    "cantina": "Louis Jadot",
+    "annata": 2002,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Côte de Beaune)"
+   },
+   {
+    "vino": "Château Lynch-Bages",
+    "cantina": "Lynch-Bages",
+    "annata": 1986,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   },
+   {
+    "vino": "Louis Roederer Carte Blanche Demi-Sec",
+    "cantina": "Louis Roederer",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Royal Vintage Port",
+    "cantina": null,
+    "annata": 1963,
+    "tipo": "fortificato",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   }
+  ],
+  "fonti": [
+   "https://schiller-wine.blogspot.com/2010/03/queen-elizabeth-ii-gives-state-banquet.html"
+  ],
+  "tipo_fonte": "blog",
+  "affidabilita": "media",
+  "note": "Menù e vini letti sul blog di Dirk Würtz (Schiller Wine, 4 marzo 2010) che li riporta dal cartoncino ufficiale. Non c'è nessun vino sudafricano (come già notato dalla stampa del vino). Il Royal Vintage Port 1963 è quello messo da parte per la nascita del principe Edoardo. Cena del Regno Unito con ospite africano: aggiunta perché mancava (nei dati c'è solo il banchetto Ramaphosa 2022). [aperta]"
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "2026-03-18",
+  "ospitante": "Re Carlo III",
+  "ospite": "Bola Tinubu, presidente della Nigeria, e signora Oluremi Tinubu (visita di Stato)",
+  "occasione": "Banchetto di Stato durante il Ramadan: menù senza carne, aperitivo analcolico",
+  "luogo": "St George's Hall, Castello di Windsor",
+  "piatti": [
+   "Soft-boiled quail egg tartlet with watercress and kale and a basil sabayon (tartelletta di uovo di quaglia con crescione, cavolo riccio e zabaione al basilico)",
+   "Fillet of turbot, lobster mousse wrapped in spinach, beurre blanc sauce; sprouting broccoli with hollandaise sauce, fricassée of peas and broad beans, Jersey Royal potatoes (filetto di rombo con mousse di aragosta in spinaci, burro bianco; broccoli, piselli e fave, patate Jersey Royal)",
+   "Iced blackcurrant soufflé with red fruit coulis (soufflé gelato al ribes nero con coulis di frutti rossi)"
+  ],
+  "vini": [
+   {
+    "vino": "Sugrue South Downs Cuvée Boz Blanc de Blancs",
+    "cantina": "Sugrue South Downs",
+    "annata": 2020,
+    "tipo": "spumante",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Sussex"
+   },
+   {
+    "vino": "Bâtard-Montrachet Grand Cru Vieilles Vignes",
+    "cantina": "Domaine Vincent & François Jouard",
+    "annata": 2022,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Côte de Beaune)"
+   },
+   {
+    "vino": "Château Pichon Longueville Comtesse de Lalande",
+    "cantina": "Pichon Comtesse de Lalande",
+    "annata": 2000,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   },
+   {
+    "vino": "Louis Roederer Brut Vintage",
+    "cantina": "Louis Roederer",
+    "annata": 2000,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Dow's Vintage Port",
+    "cantina": "Dow's",
+    "annata": 1983,
+    "tipo": "fortificato",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   },
+   {
+    "vino": "Bowmore Queen's Cask (whisky)",
+    "cantina": "Bowmore",
+    "annata": 1980,
+    "tipo": "altro",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Islay"
+   },
+   {
+    "vino": "Crimson Bloom (cocktail analcolico di zobo, rosa inglese, sciroppo di ibisco e zenzero)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "analcolico",
+    "paese_vino": "Nigeria / Regno Unito",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.hellomagazine.com/royalty/890356/the-royal-first-at-the-state-banquet/",
+   "https://www.royal.uk/news-and-activity/2026-03-18/state-visit-by-the-president-and-first-lady-of-nigeria",
+   "https://www.tvcnews.tv/e-kaabo-se-daadaa-ni-king-charles-greets-tinubu-others-in-yoruba"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "Menù e vini letti su Hello! (elenco dei vini non abbinato alle portate). TVC News conferma lo zobo e il menù senza carne, e che il pranzo prima del banchetto fu saltato per il digiuno. La pagina ufficiale royal.uk (letta) non riporta il menù. Il giornale cita 'Roederer Brut Vintage 2000': preso così. Cena del Regno Unito con ospite africano, già segnalata dal giro 3 ma non inserita. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "2014-08-05",
+  "ospitante": "Barack Obama, presidente degli Stati Uniti, e Michelle Obama",
+  "ospite": "50 capi di Stato e di governo africani e il presidente della Commissione dell'Unione Africana (circa 400 invitati)",
+  "occasione": "Cena del vertice Stati Uniti-Africa (U.S.-Africa Leaders Summit), con concerto di Lionel Richie",
+  "luogo": "Grande tenda sul South Lawn, Casa Bianca, Washington",
+  "piatti": [
+   "Chilled spiced tomato soup, socca crisps, coriander oil and micro cilantro (zuppa fredda speziata di pomodoro, cracker di farina di ceci, olio al coriandolo)",
+   "Chopped farmstand vegetable salad, soured cream dressing, crispy onions, pumpkinseed vinaigrette (insalata tritata di verdure dell'orto, salsa di panna acida, cipolle croccanti, vinaigrette ai semi di zucca)",
+   "Grilled dry-aged beef, chermoula and crispy plantains; braised summer greens; sweet potatoes; coconut milk (manzo frollato alla griglia con chermoula e platano fritto, verdure estive brasate, patate dolci, latte di cocco)",
+   "Cappuccino fudge cake, Madagascar vanilla scented papaya, salted caramel sauce (torta fudge al cappuccino, papaya alla vaniglia del Madagascar, salsa al caramello salato)"
+  ],
+  "vini": [
+   {
+    "vino": "Sauvignon Blanc 'Napa Valley'",
+    "cantina": "Black Coyote (Ernest Bates, ora Vanessa Robledo)",
+    "annata": 2013,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa Valley)"
+   },
+   {
+    "vino": "Pinot Noir 'Las Alturas'",
+    "cantina": "Vision Cellars (Mac McDonald)",
+    "annata": 2010,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Santa Lucia Highlands)"
+   },
+   {
+    "vino": "Brut 'Monticello'",
+    "cantina": "Thibaut-Janisson",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "Virginia"
+   }
+  ],
+  "fonti": [
+   "http://media.npr.org/documents/2014/aug/menu.pdf",
+   "https://www.npr.org/sections/thesalt/2014/08/05/337998149/obama-hosts-white-house-dinner-for-african-heads-of-state",
+   "https://www.decanter.com/wine-news/opinion/the-editors-blog/obama-promotes-african-american-winemakers-at-summit-7888"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Programma ufficiale della Casa Bianca (PDF diffuso da NPR), letto io: sostituisce le prime informazioni di stampa (NPR parlava di wagyu e di sole due vini; il cartoncino dice manzo frollato alla griglia e aggiunge un terzo vino, lo spumante della Virginia). Decanter conferma le due cantine di proprietà afroamericana (Black Coyote e Vision Cellars) scelte per il vertice. Cena a tavoli per circa 400 invitati, con 50 capi di Stato africani e il presidente della Commissione UA; concerto di Lionel Richie. [aperta]"
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1994-10-04",
+  "ospitante": "Bill Clinton, presidente degli Stati Uniti, e Hillary Rodham Clinton",
+  "ospite": "Nelson Mandela, presidente del Sudafrica (con la figlia Zindzi Mandela-Hlongwane)",
+  "occasione": "Cena di Stato per il primo presidente nero del Sudafrica, seguita da un concerto di Whitney Houston nel Giardino delle Rose",
+  "luogo": "East Room, Casa Bianca, Washington",
+  "piatti": [
+   "Layered late summer vegetables with lemongrass and red curry (verdure di fine estate a strati, citronella e curry rosso)",
+   "Halibut with sesame crust, carrot juice broth (halibut in crosta di sesamo, brodo di succo di carota)",
+   "Bibb endive and watercress with New York wild ripened cheese (indivia Bibb e crescione con formaggio stagionato di New York)",
+   "Granadilla sherbet, lychees and raspberries, apple sabayon, cookies (sorbetto di granadilla, litchi e lamponi, zabaione di mele, biscotti)"
+  ],
+  "vini": [
+   {
+    "vino": "Viognier",
+    "cantina": "Joseph Phelps",
+    "annata": 1993,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California"
+   },
+   {
+    "vino": "Chardonnay",
+    "cantina": "Peter Michael",
+    "annata": 1991,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma)"
+   },
+   {
+    "vino": "Tête de Cuvée",
+    "cantina": "Piper Sonoma",
+    "annata": 1985,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma)"
+   }
+  ],
+  "fonti": [
+   "https://www.clintonlibrary.gov/education/ceremonial-head-state",
+   "https://www.clintonlibrary.gov/sites/default/files/images/mandelastatedinnermenu.jpg",
+   "https://stories.state.gov/dinner-is-served/eat/halibut/"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "alta",
+  "note": "Cartoncino ufficiale della Casa Bianca (Clinton Presidential Library): letto io sull'immagine, con data martedì 4 ottobre 1994. Il sito della biblioteca spiega che curry rosso e halibut sono un omaggio alla cucina sudafricana, mentre il formaggio di New York è prodotto americano. Granadilla = frutto della passione. Il sito del Dipartimento di Stato conferma halibut con crosta di sesamo. Nei dati USA già esistenti questa cena non risultava. [aperta]"
+ },
+ {
+  "paese": "Egitto",
+  "data": "1936-07-10",
+  "ospitante": "Regina madre Nazli d'Egitto (vedova di re Fuad I)",
+  "ospite": "Invitati non nominati (colazione di corte)",
+  "occasione": "Colazione di corte, tre mesi dopo la morte di re Fuad I",
+  "luogo": "Palazzo di Edfina, Delta del Nilo (Egitto)",
+  "piatti": [
+   "Hors d'oeuvre varié (antipasti misti)",
+   "Sou-beurek aux poulets (sfoglia salata di pollo e formaggio)",
+   "Dinde au riz à l'Égyptienne (petto di tacchino con riso pilaf al pomodoro e melanzana)",
+   "Bamias à la Turque (gombo al forno con pomodoro e cipolla)",
+   "Agneau de lait Chawerma (agnello da latte arrosto alla shawarma)",
+   "Salade à l'Orientale (insalata di riso allo zafferano con cipolla, peperone, pomodoro e olive)",
+   "Bissara verte (purea di fave fresche)",
+   "Ekmek kataif au kaimak (dolce di pasta kataifi con rosa, panna rappresa e pistacchi)",
+   "Bombe à la Princesse (bomba gelato al caffè con torta al maraschino, meringa e frutta)",
+   "Friandises (petit fours); dessert"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.royal-menus.com/copy-of-royal-menus-khedive-egyptqueen-nazli-egypt-luncheon-menu-1936"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "Il menù è scritto in francese ma i piatti sono egiziani e turchi (il sito li spiega). Il cartoncino ha lo stemma reale in rilievo colorato a mano ed è firmato dalla regina Nazli. Nessun vino sul menù. Non è una cena di Stato: è una colazione di corte della regina madre, ma documenta la tavola reale egiziana. Il sito (collezione privata di Jake Smith) non indica gli ospiti. [aperta]"
+ }
+]
