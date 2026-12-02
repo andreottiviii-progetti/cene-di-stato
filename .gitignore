@@ -1,0 +1,12 @@
+# appunti di lavoro e bozze: restano solo sul PC
+CLAUDE.md
+JOURNAL.md
+bozze/
+pagina/g_anteprima.html
+pagina/g_appoggio*.html
+strumenti/ricevitore.py
+strumenti/scatta_bozze.py
+.claude/
+__pycache__/
+node_modules/
+*.log

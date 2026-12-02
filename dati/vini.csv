@@ -1,0 +1,128 @@
+﻿data;presidente;tipo;luogo;occasione;vino;cantina;annata;origine;riferimento
+2008-03-02;Napolitano;viaggio;Marche;Visita alla Regione Marche;Bianchello del Metauro Celso;Guerrieri;;diario (testo);EVENT-002-023393
+2008-03-02;Napolitano;viaggio;Marche;Visita alla Regione Marche;Guerriero Nero;Guerrieri;;diario (testo);EVENT-002-023393
+2008-03-02;Napolitano;viaggio;Marche;Visita alla Regione Marche;Vino Passito Dorato;Garofoli;;diario (testo);EVENT-002-023393
+2008-03-26;Napolitano;viaggio;Friuli Venezia Giulia;Centenario del Cantiere navale di Monfalcone e altri impegni;Malvasia Collio;Kante;;diario (testo);EVENT-002-023510
+2008-03-26;Napolitano;viaggio;Friuli Venezia Giulia;Centenario del Cantiere navale di Monfalcone e altri impegni;Ribolla Gialla;;;diario (testo);EVENT-002-023510
+2008-03-31;Napolitano;viaggio;Lazio/Toscana (da verificare);85° anniversario dell'Aeronautica Militare e 60° della Costituzione;Bianco Terre di Franciacorta;Terre di Ducco;;diario (testo);EVENT-002-023523
+2008-03-31;Napolitano;viaggio;Lazio/Toscana (da verificare);85° anniversario dell'Aeronautica Militare e 60° della Costituzione;Chardonnay Le Bruniche;Tenuta di Nozzole;;diario (testo);EVENT-002-023523
+2008-04-28;Napolitano;viaggio;Bolzano;Avvio scavo della Galleria di base del Brennero;Sauvignon Prail;Cantina Colterenzo;2006;diario (testo);EVENT-002-023614
+2008-04-28;Napolitano;viaggio;Bolzano;Avvio scavo della Galleria di base del Brennero;Chardonnay Sanct Valentin;Cantina San Michele Appiano;2005;diario (testo);EVENT-002-023614
+2008-04-28;Napolitano;viaggio;Bolzano;Avvio scavo della Galleria di base del Brennero;Moscato Rosa;Franz Haas;2002;diario (testo);EVENT-002-023614
+2008-11-04;Napolitano;viaggio;Padova;Giornata dell'Unità nazionale, Redipuglia - Vittorio Veneto - Padova (pranzo privato in prefettura);Sauvignon del Friuli;Rodaro;;diario (testo);EVENT-002-023472
+2008-11-04;Napolitano;viaggio;Padova;Giornata dell'Unità nazionale, Redipuglia - Vittorio Veneto - Padova (pranzo privato in prefettura);Moscato Fior d'arancio;;;diario (testo);EVENT-002-023472
+2011-01-26;Napolitano;altri;Roma;Pranzo offerto dalla Fondazione Italia-Cina;Sharis (Chardonnay e Ribolla gialla IGT delle Venezie);Livio Felluga (dedotta);2009;diario (immagine);EVENT-002-023151
+2011-01-26;Napolitano;altri;Roma;Pranzo offerto dalla Fondazione Italia-Cina;Vertigo (Merlot e Cabernet Sauvignon IGT Venezia Giulia);Livio Felluga (dedotta);2009;diario (immagine);EVENT-002-023151
+2011-01-31;Napolitano;viaggio;Milano/Bergamo;Museo del Novecento, commemorazione di Padoa-Schioppa, visita a Bergamo;Faber;La Cantalupa;;diario (testo);EVENT-002-023203
+2011-01-31;Napolitano;viaggio;Milano/Bergamo;Museo del Novecento, commemorazione di Padoa-Schioppa, visita a Bergamo;Terre di Franciacorta Ronco della Seta;Compagnoni;;diario (testo);EVENT-002-023203
+2011-01-31;Napolitano;viaggio;Milano/Bergamo;Museo del Novecento, commemorazione di Padoa-Schioppa, visita a Bergamo;Moscato d'Asti Lumine;Ca' de Gal;;diario (testo);EVENT-002-023203
+2011-03-18;Napolitano;viaggio;Milano;150° dell'Unità d'Italia a Torino, Milano e Varese;Breganze Bi Di Bi;F. Maculan;2009;diario (testo);EVENT-002-023538
+2011-03-18;Napolitano;viaggio;Milano;150° dell'Unità d'Italia a Torino, Milano e Varese;Merlot Pasquale;Caschia Ronchetto (da verificare);2007;diario (testo);EVENT-002-023538
+2011-03-18;Napolitano;viaggio;Milano;150° dell'Unità d'Italia a Torino, Milano e Varese;Moscato S. Stefano;;2009;diario (testo);EVENT-002-023538
+2011-05-11;Napolitano;viaggio;Firenze;Visita alla città di Firenze;Silentium;Cantine Aliani;;diario (testo);EVENT-002-023848
+2011-05-11;Napolitano;viaggio;Firenze;Visita alla città di Firenze;Chianti Classico;Tenuta di Nozzole;;diario (testo);EVENT-002-023848
+2011-06-10;Napolitano;viaggio;La Spezia;93ª Festa della Marina;Vermentino Colli di Luni Etichetta nera;;2010;diario (testo);EVENT-002-024099
+2011-10-06;Napolitano;viaggio;Aosta;Visita a Biella, Aosta e Cuneo;Vin Mousseux Refrain Dry;Quatremillemètres;;diario (testo);EVENT-002-023435
+2011-10-06;Napolitano;viaggio;Aosta;Visita a Biella, Aosta e Cuneo;Torrette Supérieur;Frères Grosjean;;diario (testo);EVENT-002-023435
+2011-12-09;Napolitano;viaggio;Napoli (da verificare);Convegno 'Le Accademie Nazionali e la Storia d'Italia';Fiano;Feudi di San Gregorio;;diario (testo);EVENT-002-024043
+2012-04-25;Napolitano;viaggio;Pesaro;67° anniversario della Liberazione, Pesaro e Recanati;Vini regionali in abbinamento;;;diario (testo);EVENT-002-023799
+2012-06-07;Napolitano;viaggio;Veneto (Venezia);Zone terremotate dell'Emilia e 94° della Marina a Venezia;Serprino Colli Euganei;;;diario (testo);EVENT-002-024101
+2012-06-07;Napolitano;viaggio;Veneto (Venezia);Zone terremotate dell'Emilia e 94° della Marina a Venezia;Bianco Colli Euganei DOC;Montegrande;;diario (testo);EVENT-002-024101
+2012-06-07;Napolitano;viaggio;Veneto (Venezia);Zone terremotate dell'Emilia e 94° della Marina a Venezia;Moscato Fior d'arancio spumante;;;diario (testo);EVENT-002-024101
+2012-09-21;Napolitano;viaggio;Siena (Pontignano);XX Convegno di Pontignano 'Regno Unito e Italia';Chianti Colli Senesi DOCG;;;diario (testo);EVENT-002-023310
+2012-09-21;Napolitano;viaggio;Siena (Pontignano);XX Convegno di Pontignano 'Regno Unito e Italia';Chianti Classico DOCG;;;diario (testo);EVENT-002-023310
+2012-09-21;Napolitano;viaggio;Siena (Pontignano);XX Convegno di Pontignano 'Regno Unito e Italia';Vino Nobile di Montepulciano DOCG;;;diario (testo);EVENT-002-023310
+2012-09-21;Napolitano;viaggio;Siena (Pontignano);XX Convegno di Pontignano 'Regno Unito e Italia';Brunello di Montalcino DOCG;;;diario (testo);EVENT-002-023310
+2012-11-19;Napolitano;viaggio;Napoli, Palazzo Reale;Pranzo in onore dei presidenti di Polonia (Komorowski) e Germania (Gauck);Biancolella d'Ischia Frassitelli;Casa d'Ambra;;diario (testo);EVENT-002-023761
+2012-11-19;Napolitano;viaggio;Napoli, Palazzo Reale;Pranzo in onore dei presidenti di Polonia (Komorowski) e Germania (Gauck);Furore;Cantine Marisa Cuomo;;diario (testo);EVENT-002-023761
+2012-11-19;Napolitano;viaggio;Napoli, Palazzo Reale;Pranzo in onore dei presidenti di Polonia (Komorowski) e Germania (Gauck);Passito Mel;Cantine Caggiano;;diario (testo);EVENT-002-023761
+2012-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Fiano di Avellino Pietracalda;Feudi di San Gregorio;2011;diario (testo);EVENT-002-024036
+2012-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Taurasi riserva;Di Meo;2004;diario (testo);EVENT-002-024036
+2012-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Passito di Pantelleria Ben Ryé;Donnafugata;;diario (testo);EVENT-002-024036
+2012-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Franciacorta;Bellavista;;diario (testo);EVENT-002-024036
+2013-02-06;Napolitano;viaggio;Milano;San Vittore e conferenza ISPI;Falanghina;Feudi di San Gregorio;;diario (testo);EVENT-002-023194
+2013-02-06;Napolitano;viaggio;Milano;San Vittore e conferenza ISPI;Franciacorta Gran Cuvée Nectar;Bellavista;;diario (testo);EVENT-002-023194
+2013-03-06;Napolitano;quirinale;Quirinale;Colazione con il presidente del Myanmar Thein Sein;Vigna di Gabri;Donnafugata;;diario (testo);EVENT-002-023399
+2013-03-06;Napolitano;quirinale;Quirinale;Colazione con il presidente del Myanmar Thein Sein;Taurasi;Di Meo;;diario (testo);EVENT-002-023399
+2013-03-24;Napolitano;viaggio;Toscana (Sant'Anna di Stazzema);Commemorazione dell'eccidio di Sant'Anna di Stazzema con il presidente tedesco Gauck;Vini regionali in abbinamento;;;diario (testo);EVENT-002-023529
+2013-06-09;Napolitano;viaggio;Bologna (da verificare);Concerto in onore di Claudio Abbado (Orchestra Mozart);Terre Bianche Cuvée;Sella & Mosca;;diario (testo);EVENT-002-024011
+2013-06-09;Napolitano;viaggio;Bologna (da verificare);Concerto in onore di Claudio Abbado (Orchestra Mozart);Marchese di Villamarina Alghero DOC;Sella & Mosca;;diario (testo);EVENT-002-024011
+2013-06-09;Napolitano;viaggio;Bologna (da verificare);Concerto in onore di Claudio Abbado (Orchestra Mozart);Malvasia dei Colli Bolognesi;Vallania;;diario (testo);EVENT-002-024011
+2013-06-26;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Fiano di Avellino Pietracalda;Feudi di San Gregorio;;diario (immagine);EVENT-002-024094
+2013-06-26;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Dolcetto di Dogliani;Poderi Luigi Einaudi;;diario (immagine);EVENT-002-024094
+2013-06-26;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Moscato di Pantelleria Kabir;Donnafugata;;diario (immagine);EVENT-002-024094
+2013-07-07;Napolitano;altri;Milano;Sessione istituzionale 'Verso Expo 2015';Mombrione - Collina del Milanese;;;diario (immagine);EVENT-002-024126
+2013-07-07;Napolitano;altri;Milano;Sessione istituzionale 'Verso Expo 2015';Montebiotto - Collina del Milanese;;;diario (immagine);EVENT-002-024126
+2013-10-22;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Vigna di Gabri;Donnafugata;;diario (immagine);EVENT-002-023260
+2013-10-22;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Lacrima di Morro d'Alba Superiore;Lucchetti;;diario (immagine);EVENT-002-023260
+2013-10-22;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Privilegio;Feudi di San Gregorio;;diario (immagine);EVENT-002-023260
+2013-12-12;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Gavi di Rovereto;Michele Chiarlo;;diario (immagine);EVENT-002-023699
+2013-12-12;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Morellino di Scansano;Biondi Santi;;diario (immagine);EVENT-002-023699
+2013-12-12;Napolitano;quirinale;Quirinale;Colazione con il Governo (Letta) prima del Consiglio europeo;Marsala Superiore riserva 20 anni Solera;De Bartoli;;diario (immagine);EVENT-002-023699
+2013-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Greco di Tufo;Feudi di San Gregorio;;diario (testo);EVENT-002-023828
+2013-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Sagrantino di Montefalco 25 anni;Arnaldo Caprai;;diario (testo);EVENT-002-023828
+2013-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Marsala Superiore riserva;De Bartoli;1987;diario (testo);EVENT-002-023828
+2013-12-28;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Giulio Ferrari Riserva del Fondatore;Ferrari (Lunelli);;diario (testo);EVENT-002-023828
+2014-02-19;Napolitano;quirinale;Quirinale;Colazione con i Reali del Belgio Filippo e Matilde;Gavi di Gavi Rovereto;Michele Chiarlo;;diario (immagine);EVENT-002-023274
+2014-02-19;Napolitano;quirinale;Quirinale;Colazione con i Reali del Belgio Filippo e Matilde;Flaccianello della Pieve;Fontodi;;diario (immagine);EVENT-002-023274
+2014-02-19;Napolitano;quirinale;Quirinale;Colazione con i Reali del Belgio Filippo e Matilde;Passito di Pantelleria Ben Ryé;Donnafugata;;diario (immagine);EVENT-002-023274
+2014-02-25;Napolitano;viaggio;Catania;Impegni a Catania;Vignammare;Barraco;2012;diario (testo);EVENT-002-023337
+2014-02-25;Napolitano;viaggio;Catania;Impegni a Catania;Grillo;Barraco (da verificare);2008;diario (testo);EVENT-002-023337
+2014-02-25;Napolitano;viaggio;Catania;Impegni a Catania;Nero d'Avola;Barraco (da verificare);2011;diario (testo);EVENT-002-023337
+2014-03-14;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Chianti Classico riserva;Vignamaggio;;diario (immagine);EVENT-002-023453
+2014-03-14;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Marsala Superiore riserva;De Bartoli;1987;diario (immagine);EVENT-002-023453
+2014-03-15;Napolitano;viaggio;Cassino;70° della distruzione di Cassino;Vermentino di Sardegna;;;diario (testo);EVENT-002-023466
+2014-03-15;Napolitano;viaggio;Cassino;70° della distruzione di Cassino;Sangiovese delle Marche;;;diario (testo);EVENT-002-023466
+2014-03-18;Napolitano;quirinale;Quirinale;Colazione per i nuovi cardinali italiani;Dolcetto di Dogliani;Poderi Luigi Einaudi;;diario (immagine);EVENT-002-023505
+2014-03-18;Napolitano;quirinale;Quirinale;Colazione per i nuovi cardinali italiani;Marsala Superiore riserva;De Bartoli;1987;diario (immagine);EVENT-002-023505
+2014-03-27;Napolitano;quirinale;Quirinale;Colazione con il presidente degli Stati Uniti Barack Obama;Abbazia di Rosazzo;Livio Felluga;2011;diario (testo);EVENT-002-023609
+2014-03-27;Napolitano;quirinale;Quirinale;Colazione con il presidente degli Stati Uniti Barack Obama;San Leonardo;Tenuta San Leonardo;1999;diario (testo);EVENT-002-023609
+2014-03-27;Napolitano;quirinale;Quirinale;Colazione con il presidente degli Stati Uniti Barack Obama;Marsala Superiore Riserva;De Bartoli;1987;diario (testo);EVENT-002-023609
+2014-04-03;Napolitano;quirinale;Quirinale;Colazione con la regina Elisabetta II e il principe Filippo;Lugana Il Sestante;Tommasi;;diario (testo);EVENT-002-023700
+2014-04-03;Napolitano;quirinale;Quirinale;Colazione con la regina Elisabetta II e il principe Filippo;Brunello di Montalcino magnum;San Polo;2008;diario (testo);EVENT-002-023700
+2014-04-28;Napolitano;quirinale;Quirinale;Colazione con il presidente della Polonia Komorowski;Vermentino della Riviera Ligure;Serre - Lupi;;diario (testo);EVENT-002-023790
+2014-04-28;Napolitano;quirinale;Quirinale;Colazione con il presidente della Polonia Komorowski;Rosso di Montalcino;Col d'Orcia;;diario (testo);EVENT-002-023790
+2014-04-28;Napolitano;quirinale;Quirinale;Colazione con il presidente della Polonia Komorowski;Marsala Superiore riserva;De Bartoli;1987;diario (testo);EVENT-002-023790
+2014-06-17;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Fiano di Avellino Pietracalda;Feudi di San Gregorio;;diario (immagine);EVENT-002-022990
+2014-06-17;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Dolcetto di Dogliani;Poderi Luigi Einaudi;;diario (immagine);EVENT-002-022990
+2014-07-06;Napolitano;viaggio;Friuli Venezia Giulia (Redipuglia) e Slovenia;Messa da Requiem a Redipuglia e visita in Slovenia;Metodo Classico 1648;Angoris;;diario (testo);EVENT-002-023132
+2014-07-06;Napolitano;viaggio;Friuli Venezia Giulia (Redipuglia) e Slovenia;Messa da Requiem a Redipuglia e visita in Slovenia;Friuli Isonzo Malvasia;Cantina Produttori Cormòns;;diario (testo);EVENT-002-023132
+2014-07-06;Napolitano;viaggio;Friuli Venezia Giulia (Redipuglia) e Slovenia;Messa da Requiem a Redipuglia e visita in Slovenia;Collio Friulano;Azienda Agricola Raccaro;;diario (testo);EVENT-002-023132
+2014-07-06;Napolitano;viaggio;Friuli Venezia Giulia (Redipuglia) e Slovenia;Messa da Requiem a Redipuglia e visita in Slovenia;Cili;Azienda Felcaro;;diario (testo);EVENT-002-023132
+2014-07-06;Napolitano;viaggio;Friuli Venezia Giulia (Redipuglia) e Slovenia;Messa da Requiem a Redipuglia e visita in Slovenia;Colli Orientali del Friuli Picolit;Livio Felluga;;diario (testo);EVENT-002-023132
+2014-07-14;Napolitano;quirinale;Quirinale;Colazione con il presidente dell'Azerbaigian Ilham Aliyev;Vermentino della Riviera Ligure;Serre - Lupi;;diario (testo);EVENT-002-023171
+2014-07-14;Napolitano;quirinale;Quirinale;Colazione con il presidente dell'Azerbaigian Ilham Aliyev;Lacrima di Morro d'Alba Guardengo;Luchetti;;diario (testo);EVENT-002-023171
+2014-07-14;Napolitano;quirinale;Quirinale;Colazione con il presidente dell'Azerbaigian Ilham Aliyev;Passito di Pantelleria Bukkuram;De Bartoli;;diario (testo);EVENT-002-023171
+2014-09-10;Napolitano;quirinale;Quirinale;Colazione con il presidente della Tunisia Moncef Marzouki;Greco di Tufo;Feudi di San Gregorio;;diario (testo);EVENT-002-023249
+2014-09-10;Napolitano;quirinale;Quirinale;Colazione con il presidente della Tunisia Moncef Marzouki;Sassoalloro;Biondi Santi;;diario (testo);EVENT-002-023249
+2014-09-10;Napolitano;quirinale;Quirinale;Colazione con il presidente della Tunisia Moncef Marzouki;Passito di Pantelleria Ben Ryé;Donnafugata;;diario (testo);EVENT-002-023249
+2014-10-15;Napolitano;quirinale;Quirinale (da verificare);Pranzo per i capi di Stato e di governo del vertice ASEM;Ferrari Perlé;Ferrari (Tenute Lunelli);2007;diario (immagine);EVENT-002-023454
+2014-10-15;Napolitano;quirinale;Quirinale (da verificare);Pranzo per i capi di Stato e di governo del vertice ASEM;Villa Margon;Tenute Lunelli;;diario (immagine);EVENT-002-023454
+2014-10-15;Napolitano;quirinale;Quirinale (da verificare);Pranzo per i capi di Stato e di governo del vertice ASEM;Teuto;Tenute Lunelli;;diario (immagine);EVENT-002-023454
+2014-10-15;Napolitano;quirinale;Quirinale (da verificare);Pranzo per i capi di Stato e di governo del vertice ASEM;Passito di Montefalco Sagrantino;Tenute Lunelli;;diario (immagine);EVENT-002-023454
+2014-10-22;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Verdicchio dei Castelli di Jesi;Azienda Santa Barbara;;diario (immagine);EVENT-002-023493
+2014-10-22;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Lacrima di Morro d'Alba;Lucchetti;;diario (immagine);EVENT-002-023493
+2014-11-05;Napolitano;quirinale;Quirinale;Colazione con il presidente della Finlandia Sauli Niinistö;Vermentino di Gallura;Funtanaliras;;diario (testo);EVENT-002-023649
+2014-11-05;Napolitano;quirinale;Quirinale;Colazione con il presidente della Finlandia Sauli Niinistö;Montefalco Rosso;Arnaldo Caprai;;diario (testo);EVENT-002-023649
+2014-11-19;Napolitano;quirinale;Quirinale;Colazione con i Reali di Spagna Felipe VI e Letizia;Terre Alte;Livio Felluga;;diario (testo);EVENT-002-023752
+2014-11-19;Napolitano;quirinale;Quirinale;Colazione con i Reali di Spagna Felipe VI e Letizia;Dolcetto di Dogliani;Poderi Luigi Einaudi;;diario (testo);EVENT-002-023752
+2014-12-17;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Greco di Tufo;Feudi di San Gregorio;;diario (immagine);EVENT-002-023854
+2014-12-17;Napolitano;quirinale;Quirinale;Colazione con il Governo (Renzi) prima del Consiglio europeo;Rosso di Montalcino;Col d'Orcia;;diario (immagine);EVENT-002-023854
+2014-12-29;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Ribolla gialla;Pighin;;diario (testo);EVENT-002-023922
+2014-12-29;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Aglianico del Vulture;Cantine del Notaio;;diario (testo);EVENT-002-023922
+2014-12-29;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Marsala Superiore riserva;De Bartoli;1987;diario (testo);EVENT-002-023922
+2014-12-29;Napolitano;quirinale;Quirinale;Pranzo di fine anno con Segretario generale e collaboratori;Giulio Ferrari Riserva del Fondatore;Ferrari (Lunelli);;diario (testo);EVENT-002-023922
+2017-11-30;Mattarella;quirinale;Quirinale;Pranzo per il presidente del Libano Michel Aoun;Vino del Friuli Venezia Giulia;;;stampa;https://www.gustoh24.it/presidente-mattarella-buon-lavoro-e-lora-del-pranzo-al-quirinale/
+2017-11-30;Mattarella;quirinale;Quirinale;Pranzo per il presidente del Libano Michel Aoun;Vino della Calabria;;;stampa;https://www.gustoh24.it/presidente-mattarella-buon-lavoro-e-lora-del-pranzo-al-quirinale/
+2019-03-22;Mattarella;quirinale;Quirinale;Cena di Stato per Xi Jinping;Trentodoc Perlé Nero Riserva;Ferrari;;stampa;https://www.ferraritrento.com/en/toasting-with-ferrari-for-the-visit-of-the-chinese-president-xi-jinping-to-quirinale/
+2024-06-13;Mattarella;viaggio;Castello Svevo, Brindisi;Cena offerta da Mattarella ai leader del G7;Franciacorta Annamaria Clementi;Ca' del Bosco;2015;stampa;https://www.dire.it/13-06-2024/1052809-g7-per-i-leader-cena-di-pesce-ecco-il-menu-offerto-da-mattarella/
+2024-06-13;Mattarella;viaggio;Castello Svevo, Brindisi;Cena offerta da Mattarella ai leader del G7;Fiano;Tenuta Bocca di Lupo (Antinori);;stampa;https://www.dire.it/13-06-2024/1052809-g7-per-i-leader-cena-di-pesce-ecco-il-menu-offerto-da-mattarella/
+2024-06-13;Mattarella;viaggio;Castello Svevo, Brindisi;Cena offerta da Mattarella ai leader del G7;Furia di Calafuria;Masseria Maime (Antinori);;stampa;https://www.dire.it/13-06-2024/1052809-g7-per-i-leader-cena-di-pesce-ecco-il-menu-offerto-da-mattarella/
+2024-06-13;Mattarella;viaggio;Castello Svevo, Brindisi;Cena offerta da Mattarella ai leader del G7;Moscato di Trani Estasi;Franco Di Filippo;;stampa;https://www.dire.it/13-06-2024/1052809-g7-per-i-leader-cena-di-pesce-ecco-il-menu-offerto-da-mattarella/
+2025-04-09;Mattarella;quirinale;Quirinale, Salone delle Feste;Cena di Stato per Re Carlo III e la Regina Camilla;Trentodoc Ferrari Riserva Lunelli;Ferrari (Lunelli);2016;stampa;https://winenews.it/it/dalle-bollicine-trentodoc-ferrari-alletna-bianco-donnafugata-tutti-i-vini-del-re_555091/
+2025-04-09;Mattarella;quirinale;Quirinale, Salone delle Feste;Cena di Stato per Re Carlo III e la Regina Camilla;Etna Bianco Sul Vulcano;Donnafugata;;stampa;https://winenews.it/it/dalle-bollicine-trentodoc-ferrari-alletna-bianco-donnafugata-tutti-i-vini-del-re_555091/
+2025-04-09;Mattarella;quirinale;Quirinale, Salone delle Feste;Cena di Stato per Re Carlo III e la Regina Camilla;Biancolella d'Ischia Vigna del Lume;Cantine Mazzella;;stampa;https://winenews.it/it/dalle-bollicine-trentodoc-ferrari-alletna-bianco-donnafugata-tutti-i-vini-del-re_555091/
+2025-04-09;Mattarella;quirinale;Quirinale, Salone delle Feste;Cena di Stato per Re Carlo III e la Regina Camilla;Moscato Rosa Pasithea Rosa;Girlan;;stampa;https://winenews.it/it/dalle-bollicine-trentodoc-ferrari-alletna-bianco-donnafugata-tutti-i-vini-del-re_555091/
+2026-02-05;Mattarella;altri;Fabbrica del Vapore, Milano;Cena di gala per i capi di Stato all'apertura di Milano-Cortina 2026;Venezia Giulia Dut'un;Vie di Romans;2022;stampa;https://winenews.it/it/la-cucina-dei-cerea-nel-piatto-chicche-enoiche-italiane-nel-calice-per-il-via-a-milano-cortina_581808/
+2026-02-05;Mattarella;altri;Fabbrica del Vapore, Milano;Cena di gala per i capi di Stato all'apertura di Milano-Cortina 2026;Rosso del Sebino Maurizio Zanella;Ca' del Bosco;2021;stampa;https://winenews.it/it/la-cucina-dei-cerea-nel-piatto-chicche-enoiche-italiane-nel-calice-per-il-via-a-milano-cortina_581808/
+2026-02-05;Mattarella;altri;Fabbrica del Vapore, Milano;Cena di gala per i capi di Stato all'apertura di Milano-Cortina 2026;Ben Ryé;Donnafugata;2023;stampa;https://winenews.it/it/la-cucina-dei-cerea-nel-piatto-chicche-enoiche-italiane-nel-calice-per-il-via-a-milano-cortina_581808/

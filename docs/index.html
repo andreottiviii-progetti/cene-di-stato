@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="I menù di 50 pranzi e cene ufficiali del Quirinale, 2008-2026: piatti, vini, annate e cantine, dal Diario storico e dalla stampa.">
+<meta property="og:title" content="Le cene di Stato">
+<meta property="og:description" content="I menù di 50 pranzi e cene ufficiali del Quirinale, 2008-2026: piatti, vini, annate e cantine, dal Diario storico e dalla stampa.">
+<meta name="theme-color" content="#8C1032">
+<title>Le cene di Stato · i vini del Quirinale</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Schibsted+Grotesk:ital,wght@0,400..800;1,400..600&display=swap">
+<style>
+:root{
+  color-scheme: light;
+  --amaranto:#8C1032;
+  --amaranto-scuro:#4E0719;
+  --rosa:#FFD3DC;
+  --rosa-ink:#4A0018;
+  --ambra:#FFAA22;
+  --ambra-fondo:#F6A91C;
+  --mosto:#3A1500;
+  --mosto-medio:#7A3300;
+  --crema-ambra:#FFF0CC;
+  --viola:#33186E;
+  --viola-ink:#F0E8FF;
+  --lilla:#C9B3FF;
+  --uva:#A374FF;
+  --mare:#06555C;
+  --schiuma:#D8F7EF;
+  --corallo:#FF7A57;
+  --bianco:#FFFFFF;
+  --inchiostro:#1C0A26;
+  --grigio:#675C70;
+  --campo:#F3EEFF;
+  --disp:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;
+  --testo:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bianco);color:var(--inchiostro);font-family:var(--testo);font-size:17px;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.involucro{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.misura{max-width:1160px;margin:0 auto}
+.disp{font-family:var(--disp);font-stretch:78%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- apertura ---------- */
+.eroe{background:var(--amaranto);color:var(--rosa);padding:14px 0 56px}
+.testata{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding-bottom:18px}
+.testata b{font-family:var(--disp);font-stretch:85%;font-size:15px;letter-spacing:.04em}
+.eroe-griglia{display:grid;gap:22px}
+.occhiello{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ambra)}
+.eroe h1{font-family:var(--disp);font-stretch:76%;font-weight:760;font-size:clamp(31px,8.7vw,74px);line-height:1;letter-spacing:-.015em;margin:0;color:#FFE9EE}
+.eroe h1 em{font-style:normal;color:var(--ambra)}
+.carta-menu{background:var(--rosa);color:var(--rosa-ink);padding:18px 18px 0}
+.cm-tit{font-weight:750;font-size:15px;line-height:1.3;margin:0 0 12px;letter-spacing:.01em}
+.cm-piatti{list-style:none;margin:0 0 16px;padding:0;font-size:16px;line-height:1.35}
+.cm-piatti li{padding:2px 0}
+.cm-piatti li:last-child{font-weight:700}
+.cm-vini{margin:0 -18px}
+.cm-vino{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:14px;padding:6px 18px;border-top:2px solid var(--rosa-ink)}
+.cm-ann{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:54px;line-height:1;color:var(--amaranto);letter-spacing:-.02em}
+.cm-nome{font-weight:700;font-size:16px;line-height:1.2}
+.cm-nome small{display:block;font-weight:500;font-size:14px;margin-top:2px}
+.cm-vino.cm-top{background:var(--amaranto-scuro);color:var(--rosa);border-top-color:var(--amaranto-scuro)}
+.cm-vino.cm-top .cm-ann{color:var(--ambra)}
+.cm-ann{font-size:58px!important}
+.cm-piede{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:10px 18px;margin:0 -18px;background:var(--amaranto-scuro);color:var(--rosa);border-top:1px solid rgba(255,211,220,.25)}
+.intro{margin-top:30px;display:grid;gap:22px}
+.intro p{margin:0;font-size:18px;max-width:36em;color:#FFE3E9}
+.indice{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:2px solid var(--rosa)}
+.indice a{display:grid;grid-template-columns:44px 1fr;align-items:baseline;text-decoration:none;padding:10px 0;border-bottom:2px solid rgba(255,211,220,.35)}
+.indice .n{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:30px;color:var(--ambra);line-height:1}
+.indice .t{font-weight:700;font-size:17px}
+.indice a:hover .t,.indice a:focus-visible .t{text-decoration:underline}
+
+/* ---------- capitoli ---------- */
+.cap{padding:56px 0 64px}
+.cap-testa{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:end;margin-bottom:22px}
+.cap-num{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:116px;line-height:.78}
+.cap h2{font-family:var(--disp);font-stretch:80%;font-weight:760;font-size:clamp(30px,7.6vw,56px);line-height:.98;margin:0;letter-spacing:-.01em}
+.cap p{margin:0 0 14px;max-width:34em}
+.cap .grande{font-size:20px;line-height:1.4;font-weight:500}
+.cap-griglia{display:grid;gap:26px}
+.grafico{margin:8px 0 0}
+.grafico svg{display:block;width:100%;height:auto;overflow:visible}
+.didascalia{font-size:13.5px;line-height:1.4;margin-top:10px}
+.elenco{list-style:none;margin:18px 0 0;padding:0;counter-reset:e}
+.elenco li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:12px 0;border-top:2px solid currentColor}
+.elenco .k{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:28px;line-height:1}
+.elenco b{display:block;font-size:16px;line-height:1.25}
+.elenco span{display:block;font-size:14px;line-height:1.35;margin-top:3px;opacity:.9}
+
+.c1{background:var(--viola);color:var(--viola-ink)}
+.c1 .cap-num{color:var(--uva)}
+.c1 .elenco .k{color:var(--lilla)}
+.c2{background:var(--ambra-fondo);color:var(--mosto)}
+.c2 .cap-num{color:var(--bianco)}
+.c2 .elenco .k{color:var(--bianco)}
+.c3{background:var(--mare);color:var(--schiuma)}
+.c3 .cap-num{color:var(--corallo)}
+
+/* bottiglie e bicchieri */
+.bt-corpo{fill:none;stroke:var(--lilla);stroke-width:1.6;opacity:.55;transition:fill .6s ease,opacity .6s ease}
+.bt-on .bt-corpo{stroke:var(--uva);opacity:1}
+.visto .bt-on .bt-corpo{fill:var(--uva)}
+.bt-et{fill:var(--viola);opacity:0;transition:opacity .4s ease .6s}
+.visto .bt-et,.statico .bt-et{opacity:1}
+.bt-on .bt-corpo{transition-delay:var(--d,0s)}
+.bt-n{font:800 14px var(--disp);font-stretch:75%;fill:var(--viola-ink);text-anchor:middle;opacity:0;transition:opacity .4s ease .5s}
+.visto .bt-n{opacity:1}
+.asse{font:600 11px var(--testo);fill:currentColor;opacity:.8}
+.bc-vetro{fill:none;stroke:var(--mosto);stroke-width:1.6}
+.bc-liq{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.visto .bc-liq{transform:scaleY(1)}
+.bc-m87{fill:var(--mosto)}
+.bc-dolce{fill:var(--crema-ambra)}
+.bc-n{font:800 14px var(--disp);font-stretch:75%;fill:var(--mosto);text-anchor:middle}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;margin-top:12px}
+.legenda span{display:inline-flex;align-items:center;gap:7px}
+.legenda i{display:inline-block;width:14px;height:14px;border:1.6px solid currentColor}
+
+/* viaggi */
+.somma{display:grid;grid-template-columns:repeat(var(--n,22),1fr);gap:3px;margin:6px 0 8px}
+.somma i{display:block;height:34px;background:var(--schiuma);transform:scaleY(0);transform-origin:bottom;transition:transform .5s ease}
+.visto .somma i{transform:scaleY(1)}
+.somma i.reg{background:repeating-linear-gradient(135deg,var(--schiuma) 0 4px,var(--mare) 4px 7px)}
+.somma i.parte{background:linear-gradient(to top,var(--schiuma) 50%,var(--corallo) 50%)}
+.somma i.no{background:var(--corallo)}
+.viaggi{list-style:none;margin:16px 0 0;padding:0}
+.viaggi li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-top:1.5px solid rgba(216,247,239,.35);align-items:center;opacity:0;transform:translateX(-10px);transition:opacity .4s ease,transform .4s ease}
+.visto .viaggi li{opacity:1;transform:none}
+.viaggi .dove{font-weight:700;font-size:15.5px;line-height:1.2}
+.viaggi .dove small{font-weight:500;opacity:.8;font-size:13px}
+.punti{display:flex;gap:5px;justify-content:flex-end;flex-wrap:wrap;max-width:150px}
+.punti i{width:15px;height:15px;border-radius:50%;display:block}
+.punti .si{background:var(--schiuma)}
+.punti .fuori{background:var(--corallo)}
+.punti .ign{border:2px solid rgba(216,247,239,.55)}
+.punti .regtxt{font-size:12px;font-weight:700;font-style:normal;color:var(--schiuma);letter-spacing:.02em}
+.viaggi .fuori-nomi{grid-column:1/-1;font-size:12.5px;color:#FFD2C4;line-height:1.3}
+.c3 .legenda i.t1{background:var(--schiuma);border-color:var(--schiuma)}
+.c3 .legenda i.t2{background:repeating-linear-gradient(135deg,var(--schiuma) 0 4px,var(--mare) 4px 7px);border-color:var(--schiuma)}
+.c3 .legenda i.t3{background:linear-gradient(to top,var(--schiuma) 50%,var(--corallo) 50%);border-color:var(--schiuma)}
+.c3 .legenda i.t4{background:var(--corallo);border-color:var(--corallo)}
+.c3 .legenda i.p1,.c3 .legenda i.p2,.c3 .legenda i.p3{border-radius:50%}
+.c3 .legenda i.p1{background:var(--schiuma);border-color:var(--schiuma)}
+.c3 .legenda i.p2{background:var(--corallo);border-color:var(--corallo)}
+.c3 .legenda i.p3{border-color:rgba(216,247,239,.55)}
+
+/* comparsa */
+.rivela{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rivela.visto{opacity:1;transform:none}
+
+/* ---------- archivio ---------- */
+.arch{padding:56px 0 40px;background:var(--bianco)}
+.arch-testa{display:grid;gap:6px;margin-bottom:18px}
+.arch h2{font-family:var(--disp);font-stretch:76%;font-weight:800;font-size:clamp(46px,13vw,104px);line-height:.86;margin:0;color:var(--amaranto);letter-spacing:-.02em}
+.arch-sotto{margin:6px 0 0;font-size:16px;color:var(--grigio);max-width:34em}
+.cerca{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 10px}
+.cerca label{display:block}
+.cerca .tutta{grid-column:1/-1}
+.cerca input,.cerca select{width:100%;font:500 16px var(--testo);color:var(--inchiostro);background:var(--bianco);border:2px solid var(--inchiostro);border-radius:0;padding:10px 12px;appearance:none;-webkit-appearance:none}
+.cerca select{background-image:linear-gradient(45deg,transparent 50%,var(--inchiostro) 50%),linear-gradient(135deg,var(--inchiostro) 50%,transparent 50%);background-position:calc(100% - 17px) 52%,calc(100% - 11px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:30px;text-overflow:ellipsis}
+.cerca input:focus,.cerca select:focus{outline:3px solid var(--uva);outline-offset:1px}
+.top-cantine{font-size:14.5px;line-height:1.7;margin:4px 0 0;color:var(--grigio)}
+.top-cantine button{font:700 14.5px var(--testo);color:var(--viola);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.top-cantine button[aria-pressed="true"]{color:var(--bianco);background:var(--viola);text-decoration:none;padding:0 4px}
+.top-cantine sup{font-size:11px;font-weight:600;color:var(--grigio);margin-left:1px}
+.stato{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 0 10px;font-weight:700;font-size:15px}
+.stato button{font:600 14px var(--testo);background:none;border:0;padding:0;color:var(--amaranto);text-decoration:underline;cursor:pointer}
+.lista{display:grid;gap:0 44px}
+.anno{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;margin:34px 0 0;padding-bottom:4px;border-bottom:4px solid var(--inchiostro)}
+.anno span{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:64px;line-height:.85;color:var(--inchiostro);letter-spacing:-.02em}
+.anno small{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--grigio)}
+.lista>.anno:first-child{margin-top:8px}
+.voce{padding:20px 0 26px;border-bottom:2px solid #E4DCEE}
+.v-testa{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.v-data{font-family:var(--disp);font-stretch:78%;font-weight:800;font-size:22px;line-height:1;color:var(--c,var(--amaranto))}
+.v-tipo{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--grigio)}
+.voce h3{font-size:19px;line-height:1.25;margin:0 0 4px;font-weight:750}
+.v-luogo{margin:0 0 12px;font-size:14px;color:var(--grigio)}
+.v-vini{list-style:none;margin:0 0 12px;padding:0}
+.v-vini li{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:baseline;padding:5px 0;border-top:2px solid var(--campo)}
+.v-ann{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:27px;line-height:1;color:var(--c,var(--amaranto))}
+.v-ann.vuota{color:#CBBFD8;font-size:20px}
+.v-vino{display:block;font-weight:700;font-size:16px;line-height:1.25}
+.v-cant{display:block;font-weight:500;font-size:14.5px;color:#4A3D55}
+.segno{font-size:11.5px;font-weight:600;color:var(--grigio);margin-left:5px;border-bottom:1px dotted var(--grigio);cursor:help}
+.tipo{font-size:11.5px;font-weight:600;color:var(--grigio);margin-left:7px;letter-spacing:.02em}
+.v-novini{font-size:14.5px;color:var(--grigio);margin:0 0 12px}
+.v-piatti{font-size:15px;line-height:1.45;margin:0 0 10px}
+.v-piatti b{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--grigio);margin-right:6px}
+.v-nota{font-size:13.5px;line-height:1.4;color:#4A3D55;margin:0 0 8px;font-style:italic}
+.v-fonte{font-size:13px;color:var(--grigio);margin:0}
+.v-fonte a{color:var(--viola);font-weight:600}
+.v-aff{font-weight:700;color:var(--inchiostro)}
+.vuoto{padding:30px 0;font-size:17px}
+mark{background:var(--ambra);color:var(--inchiostro);padding:0 1px}
+
+/* ---------- piede ---------- */
+.piede{background:var(--amaranto-scuro);color:var(--rosa);padding:44px 0 56px;font-size:14.5px;line-height:1.5}
+.piede h2{font-family:var(--disp);font-stretch:78%;font-weight:800;font-size:34px;margin:0 0 14px;color:#FFE9EE}
+.piede h3{font-size:15px;margin:22px 0 6px;color:var(--ambra);letter-spacing:.04em;text-transform:uppercase}
+.piede p{margin:0 0 10px;max-width:46em}
+.piede .date{display:flex;flex-wrap:wrap;gap:4px 12px}
+.piede .date a{font-weight:600}
+.piede ul{margin:0;padding:0;list-style:none}
+.piede li{padding:5px 0;border-top:1px solid rgba(255,211,220,.2)}
+
+/* ---------- schermi larghi ---------- */
+@media (min-width:760px){
+  .cerca{grid-template-columns:2fr 1fr 1.4fr}
+  .cerca .tutta{grid-column:auto}
+  .lista{grid-template-columns:1fr 1fr}
+  .punti{max-width:none}
+}
+@media (min-width:960px){
+  .eroe{padding:22px 0 72px}
+  .testata{padding-bottom:40px}
+  .eroe-griglia{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:start}
+  .eroe h1{font-size:clamp(52px,6.2vw,86px)}
+  .carta-menu{padding:26px 26px 0}
+  .cm-vini,.cm-piede{margin:0 -26px}
+  .cm-vino,.cm-piede{padding-left:26px;padding-right:26px}
+  .intro{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;margin-top:44px}
+  .cap{padding:88px 0 96px}
+  .cap-griglia{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+  .cap-num{font-size:160px}
+  .cap .grande{font-size:22px}
+  .cap-graf{position:sticky;top:24px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rivela,.viaggi li,.somma i,.bc-liq,.bt-corpo,.bt-n{transition:none!important;opacity:1!important;transform:none!important}
+}
+.statico .rivela,.statico .viaggi li,.statico .somma i,.statico .bc-liq,.statico .bt-n{transition:none!important;opacity:1!important;transform:none!important}
+.statico .bt-on .bt-corpo{fill:var(--uva)}</style>
+</head>
+<body>
+<header class="eroe">
+  <div class="involucro"><div class="misura">
+    <div class="testata"><b>Le cene di Stato</b><span id="tConta"></span></div>
+    <div class="eroe-griglia">
+      <div>
+        <p class="occhiello" id="eroeOcchiello"></p>
+        <h1 id="eroeTitolo">Le cene di Stato</h1>
+      </div>
+      <article class="carta-menu" id="eroeMenu" aria-label="Il menù"></article>
+    </div>
+    <div class="intro">
+      <p id="introTesto"></p>
+      <ol class="indice">
+        <li><a href="#cap1"><span class="n">1</span><span class="t">Il Dolcetto del secondo presidente</span></a></li>
+        <li><a href="#cap2"><span class="n">2</span><span class="t">Un Marsala per il dolce</span></a></li>
+        <li><a href="#cap3"><span class="n">3</span><span class="t">In viaggio si beve la regione</span></a></li>
+        <li><a href="#archivio"><span class="n" id="idxN"></span><span class="t">Tutti i menù, da sfogliare e cercare</span></a></li>
+      </ol>
+    </div>
+  </div></div>
+</header>
+
+<section class="cap c1" id="cap1">
+  <div class="involucro"><div class="misura">
+    <div class="cap-testa rivela"><span class="cap-num">1</span><h2>Il Dolcetto del secondo presidente</h2></div>
+    <div class="cap-griglia">
+      <div class="rivela">
+        <p class="grande" id="c1a"></p>
+        <p id="c1b"></p>
+      </div>
+      <div class="cap-graf rivela" id="g1box">
+        <figure class="grafico" id="g1"></figure>
+        <p class="didascalia" id="g1cap"></p>
+        <ol class="elenco" id="c1lista"></ol>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="cap c2" id="cap2">
+  <div class="involucro"><div class="misura">
+    <div class="cap-testa rivela"><span class="cap-num">2</span><h2>Un Marsala per il dolce</h2></div>
+    <div class="cap-griglia">
+      <div class="rivela">
+        <p class="grande" id="c2a"></p>
+        <p id="c2b"></p>
+      </div>
+      <div class="cap-graf rivela" id="g2box">
+        <figure class="grafico" id="g2"></figure>
+        <div class="legenda"><span><i style="background:var(--mosto)"></i>Marsala De Bartoli 1987</span><span><i style="background:var(--crema-ambra)"></i>altro vino da dessert</span><span><i></i>nessun vino da dessert</span></div>
+        <ol class="elenco" id="c2lista"></ol>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="cap c3" id="cap3">
+  <div class="involucro"><div class="misura">
+    <div class="cap-testa rivela"><span class="cap-num">3</span><h2>In viaggio si beve la regione</h2></div>
+    <div class="cap-griglia">
+      <div class="rivela">
+        <p class="grande" id="c3a"></p>
+        <p id="c3b"></p>
+        <p class="didascalia" id="c3nota"></p>
+      </div>
+      <div class="cap-graf rivela" id="g3box">
+        <div class="somma" id="somma" role="img"></div>
+        <div class="legenda">
+          <span><i class="t1"></i>tutti della regione</span><span><i class="t2"></i>«vini regionali» sul menù</span><span><i class="t3"></i>in parte</span><span><i class="t4"></i>da altre regioni</span>
+        </div>
+        <ol class="viaggi" id="viaggi"></ol>
+        <div class="legenda"><span><i class="p1"></i>vino della regione</span><span><i class="p2"></i>di un'altra regione</span><span><i class="p3"></i>non attribuibile</span></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="arch" id="archivio">
+  <div class="involucro"><div class="misura">
+    <div class="arch-testa">
+      <h2>Archivio</h2>
+      <p class="arch-sotto" id="archSotto"></p>
+    </div>
+    <div class="cerca" role="search">
+      <label class="tutta"><span class="sr">Cerca</span><input type="search" id="q" placeholder="Cerca vino, annata, piatto, ospite" autocomplete="off"></label>
+      <label><span class="sr">Presidente</span><select id="fPres"><option value="">Tutti i presidenti</option><option value="Napolitano">Napolitano</option><option value="Mattarella">Mattarella</option></select></label>
+      <label><span class="sr">Cantina</span><select id="fCant"><option value="">Tutte le cantine</option></select></label>
+    </div>
+    <p class="top-cantine" id="topCantine"></p>
+    <div class="stato"><span id="conta" aria-live="polite"></span><button type="button" id="azzera" hidden>Azzera</button></div>
+    <div class="lista" id="lista"></div>
+  </div></div>
+</section>
+
+<footer class="piede">
+  <div class="involucro"><div class="misura">
+    <h2>Fonti e metodo</h2>
+    <p>Menù di Napolitano: Archivio storico della Presidenza della Repubblica, Portale storico — licenza <a href="https://creativecommons.org/licenses/by-nc/2.5/it/">CC BY-NC 2.5 IT</a>. I menù vengono dalle schede del Diario storico, una per evento: i collegamenti sono qui sotto e in ogni menù dell'archivio.</p>
+    <p>Menù di Mattarella: ricostruiti dalla stampa. Per ognuno indichiamo gli articoli usati e quanto ci fidiamo della ricostruzione (alta, media, bassa).</p>
+    <p>Quando la cantina non è scritta sul menù ed è stata dedotta dal nome del vino la segnaliamo con «dedotta»; quando la lettura è incerta, con «da verificare». Nel conteggio delle cantine Ferrari e Tenute Lunelli sono un solo produttore. Tutti i numeri della pagina sono calcolati dai dati.</p>
+    <p id="metodoRegioni"></p>
+    <p>Questo sito non è collegato alla Presidenza della Repubblica.</p>
+    <h3>Diario storico, menù per menù</h3>
+    <div class="date" id="fontiDiario"></div>
+    <h3>Ricostruiti dalla stampa</h3>
+    <ul id="fontiStampa"></ul>
+  </div></div>
+</footer>
+
+<script>
+const DATI = [{"data":"2026-02-05","presidente":"Mattarella","tipo":"altri","luogo":"Fabbrica del Vapore, Milano","occasione":"Cena di gala per i capi di Stato all'apertura di Milano-Cortina 2026","piatti":["Paccheri alla Vittorio","Tributo a Milano (cotoletta di vitello con crema di patate allo zafferano)","Tiramisù","Petits fours"],"vini":[{"vino":"Venezia Giulia Dut'un","cantina":"Vie di Romans","annata":2022,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Rosso del Sebino Maurizio Zanella","cantina":"Ca' del Bosco","annata":2021,"tipo":"rosso","regione":"Lombardia","certezza":"alta"},{"vino":"Ben Ryé","cantina":"Donnafugata","annata":2023,"tipo":"dolce","regione":"Sicilia","certezza":"alta"}],"origine":"stampa","fonti":["https://winenews.it/it/la-cucina-dei-cerea-nel-piatto-chicche-enoiche-italiane-nel-calice-per-il-via-a-milano-cortina_581808/"],"affidabilita":"bassa","note":"Non è certo che l'ospitante fosse Mattarella (altre testate: cena del CIO); altre testate citano vini diversi."},{"data":"2025-04-09","presidente":"Mattarella","tipo":"quirinale","luogo":"Quirinale, Salone delle Feste","occasione":"Cena di Stato per Re Carlo III e la Regina Camilla","piatti":["Verdure degli orti di Castelporziano","Bottoncini di pasta con caponata di melanzane","Spigola in crosta di sale con patate arrosto, carciofi e fiori di zucca","Torta gelato fiordilatte e lamponi"],"vini":[{"vino":"Trentodoc Ferrari Riserva Lunelli","cantina":"Ferrari (Lunelli)","annata":2016,"tipo":"bollicine","regione":"Trentino-Alto Adige","certezza":"alta"},{"vino":"Etna Bianco Sul Vulcano","cantina":"Donnafugata","annata":null,"tipo":"bianco","regione":"Sicilia","certezza":"alta"},{"vino":"Biancolella d'Ischia Vigna del Lume","cantina":"Cantine Mazzella","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Moscato Rosa Pasithea Rosa","cantina":"Girlan","annata":null,"tipo":"dolce","regione":"Trentino-Alto Adige","certezza":"alta"}],"origine":"stampa","fonti":["https://winenews.it/it/dalle-bollicine-trentodoc-ferrari-alletna-bianco-donnafugata-tutti-i-vini-del-re_555091/","https://www.egnews.it/i-brindisi-al-qurinale-in-onore-dei-reali-inglesi/","https://www.ansa.it/sito/notizie/politica/2025/04/09/per-re-carlo-verdure-di-castelporziano-e-spigola-al-sale_f4572796-1113-4e53-9085-d2a014694a07.html"],"affidabilita":"media","note":"Versione alternativa della vigilia (Cookist e altri, da indiscrezioni): tre vini di Poggio Le Volpi (Roma DOC Riserva Rosso 2020, Lazio IGP Donnaluce 2023, Frascati Metodo Classico Asonia 2020). ANSA dice solo 'bianchi e rossi del Lazio'. Probabile che la lista WineNews sia quella servita, da confermare."},{"data":"2024-06-13","presidente":"Mattarella","tipo":"viaggio","luogo":"Castello Svevo, Brindisi","occasione":"Cena offerta da Mattarella ai leader del G7","piatti":["Fagottini di scorfano con pomodorini secchi ed erbe aromatiche su barattieri e fiaschetto di Torre Guaceto","Tortelli di gallinella con julienne di pesce serra affumicato","Filetti di dentice con mandorle di Toritto e salsa di topinambur","Crema di burrata con crumble di tarallo dolce e ciliegie Ferrovia"],"vini":[{"vino":"Franciacorta Annamaria Clementi","cantina":"Ca' del Bosco","annata":2015,"tipo":"bollicine","regione":"Lombardia","certezza":"alta"},{"vino":"Fiano","cantina":"Tenuta Bocca di Lupo (Antinori)","annata":null,"tipo":"bianco","regione":"Puglia","certezza":"media"},{"vino":"Furia di Calafuria","cantina":"Masseria Maime (Antinori)","annata":null,"tipo":"rosato","regione":"Puglia","certezza":"media"},{"vino":"Moscato di Trani Estasi","cantina":"Franco Di Filippo","annata":null,"tipo":"dolce","regione":"Puglia","certezza":"alta"}],"origine":"stampa","fonti":["https://www.dire.it/13-06-2024/1052809-g7-per-i-leader-cena-di-pesce-ecco-il-menu-offerto-da-mattarella/","https://www.winetaste.it/i-27-vini-e-una-cedrata-per-i-leader-del-g7-in-puglia-toscana-in-testa/"],"affidabilita":"media","note":"Startmag, il giorno prima, citava vini di Tenute Rubino: non verificato."},{"data":"2021-10-30","presidente":"Mattarella","tipo":"quirinale","luogo":"Quirinale","occasione":"Cena di gala per i leader del G20","piatti":["Salmone marinato all'aneto con polvere di olive","Risotto alla zucca","Filetti di spigola con verdure di Castelporziano, sfoglia di pomodoro e sedano rapa, cuori di carciofo, patate farcite","Crema di mandarino al vapore"],"vini":[],"origine":"stampa","fonti":["https://www.firenzepost.it/2021/10/30/g20-cena-al-quirinale-con-risotto-alla-zucca-spigola-e-crema-al-mandarino/","https://www.lasicilia.it/adnkronos/news/g20_salmone_all_aneto_e_verdure_di_castelporziano_nel_menu_dei_leader_al_quirinale-1380191/"],"affidabilita":"alta","note":"Vini non trovati (articolo AGI del 29/10/2021 da aprire)."},{"data":"2019-03-22","presidente":"Mattarella","tipo":"quirinale","luogo":"Quirinale","occasione":"Cena di Stato per Xi Jinping","piatti":["Tortelli ripieni di carbonara","Sella di vitello al tartufo","Babà alla frutta"],"vini":[{"vino":"Trentodoc Perlé Nero Riserva","cantina":"Ferrari","annata":null,"tipo":"bollicine","regione":"Trentino-Alto Adige","certezza":"alta"}],"origine":"stampa","fonti":["https://www.ferraritrento.com/en/toasting-with-ferrari-for-the-visit-of-the-chinese-president-xi-jinping-to-quirinale/","https://www.ansa.it/canale_terraegusto/notizie/dolce_e_salato/2019/03/22/xi-a-roma-tortelli-vitello-e-baba-in-menu-cena-a-quirinale_57874339-f983-4e35-962d-b250ce1a0366.html"],"affidabilita":"alta","note":"Altri vini solo 'da tutta Italia' e un Marsala (da estratto). Il Brunello in regalo non fu servito."},{"data":"2017-11-30","presidente":"Mattarella","tipo":"quirinale","luogo":"Quirinale","occasione":"Pranzo per il presidente del Libano Michel Aoun","piatti":["Cavatelli con vongole e bottarga","Filetti di pesce spatola e involtini di orata all'aneto","Strudel di mele"],"vini":[{"vino":"Vino del Friuli Venezia Giulia","cantina":null,"annata":null,"tipo":"non_noto","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Vino della Calabria","cantina":null,"annata":null,"tipo":"non_noto","regione":"Calabria","certezza":"alta"}],"origine":"stampa","fonti":["https://www.gustoh24.it/presidente-mattarella-buon-lavoro-e-lora-del-pranzo-al-quirinale/"],"affidabilita":"media","note":"Solo le regioni dei vini."},{"data":"2014-12-29","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Pranzo di fine anno con Segretario generale e collaboratori","piatti":["Cappelletti in brodo","Stinco di vitello brasato","Patate arrosto","Carciofi alla giudia","Sformatini di zucca e castagne","Semifreddo al torrone","Dolci natalizi"],"vini":[{"vino":"Ribolla gialla","cantina":"Pighin","annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Aglianico del Vulture","cantina":"Cantine del Notaio","annata":null,"tipo":"rosso","regione":"Basilicata","certezza":"alta"},{"vino":"Marsala Superiore riserva","cantina":"De Bartoli","annata":1987,"tipo":"marsala","regione":"Sicilia","certezza":"alta"},{"vino":"Giulio Ferrari Riserva del Fondatore","cantina":"Ferrari (Lunelli)","annata":null,"tipo":"bollicine","regione":"Trentino-Alto Adige","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023922"],"affidabilita":null,"note":null},{"data":"2014-12-17","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Renzi) prima del Consiglio europeo","piatti":["Mezzi paccheri di Gragnano al ragù bianco","Filetti di spigola al timo","Carciofi alla romana","Patate arrosto","Cime di rapa","Strudel di mele"],"vini":[{"vino":"Greco di Tufo","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Rosso di Montalcino","cantina":"Col d'Orcia","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023854"],"affidabilita":null,"note":null},{"data":"2014-11-19","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con i Reali di Spagna Felipe VI e Letizia","piatti":["Risotto alle erbe aromatiche","Filetti di spigola al rosmarino","Sformatini di patate e porri","Scarola con uvetta e pinoli","Zucca allo zafferano","Bonèt"],"vini":[{"vino":"Terre Alte","cantina":"Livio Felluga","annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Dolcetto di Dogliani","cantina":"Poderi Luigi Einaudi","annata":null,"tipo":"rosso","regione":"Piemonte","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023752"],"affidabilita":null,"note":null},{"data":"2014-11-05","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il presidente della Finlandia Sauli Niinistö","piatti":["Mezzi paccheri con broccoli, guanciale e pomodori secchi","Filetti di pezzogna con pomodorini e olive","Patate al forno","Sformati di carciofi","Zucca allo zafferano","Strudel di mele"],"vini":[{"vino":"Vermentino di Gallura","cantina":"Funtanaliras","annata":null,"tipo":"bianco","regione":"Sardegna","certezza":"alta"},{"vino":"Montefalco Rosso","cantina":"Arnaldo Caprai","annata":null,"tipo":"rosso","regione":"Umbria","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023649"],"affidabilita":null,"note":null},{"data":"2014-10-22","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Renzi) prima del Consiglio europeo","piatti":["Pappardelle di grano saraceno con cicoria e pomodori secchi","Filetti di rombo in crosta di verdure","Patate arrosto, scarola con uvetta e pinoli","Pomodorini con caponata","Crostata di frutta fresca","Frutta tagliata"],"vini":[{"vino":"Verdicchio dei Castelli di Jesi","cantina":"Azienda Santa Barbara","annata":null,"tipo":"bianco","regione":"Marche","certezza":"alta"},{"vino":"Lacrima di Morro d'Alba","cantina":"Lucchetti","annata":null,"tipo":"rosso","regione":"Marche","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023493"],"affidabilita":null,"note":null},{"data":"2014-10-15","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale (da verificare)","occasione":"Pranzo per i capi di Stato e di governo del vertice ASEM","piatti":["Maltagliati con San Pietro e carciofi d'Albenga","Filetti di spigola farciti con pomodori canditi","Sformati di broccoli e zucca","Mazzetti di verdure","Patate al forno","Dolce al cioccolato","Bavaresi e cestini di frutti rossi"],"vini":[{"vino":"Ferrari Perlé","cantina":"Ferrari (Tenute Lunelli)","annata":2007,"tipo":"bollicine","regione":"Trentino-Alto Adige","certezza":"alta"},{"vino":"Villa Margon","cantina":"Tenute Lunelli","annata":null,"tipo":"rosso","regione":"Trentino-Alto Adige","certezza":"alta"},{"vino":"Teuto","cantina":"Tenute Lunelli","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"media"},{"vino":"Passito di Montefalco Sagrantino","cantina":"Tenute Lunelli","annata":null,"tipo":"dolce","regione":"Umbria","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023454"],"affidabilita":null,"note":null},{"data":"2014-09-10","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il presidente della Tunisia Moncef Marzouki","piatti":["Mezze maniche alle melanzane","Filetti di pagro con pomodorini e olive","Patate arrosto","Pomodori farciti","Fagiolini al vapore","Gelato con cialde"],"vini":[{"vino":"Greco di Tufo","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Sassoalloro","cantina":"Biondi Santi","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Passito di Pantelleria Ben Ryé","cantina":"Donnafugata","annata":null,"tipo":"dolce","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023249"],"affidabilita":null,"note":null},{"data":"2014-07-14","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il presidente dell'Azerbaigian Ilham Aliyev","piatti":["Fusilli al pesto","Filetto di vitello al rosmarino","Patate fondenti","Fagiolini al vapore","Pomodorini con caponata","Gelato con cialde"],"vini":[{"vino":"Vermentino della Riviera Ligure","cantina":"Serre - Lupi","annata":null,"tipo":"bianco","regione":"Liguria","certezza":"alta"},{"vino":"Lacrima di Morro d'Alba Guardengo","cantina":"Lucchetti","annata":null,"tipo":"rosso","regione":"Marche","certezza":"alta"},{"vino":"Passito di Pantelleria Bukkuram","cantina":"De Bartoli","annata":null,"tipo":"dolce","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023171"],"affidabilita":null,"note":null},{"data":"2014-07-06","presidente":"Napolitano","tipo":"viaggio","luogo":"Friuli Venezia Giulia (Redipuglia) e Slovenia","occasione":"Messa da Requiem a Redipuglia e visita in Slovenia","piatti":["Ravioli ripieni di ricotta e spinaci","Petto di faraona ai lamponi","Patate al forno","Spinaci","Gelato alla crema con fichi giulebbati al rum"],"vini":[{"vino":"Metodo Classico 1648","cantina":"Angoris","annata":null,"tipo":"bollicine","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Friuli Isonzo Malvasia","cantina":"Cantina Produttori Cormòns","annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Collio Friulano","cantina":"Azienda Agricola Raccaro","annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Cili","cantina":"Azienda Felcaro","annata":null,"tipo":"non_noto","regione":"Friuli Venezia Giulia","certezza":"bassa"},{"vino":"Colli Orientali del Friuli Picolit","cantina":"Livio Felluga","annata":null,"tipo":"dolce","regione":"Friuli Venezia Giulia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023132"],"affidabilita":null,"note":null},{"data":"2014-06-17","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Renzi) prima del Consiglio europeo","piatti":["Mezze maniche alle melanzane","Filetti di pezzogna al rosmarino","Patate arrosto, fagiolini al vapore, pomodori alle erbe aromatiche","Gelato con cialde"],"vini":[{"vino":"Fiano di Avellino Pietracalda","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Dolcetto di Dogliani","cantina":"Poderi Luigi Einaudi","annata":null,"tipo":"rosso","regione":"Piemonte","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-022990"],"affidabilita":null,"note":null},{"data":"2014-04-28","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il presidente della Polonia Komorowski","piatti":["Ravioli di ricotta e spinaci al pomodoro e basilico","Filetto di vitello al rosmarino","Patate fondenti","Fagiolini al vapore","Pomodorini con caponata","Gelato con cialde"],"vini":[{"vino":"Vermentino della Riviera Ligure","cantina":"Serre - Lupi","annata":null,"tipo":"bianco","regione":"Liguria","certezza":"alta"},{"vino":"Rosso di Montalcino","cantina":"Col d'Orcia","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Marsala Superiore riserva","cantina":"De Bartoli","annata":1987,"tipo":"marsala","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023790"],"affidabilita":null,"note":null},{"data":"2014-04-03","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con la regina Elisabetta II e il principe Filippo","piatti":["Risotto alle erbe aromatiche","Agnello arrosto","Millefoglie di patate","Sformatini di caponata","Fagiolini al vapore","Bonet"],"vini":[{"vino":"Lugana Il Sestante","cantina":"Tommasi","annata":null,"tipo":"bianco","regione":"Veneto","certezza":"alta"},{"vino":"Brunello di Montalcino magnum","cantina":"San Polo","annata":2008,"tipo":"rosso","regione":"Toscana","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023700"],"affidabilita":null,"note":null},{"data":"2014-03-27","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il presidente degli Stati Uniti Barack Obama","piatti":["Tonnarelli di kamut al ragù bianco","Filetti di spigola con pomodorini e olive","Sformatini di patate e porri","Pomodori canditi con caponata","Asparagi al vapore","Babà con frutta"],"vini":[{"vino":"Abbazia di Rosazzo","cantina":"Livio Felluga","annata":2011,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"San Leonardo","cantina":"Tenuta San Leonardo","annata":1999,"tipo":"rosso","regione":"Trentino-Alto Adige","certezza":"alta"},{"vino":"Marsala Superiore Riserva","cantina":"De Bartoli","annata":1987,"tipo":"marsala","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023609"],"affidabilita":null,"note":null},{"data":"2014-03-18","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione per i nuovi cardinali italiani","piatti":["Fusilli al pesto","Cimatino di vitello al marsala","Millefoglie di patate","Mazzetto di fagiolini","Pomodorini farciti","Torta di frutta fresca"],"vini":[{"vino":"Dolcetto di Dogliani","cantina":"Poderi Luigi Einaudi","annata":null,"tipo":"rosso","regione":"Piemonte","certezza":"alta"},{"vino":"Marsala Superiore riserva","cantina":"De Bartoli","annata":1987,"tipo":"marsala","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023505"],"affidabilita":null,"note":null},{"data":"2014-03-15","presidente":"Napolitano","tipo":"viaggio","luogo":"Cassino","occasione":"70° della distruzione di Cassino","piatti":["Risotto al pesto di basilico con zucca gialla, polvere d'amaretto di Sassello e veletta di parmigiano reggiano","Guancia di maialino con crema di patate e caponatina di verdure, julienne di prosciutto San Daniele","Babà alla crema e frutti di bosco"],"vini":[{"vino":"Vermentino di Sardegna","cantina":null,"annata":null,"tipo":"bianco","regione":"Sardegna","certezza":"alta"},{"vino":"Sangiovese delle Marche","cantina":null,"annata":null,"tipo":"rosso","regione":"Marche","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023466"],"affidabilita":null,"note":null},{"data":"2014-03-14","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Renzi) prima del Consiglio europeo","piatti":["Cavatelli alle verdure","Lombata di vitello al rosmarino","Sformatini di patate e porri","Cuori di carciofi farciti","Pomodori con caponata","Babà con frutta"],"vini":[{"vino":"Chianti Classico riserva","cantina":"Vignamaggio","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Marsala Superiore riserva","cantina":"De Bartoli","annata":1987,"tipo":"marsala","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023453"],"affidabilita":null,"note":null},{"data":"2014-02-25","presidente":"Napolitano","tipo":"viaggio","luogo":"Catania","occasione":"Impegni a Catania","piatti":["Arancino di riso con ragù di triglia e finocchietto selvatico","Tataki di ricciola Sikano","Cornucopia, cialda di cannolo ripieno di ricotta, marmellata di arance e gelato al marsala"],"vini":[{"vino":"Vignammare","cantina":"Barraco","annata":2012,"tipo":"bianco","regione":"Sicilia","certezza":"media"},{"vino":"Grillo","cantina":"Barraco (da verificare)","annata":2008,"tipo":"bianco","regione":"Sicilia","certezza":"media"},{"vino":"Nero d'Avola","cantina":"Barraco (da verificare)","annata":2011,"tipo":"rosso","regione":"Sicilia","certezza":"media"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023337"],"affidabilita":null,"note":null},{"data":"2014-02-19","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con i Reali del Belgio Filippo e Matilde","piatti":["Tonnarelli di kamut con ragù di verdure","Filetto di vitello con patate alla salvia","Carciofi alla giudia","Involtini di verza","Sformati di porri","Crema al caramello"],"vini":[{"vino":"Gavi di Gavi Rovereto","cantina":"Michele Chiarlo","annata":null,"tipo":"bianco","regione":"Piemonte","certezza":"alta"},{"vino":"Flaccianello della Pieve","cantina":"Fontodi","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Passito di Pantelleria Ben Ryé","cantina":"Donnafugata","annata":null,"tipo":"dolce","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023274"],"affidabilita":null,"note":null},{"data":"2013-12-28","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Pranzo di fine anno con Segretario generale e collaboratori","piatti":["Fregula sarda ai frutti di mare","Agnello farcito con cotolette panate","Carciofi alle erbe","Sformatini di patate e porri","Scarola con uvetta e pinoli","Semifreddo di ricotta con canditi e frutta secca","Dolci natalizi"],"vini":[{"vino":"Greco di Tufo","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Sagrantino di Montefalco 25 anni","cantina":"Arnaldo Caprai","annata":null,"tipo":"rosso","regione":"Umbria","certezza":"alta"},{"vino":"Marsala Superiore riserva","cantina":"De Bartoli","annata":1987,"tipo":"marsala","regione":"Sicilia","certezza":"alta"},{"vino":"Giulio Ferrari Riserva del Fondatore","cantina":"Ferrari (Lunelli)","annata":null,"tipo":"bollicine","regione":"Trentino-Alto Adige","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023828"],"affidabilita":null,"note":null},{"data":"2013-12-12","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Letta) prima del Consiglio europeo","piatti":["Crespelle di cicoria con fonduta di pecorino","Filetti di pezzogna al timo","Scarola con uvetta e pinoli","Sformatini di zucca","Patate e porri","Strudel di mele"],"vini":[{"vino":"Gavi di Rovereto","cantina":"Michele Chiarlo","annata":null,"tipo":"bianco","regione":"Piemonte","certezza":"alta"},{"vino":"Morellino di Scansano","cantina":"Biondi Santi","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Marsala Superiore riserva 20 anni Solera","cantina":"De Bartoli","annata":null,"tipo":"marsala","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023699"],"affidabilita":null,"note":null},{"data":"2013-10-22","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Letta) prima del Consiglio europeo","piatti":["Pappardelle di grano saraceno con cicoria e pomodori secchi","Involtini di pesce spada con pomodori e capperi","Patate fondenti","Carciofi alle erbe","Sformatini di cimone (lettura incerta)","Gelato con cialde","Frutta"],"vini":[{"vino":"Vigna di Gabri","cantina":"Donnafugata","annata":null,"tipo":"bianco","regione":"Sicilia","certezza":"alta"},{"vino":"Lacrima di Morro d'Alba Superiore","cantina":"Lucchetti","annata":null,"tipo":"rosso","regione":"Marche","certezza":"alta"},{"vino":"Privilegio","cantina":"Feudi di San Gregorio","annata":null,"tipo":"dolce","regione":"Campania","certezza":"media"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023260"],"affidabilita":null,"note":null},{"data":"2013-07-07","presidente":"Napolitano","tipo":"altri","luogo":"Milano","occasione":"Sessione istituzionale 'Verso Expo 2015'","piatti":["Penne di grano duro ai pomodorini confit, melanzane e pancetta croccante","Rollè di pollo brianzolo, verdure di stagione","Gelato alla vaniglia con fragole","Caffè"],"vini":[{"vino":"Mombrione - Collina del Milanese","cantina":null,"annata":null,"tipo":"non_noto","regione":"Lombardia","certezza":"bassa"},{"vino":"Montebiotto - Collina del Milanese","cantina":null,"annata":null,"tipo":"non_noto","regione":"Lombardia","certezza":"bassa"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024126"],"affidabilita":null,"note":null},{"data":"2013-06-26","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il Governo (Letta) prima del Consiglio europeo","piatti":["Mezze maniche con melanzane e ricotta infornata","Spigola al vapore","Sformatini di patate e funghi chiodini","Fagiolini verdi","Gelato con cialde","Frutta"],"vini":[{"vino":"Fiano di Avellino Pietracalda","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Dolcetto di Dogliani","cantina":"Poderi Luigi Einaudi","annata":null,"tipo":"rosso","regione":"Piemonte","certezza":"alta"},{"vino":"Moscato di Pantelleria Kabir","cantina":"Donnafugata","annata":null,"tipo":"dolce","regione":"Sicilia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024094"],"affidabilita":null,"note":null},{"data":"2013-06-09","presidente":"Napolitano","tipo":"viaggio","luogo":"Bologna (da verificare)","occasione":"Concerto in onore di Claudio Abbado (Orchestra Mozart)","piatti":["Flan di zucchine dolci al parmigiano reggiano","Sfoglia gialla con ricotta, spinaci e noce moscata","Strudel di mele, crema zabaione"],"vini":[{"vino":"Terre Bianche Cuvée","cantina":"Sella & Mosca","annata":null,"tipo":"bianco","regione":"Sardegna","certezza":"alta"},{"vino":"Marchese di Villamarina Alghero DOC","cantina":"Sella & Mosca","annata":null,"tipo":"rosso","regione":"Sardegna","certezza":"alta"},{"vino":"Malvasia dei Colli Bolognesi","cantina":"Vallania","annata":null,"tipo":"bianco","regione":"Emilia-Romagna","certezza":"bassa"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024011"],"affidabilita":null,"note":null},{"data":"2013-03-24","presidente":"Napolitano","tipo":"viaggio","luogo":"Toscana (Sant'Anna di Stazzema)","occasione":"Commemorazione dell'eccidio di Sant'Anna di Stazzema con il presidente tedesco Gauck","piatti":["Paccheri al pesce cappone (gallinella di mare)","Branzino cotto nel sale con maionese, verdure croccanti e patate","Tortino caldo alle mele con gelato di crema"],"vini":[{"vino":"Vini regionali in abbinamento","cantina":null,"annata":null,"tipo":"non_noto","regione":null,"certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023529"],"affidabilita":null,"note":null},{"data":"2013-03-06","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Colazione con il presidente del Myanmar Thein Sein","piatti":["Mezzelune di burrata con crema di zucchine e pomodori secchi","Filetti di spigola al vapore","Patate al prezzemolo","Carciofi alle erbe","Finocchi gratinati","Crostata di ricotta e visciole"],"vini":[{"vino":"Vigna di Gabri","cantina":"Donnafugata","annata":null,"tipo":"bianco","regione":"Sicilia","certezza":"alta"},{"vino":"Taurasi","cantina":"Di Meo","annata":null,"tipo":"rosso","regione":"Campania","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023399"],"affidabilita":null,"note":null},{"data":"2013-02-06","presidente":"Napolitano","tipo":"viaggio","luogo":"Milano","occasione":"San Vittore e conferenza ISPI","piatti":["Maccheroncini di pasta fresca con ricciola, pomodorini pachino e pesto di pistacchi","Filetto di rombo con battuto mediterraneo e patate naturali","Semifreddo al mandarino con carpaccio di frutta fresca"],"vini":[{"vino":"Falanghina","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Franciacorta Gran Cuvée Nectar","cantina":"Bellavista","annata":null,"tipo":"bollicine","regione":"Lombardia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023194"],"affidabilita":null,"note":null},{"data":"2012-12-28","presidente":"Napolitano","tipo":"quirinale","luogo":"Quirinale","occasione":"Pranzo di fine anno con Segretario generale e collaboratori","piatti":["Raviolini di pomodori canditi con fonduta di basilico","Bollito misto con salsa verde e mostarda di Cremona","Babà monoporzione con frutti di bosco e gelatina al moscato","Dolci natalizi"],"vini":[{"vino":"Fiano di Avellino Pietracalda","cantina":"Feudi di San Gregorio","annata":2011,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Taurasi riserva","cantina":"Di Meo","annata":2004,"tipo":"rosso","regione":"Campania","certezza":"alta"},{"vino":"Passito di Pantelleria Ben Ryé","cantina":"Donnafugata","annata":null,"tipo":"dolce","regione":"Sicilia","certezza":"alta"},{"vino":"Franciacorta","cantina":"Bellavista","annata":null,"tipo":"bollicine","regione":"Lombardia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024036"],"affidabilita":null,"note":null},{"data":"2012-11-19","presidente":"Napolitano","tipo":"viaggio","luogo":"Napoli, Palazzo Reale","occasione":"Pranzo in onore dei presidenti di Polonia (Komorowski) e Germania (Gauck)","piatti":["Mezzi paccheri di Gragnano al coccio e pomodorini del Vesuvio","Filetti di spigola del Golfo con salsa mediterranea","Mazzetti di fagiolini","Patate al naturale","Babà al rum"],"vini":[{"vino":"Biancolella d'Ischia Frassitelli","cantina":"Casa d'Ambra","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"},{"vino":"Furore","cantina":"Cantine Marisa Cuomo","annata":null,"tipo":"bianco","regione":"Campania","certezza":"media"},{"vino":"Passito Mel","cantina":"Cantine Caggiano","annata":null,"tipo":"dolce","regione":"Campania","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023761"],"affidabilita":null,"note":null},{"data":"2012-09-21","presidente":"Napolitano","tipo":"viaggio","luogo":"Siena (Pontignano)","occasione":"XX Convegno di Pontignano 'Regno Unito e Italia'","piatti":["Salumi misti di cinta senese","Selezione di formaggi di diversa stagionatura","Malfatti alla senese","Controfiletto di chianina in riduzione al vino nobile","Tortino di verdure e fagioli cannellini","Dolci tipici senesi"],"vini":[{"vino":"Chianti Colli Senesi DOCG","cantina":null,"annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Chianti Classico DOCG","cantina":null,"annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Vino Nobile di Montepulciano DOCG","cantina":null,"annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"},{"vino":"Brunello di Montalcino DOCG","cantina":null,"annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023310"],"affidabilita":null,"note":null},{"data":"2012-06-07","presidente":"Napolitano","tipo":"viaggio","luogo":"Veneto (Venezia)","occasione":"Zone terremotate dell'Emilia e 94° della Marina a Venezia","piatti":["Spaghetti alle vongole","Piatto di prosciutto, mozzarella e formaggi vari","Fragole con gelato"],"vini":[{"vino":"Serprino Colli Euganei","cantina":null,"annata":null,"tipo":"bollicine","regione":"Veneto","certezza":"media"},{"vino":"Bianco Colli Euganei DOC","cantina":"Montegrande","annata":null,"tipo":"bianco","regione":"Veneto","certezza":"alta"},{"vino":"Moscato Fior d'arancio spumante","cantina":null,"annata":null,"tipo":"bollicine","regione":"Veneto","certezza":"media"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024101"],"affidabilita":null,"note":null},{"data":"2012-04-25","presidente":"Napolitano","tipo":"viaggio","luogo":"Pesaro","occasione":"67° anniversario della Liberazione, Pesaro e Recanati","piatti":["Entratina di passatelli alla pesarese in brodo di pesce","Tortelloni di pesce con filetti di sogliola e radicchio","San Pietro al guazzetto","Agretti e asparagi al vapore, patate al forno","Gelato artigianale di pistacchio e crema con fragoline"],"vini":[{"vino":"Vini regionali in abbinamento","cantina":null,"annata":null,"tipo":"non_noto","regione":null,"certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023799"],"affidabilita":null,"note":null},{"data":"2011-12-09","presidente":"Napolitano","tipo":"viaggio","luogo":"Napoli (da verificare)","occasione":"Convegno 'Le Accademie Nazionali e la Storia d'Italia'","piatti":["Julienne di seppioline","Gamberetti in salsa citronette","Filetti di gallinella di mare","Patate al vapore","Scarola con uvetta e pinoli","Sfogliatelle e babà mignon"],"vini":[{"vino":"Fiano","cantina":"Feudi di San Gregorio","annata":null,"tipo":"bianco","regione":"Campania","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024043"],"affidabilita":null,"note":null},{"data":"2011-10-06","presidente":"Napolitano","tipo":"viaggio","luogo":"Aosta","occasione":"Visita a Biella, Aosta e Cuneo","piatti":["Tavolozza di piccole delizie valdostane","Gnocchetti di zucca saltati con porri caramellati, noci e coppa al ginepro","Croccante morbido di maialino al profumo di miele di millefiori e rosmarino","Morbido di mele renette e yogurt con croccante alla cannella"],"vini":[{"vino":"Vin Mousseux Refrain Dry","cantina":"Quatremillemètres","annata":null,"tipo":"bollicine","regione":"Valle d'Aosta","certezza":"media"},{"vino":"Torrette Supérieur","cantina":"Frères Grosjean","annata":null,"tipo":"rosso","regione":"Valle d'Aosta","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023435"],"affidabilita":null,"note":null},{"data":"2011-06-10","presidente":"Napolitano","tipo":"viaggio","luogo":"La Spezia","occasione":"93ª Festa della Marina","piatti":["Orata al forno con patate e verdure","Composta di frutta fresca"],"vini":[{"vino":"Vermentino Colli di Luni Etichetta nera","cantina":null,"annata":2010,"tipo":"bianco","regione":"Liguria","certezza":"media"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-024099"],"affidabilita":null,"note":null},{"data":"2011-05-11","presidente":"Napolitano","tipo":"viaggio","luogo":"Firenze","occasione":"Visita alla città di Firenze","piatti":["Risotto ai fiori di zucca","Filetto di Chianina grigliato all'olio del Chianti aromatizzato al pepe verde","Patate novelle","Buontalenti su mela caramellata al profumo di cannella"],"vini":[{"vino":"Silentium","cantina":"Cantine Aliani","annata":null,"tipo":"rosso","regione":"Puglia","certezza":"bassa"},{"vino":"Chianti Classico","cantina":"Tenuta di Nozzole","annata":null,"tipo":"rosso","regione":"Toscana","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023848"],"affidabilita":null,"note":null},{"data":"2011-03-18","presidente":"Napolitano","tipo":"viaggio","luogo":"Milano","occasione":"150° dell'Unità d'Italia a Torino, Milano e Varese","piatti":["Cialda di Parmigiano con insalatina di cuori di carciofo","Riso Carnaroli agli asparagi di Cantello","Filetto di vitello alle erbe fini con tortino di patate al rosmarino e verdure novelle","Tagliata di frutta"],"vini":[{"vino":"Breganze Bi Di Bi","cantina":"F. Maculan","annata":2009,"tipo":"bianco","regione":"Veneto","certezza":"media"},{"vino":"Merlot Pasquale","cantina":"Caschia Ronchetto (da verificare)","annata":2007,"tipo":"rosso","regione":"Lombardia","certezza":"bassa"},{"vino":"Moscato S. Stefano","cantina":null,"annata":2009,"tipo":"dolce","regione":"Piemonte","certezza":"bassa"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023538"],"affidabilita":null,"note":null},{"data":"2011-01-31","presidente":"Napolitano","tipo":"viaggio","luogo":"Milano/Bergamo","occasione":"Museo del Novecento, commemorazione di Padoa-Schioppa, visita a Bergamo","piatti":["Mezze maniche alle verdure di stagione","Tagliata di filetto al profumo di rosmarino con contorno di stagione","Crème brûlée"],"vini":[{"vino":"Faber","cantina":"La Cantalupa","annata":null,"tipo":"non_noto","regione":"Lombardia","certezza":"bassa"},{"vino":"Terre di Franciacorta Ronco della Seta","cantina":"Compagnoni","annata":null,"tipo":"bianco","regione":"Lombardia","certezza":"media"},{"vino":"Moscato d'Asti Lumine","cantina":"Ca' de Gal","annata":null,"tipo":"dolce","regione":"Piemonte","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023203"],"affidabilita":null,"note":null},{"data":"2011-01-26","presidente":"Napolitano","tipo":"altri","luogo":"Roma","occasione":"Pranzo offerto dalla Fondazione Italia-Cina","piatti":["Cannolo al ragù bianco di cinta senese e salsa di parmigiano","Guancia di manzo brasata al vino rosso con purè di patate al timo e verdure di stagione","Piccola torta caprese con salsa alla vaniglia"],"vini":[{"vino":"Sharis (Chardonnay e Ribolla gialla IGT delle Venezie)","cantina":"Livio Felluga (dedotta)","annata":2009,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Vertigo (Merlot e Cabernet Sauvignon IGT Venezia Giulia)","cantina":"Livio Felluga (dedotta)","annata":2009,"tipo":"rosso","regione":"Friuli Venezia Giulia","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023151"],"affidabilita":null,"note":null},{"data":"2008-11-04","presidente":"Napolitano","tipo":"viaggio","luogo":"Padova","occasione":"Giornata dell'Unità nazionale, Redipuglia - Vittorio Veneto - Padova (pranzo privato in prefettura)","piatti":["Zuppa di verdure e pesce","Filetto di San Pietro in guazzetto","Radicchio al forno di Treviso","Zuppa di frutti di bosco"],"vini":[{"vino":"Sauvignon del Friuli","cantina":"Rodaro","annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Moscato Fior d'arancio","cantina":null,"annata":null,"tipo":"dolce","regione":"Veneto","certezza":"bassa"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023472"],"affidabilita":null,"note":null},{"data":"2008-04-28","presidente":"Napolitano","tipo":"viaggio","luogo":"Bolzano","occasione":"Avvio scavo della Galleria di base del Brennero","piatti":["Ravioli di patate con fonduta di formaggio di malga e schiuma al tartufo su crema di spinaci","San Pietro rosolato con gremolata di capperi su crema di patate e olive con carciofi","Crema al lime con cappuccino di fragole","Petits fours Laurin"],"vini":[{"vino":"Sauvignon Prail","cantina":"Cantina Colterenzo","annata":2006,"tipo":"bianco","regione":"Trentino-Alto Adige","certezza":"media"},{"vino":"Chardonnay Sanct Valentin","cantina":"Cantina San Michele Appiano","annata":2005,"tipo":"bianco","regione":"Trentino-Alto Adige","certezza":"alta"},{"vino":"Moscato Rosa","cantina":"Franz Haas","annata":2002,"tipo":"dolce","regione":"Trentino-Alto Adige","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023614"],"affidabilita":null,"note":null},{"data":"2008-03-31","presidente":"Napolitano","tipo":"viaggio","luogo":"Lazio/Toscana (da verificare)","occasione":"85° anniversario dell'Aeronautica Militare e 60° della Costituzione","piatti":["Piccolo sformato di verdure in salsa di basilico e pinoli con scaglie di parmigiano","Filetto di branzino al profumo di timo e limone in crosta di patate novelle","Riccioli di verdurine grigliate","Buontalenti con fragoline di bosco di Vallombrosa e lingue di gatto"],"vini":[{"vino":"Bianco Terre di Franciacorta","cantina":"Terre di Ducco","annata":null,"tipo":"bianco","regione":"Lombardia","certezza":"alta"},{"vino":"Chardonnay Le Bruniche","cantina":"Tenuta di Nozzole","annata":null,"tipo":"bianco","regione":"Toscana","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023523"],"affidabilita":null,"note":null},{"data":"2008-03-26","presidente":"Napolitano","tipo":"viaggio","luogo":"Friuli Venezia Giulia","occasione":"Centenario del Cantiere navale di Monfalcone e altri impegni","piatti":["Granzeola al naturale","Risotto di scampi e fiori di zucca","Branzino al sale con patate a vapore","Composta di frutta fresca"],"vini":[{"vino":"Malvasia Collio","cantina":"Kante","annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"alta"},{"vino":"Ribolla Gialla","cantina":null,"annata":null,"tipo":"bianco","regione":"Friuli Venezia Giulia","certezza":"bassa"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023510"],"affidabilita":null,"note":null},{"data":"2008-03-02","presidente":"Napolitano","tipo":"viaggio","luogo":"Marche","occasione":"Visita alla Regione Marche","piatti":["Risotto con fiori di zucca, limone e tartufo nero di Acqualagna","Tournedos alla Rossini con tricolore di verdure al vapore","Parfait all'arancio","Frivolezze tiepide"],"vini":[{"vino":"Bianchello del Metauro Celso","cantina":"Guerrieri","annata":null,"tipo":"bianco","regione":"Marche","certezza":"media"},{"vino":"Guerriero Nero","cantina":"Guerrieri","annata":null,"tipo":"rosso","regione":"Marche","certezza":"media"},{"vino":"Vino Passito Dorato","cantina":"Garofoli","annata":null,"tipo":"dolce","regione":"Marche","certezza":"alta"}],"origine":"diario","fonti":["https://archivio.quirinale.it/aspr/diari/EVENT-002-023393"],"affidabilita":null,"note":null}];
+
+/* Luogo e regioni visitate in ogni viaggio. Tipo e regione di ogni vino NON stanno qui:
+   arrivano dalla classificazione verificata (campi tipo, regione, certezza di ogni vino in DATI). */
+const REGIONI = {
+  "2024-06-13":{dove:"Brindisi, vertice G7",visita:["Puglia"]},
+  "2014-07-06":{dove:"Redipuglia e Slovenia",visita:["Friuli Venezia Giulia"]},
+  "2014-03-15":{dove:"Cassino",visita:["Lazio"]},
+  "2014-02-25":{dove:"Catania",visita:["Sicilia"]},
+  "2013-06-09":{dove:"Bologna",visita:["Emilia-Romagna"]},
+  "2013-03-24":{dove:"Sant'Anna di Stazzema",visita:["Toscana"]},
+  "2013-02-06":{dove:"Milano",visita:["Lombardia"]},
+  "2012-11-19":{dove:"Napoli, Palazzo Reale",visita:["Campania"]},
+  "2012-09-21":{dove:"Siena, Pontignano",visita:["Toscana"]},
+  "2012-06-07":{dove:"Venezia",visita:["Veneto"]},
+  "2012-04-25":{dove:"Pesaro",visita:["Marche"]},
+  "2011-12-09":{dove:"Napoli",visita:["Campania"]},
+  "2011-10-06":{dove:"Aosta",visita:["Valle d'Aosta"]},
+  "2011-06-10":{dove:"La Spezia",visita:["Liguria"]},
+  "2011-05-11":{dove:"Firenze",visita:["Toscana"]},
+  "2011-03-18":{dove:"Torino, Milano, Varese",visita:["Piemonte","Lombardia"]},
+  "2011-01-31":{dove:"Milano e Bergamo",visita:["Lombardia"]},
+  "2008-11-04":{dove:"Redipuglia, Vittorio Veneto, Padova",visita:["Friuli Venezia Giulia","Veneto"]},
+  "2008-04-28":{dove:"Bolzano",visita:["Trentino-Alto Adige"]},
+  "2008-03-31":{dove:"Lazio e Toscana",visita:["Lazio","Toscana"]},
+  "2008-03-26":{dove:"Monfalcone e Friuli",visita:["Friuli Venezia Giulia"]},
+  "2008-03-02":{dove:"Marche",visita:["Marche"]}
+};
+
+const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+const MESIB=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function dataLunga(s){const[a,m,g]=s.split('-');return (+g)+' '+MESI[+m-1]+' '+a;}
+function dataBreve(s){const[a,m,g]=s.split('-');return (+g)+' '+MESIB[+m-1]+' '+a;}
+function meseAnno(s){const[a,m]=s.split('-');return MESI[+m-1]+' '+a;}
+const NUM=['zero','una','due','tre','quattro','cinque','sei','sette','otto','nove','dieci','undici','dodici','tredici','quattordici','quindici','sedici'];
+const parola=n=>NUM[n]||String(n);
+function lista(arr){return arr.length<2?arr.join(''):arr.slice(0,-1).join(', ')+' e '+arr[arr.length-1];}
+function pulisci(c){
+  if(!c) return {nome:null,segno:null};
+  let segno=null;
+  if(/\(dedotta\)/i.test(c)) segno='dedotta';
+  if(/\(da verificare\)/i.test(c)) segno='da verificare';
+  return {nome:c.replace(/\s*\((dedotta|da verificare)\)/ig,'').replace(/Colterenzo/g,'Colterenzio').trim(),segno}; /* Colterenzo: errore di battitura nei dati, corretto solo per la visualizzazione */
+}
+function gruppo(nome){
+  if(!nome) return null;
+  if(/^Ferrari\b/.test(nome)||/^Tenute Lunelli/.test(nome)) return 'Ferrari / Tenute Lunelli';
+  if(nome==='Luchetti') return 'Lucchetti';
+  return nome;
+}
+function ospite(m){
+  return m.occasione
+    .replace(/^(Colazione|Pranzo|Cena)( di Stato| di gala| offerta da Mattarella)? (con|per|in onore de[il]|ai|al) /i,'')
+    .replace(/ prima del Consiglio europeo/,'')
+    .replace(/^i nuovi/,'i nuovi');
+}
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+/* tipo e regione vengono dalla classificazione verificata (certezza alta, media o bassa) */
+const isDolce=v=>v.tipo==='dolce'||v.tipo==='marsala';
+const isEinaudi=v=>/einaudi/i.test(v.cantina||'');
+const isM87=v=>v.tipo==='marsala'&&v.annata===1987;
+const regioneSicura=v=>v.regione&&v.certezza!=='bassa'?v.regione:null; /* i casi di certezza bassa non sono contati */
+const ETI_TIPO={bollicine:'bollicine',bianco:'bianco',rosato:'rosato',rosso:'rosso',dolce:'dolce',marsala:'Marsala'};
+function tipoTesto(v){const t=ETI_TIPO[v.tipo];return t?t+(v.certezza==='bassa'?'?':''):'';}
+
+/* preparazione */
+DATI.forEach((m,i)=>{
+  m.id=i;
+  m.viniP=(m.vini||[]).map(v=>{const p=pulisci(v.cantina);return Object.assign({},v,{nome:p.nome,segno:p.segno,gruppo:gruppo(p.nome)});});
+  m.testo=norm([m.data,m.presidente,m.luogo,m.occasione,(m.piatti||[]).join(' '),m.viniP.map(v=>[v.vino,v.nome,v.gruppo,v.annata].join(' ')).join(' '),m.note].join(' '));
+});
+const perData=[...DATI].sort((a,b)=>a.data<b.data?-1:1);
+const nap=DATI.filter(m=>m.presidente==='Napolitano'), mat=DATI.filter(m=>m.presidente==='Mattarella');
+const anni=d=>d.map(m=>+m.data.slice(0,4));
+
+/* testata e introduzione */
+$('tConta').textContent=DATI.length+' menù';
+$('idxN').textContent=DATI.length;
+$('introTesto').innerHTML=`Qui ci sono ${DATI.length} menù di pranzi e cene ufficiali del Presidente della Repubblica: ${nap.length} di Giorgio Napolitano, dal Diario storico del Quirinale (${Math.min(...anni(nap))}-${Math.max(...anni(nap))}), e ${mat.length} di Sergio Mattarella, ricostruiti dalla stampa (${Math.min(...anni(mat))}-${Math.max(...anni(mat))}). Prima tre storie trovate nei dati, poi l'archivio completo.`;
+
+/* apertura: pranzo con Obama */
+(function(){
+  const m=DATI.find(x=>x.data==='2014-03-27');
+  const marsala=m.viniP.find(isM87);
+  const dolce=m.piatti[m.piatti.length-1];
+  $('eroeOcchiello').textContent='Quirinale, '+dataLunga(m.data);
+  $('eroeTitolo').innerHTML=`Barack Obama a pranzo dal Presidente. Con il ${esc(dolce.split(' ')[0].toLowerCase())}, un Marsala del <em>${marsala.annata}</em>.`;
+  const vini=m.viniP.map(v=>`<div class="cm-vino${isM87(v)?' cm-top':''}"><span class="cm-ann">${v.annata||'–'}</span><span class="cm-nome">${esc(v.vino)}<small>${esc(v.nome||'')}</small></span></div>`).join('');
+  $('eroeMenu').innerHTML=`<p class="cm-tit">${esc(m.occasione)}</p><ol class="cm-piatti">${m.piatti.map(p=>`<li>${esc(p)}</li>`).join('')}</ol><div class="cm-vini">${vini}</div><div class="cm-piede"><span>Dal Diario storico del Quirinale</span><a href="${esc(m.fonti[0])}">vedi la scheda</a></div>`;
+})();
+
+/* insieme comune ai capitoli 1 e 2: pranzi al Quirinale nel Diario */
+const qDiario=perData.filter(m=>m.origine==='diario'&&m.tipo==='quirinale');
+
+function svgRiga(n,larg,alt,fn,anniRiga){
+  const passo=larg/n; let s='';
+  qDiario.forEach((m,i)=>{s+=fn(m,i,i*passo,passo);});
+  const inizi=[];let prec='';
+  qDiario.forEach((m,i)=>{const a=m.data.slice(0,4);if(a!==prec){inizi.push([i,a]);prec=a;}});
+  inizi.forEach(([i,a],j)=>{const dopo=inizi[j+1];if(dopo&&dopo[0]-i<3)return;
+    s+=`<text class="asse" x="${i*passo+2}" y="${alt+18}">${a}</text><line x1="${i*passo+.5}" x2="${i*passo+.5}" y1="${alt+4}" y2="${alt+20}" stroke="currentColor" stroke-width="1.5"/>`;});
+  return `<svg viewBox="0 -26 ${larg} ${alt+50}" role="img">${s}</svg>`;
+}
+
+/* capitolo 1: Einaudi */
+(function(){
+  const con=qDiario.filter(m=>m.viniP.some(isEinaudi));
+  const tutti=DATI.filter(m=>m.viniP.some(isEinaudi));
+  const tutteQ=tutti.length===con.length;
+  $('c1a').innerHTML=`A Dogliani, nelle Langhe, c'è la cantina fondata da Luigi Einaudi, che nel 1948 divenne il secondo presidente della Repubblica. Il suo Dolcetto di Dogliani torna nel Diario ${parola(tutti.length)} volte${tutteQ?', sempre al Quirinale':''}.`;
+  $('c1b').innerHTML=`La prima volta è il ${dataLunga(con[0].data)}, l'ultima il ${dataLunga(con[con.length-1].data)}. Lo bevvero due governi alla vigilia del Consiglio europeo, i nuovi cardinali italiani e i Reali di Spagna, che lo ebbero insieme a un dolce piemontese anche lui, il bonèt.`;
+  const L=340,H=104;
+  $('g1').innerHTML=svgRiga(qDiario.length,L,H,(m,i,x,p)=>{
+    const on=m.viniP.some(isEinaudi), w=Math.min(p*.74,13), cx=x+p/2, k=con.indexOf(m)+1;
+    const b=`M${cx-w/2} ${H} V${H-58} C${cx-w/2} ${H-70} ${cx-w*.16} ${H-74} ${cx-w*.16} ${H-84} V${H-100} H${cx+w*.16} V${H-84} C${cx+w*.16} ${H-74} ${cx+w/2} ${H-70} ${cx+w/2} ${H-58} V${H} Z`;
+    return `<g class="${on?'bt-on':''}" style="--d:${(i*0.04).toFixed(2)}s"><title>${esc(dataLunga(m.data)+' — '+m.occasione)}</title><path class="bt-corpo" d="${b}"/>${on?`<rect class="bt-et" x="${cx-w/2+1.5}" y="${H-44}" width="${w-3}" height="18"/><text class="bt-n" x="${cx}" y="${H-108}">${k}</text>`:''}</g>`;
+  });
+  $('g1cap').textContent=`Ogni bottiglia è un pranzo al Quirinale annotato nel Diario (${qDiario.length} in tutto, ${dataBreve(qDiario[0].data)} – ${dataBreve(qDiario[qDiario.length-1].data)}). In viola quelli con il Dolcetto di Einaudi.`;
+  $('c1lista').innerHTML=con.map((m,i)=>{
+    const altri=m.viniP.filter(v=>!isEinaudi(v)).map(v=>v.vino);
+    return `<li><span class="k">${i+1}</span><div><b>${esc(dataLunga(m.data))} · ${esc(ospite(m))}</b><span>${esc(m.piatti.join(', '))}${altri.length?'. Con: '+esc(lista(altri)):''}</span></div></li>`;
+  }).join('');
+})();
+
+/* capitolo 2: Marsala 1987 */
+(function(){
+  const con=qDiario.filter(m=>m.viniP.some(isM87));
+  const tutti=DATI.filter(m=>m.viniP.some(isM87));
+  const da=con[0].data, a=con[con.length-1].data;
+  const periodo=qDiario.filter(m=>m.data>=da&&m.data<=a);
+  const conDolce=periodo.filter(m=>m.viniP.some(isDolce));
+  const debartoli=DATI.filter(m=>m.viniP.some(v=>/de bartoli/i.test(v.nome||'')));
+  const prima=qDiario.filter(m=>m.data<da&&m.viniP.some(isM87)).length;
+  const mesi=(+a.slice(0,4)-+da.slice(0,4))*12+(+a.slice(5,7)-+da.slice(5,7));
+  $('c2a').innerHTML=`Il Marsala Superiore riserva 1987 di De Bartoli compare ${parola(tutti.length)} volte, tutte in ${parola(mesi)} mesi: da ${meseAnno(da)} a ${meseAnno(a)}. Nel menù viene sempre dopo i rossi: è il vino del dolce.`;
+  $('c2b').innerHTML=`In quel periodo il Diario annota ${parola(periodo.length)} pranzi al Quirinale; ${parola(conDolce.length)} hanno un vino da dessert, e in ${parola(con.length)} è questo Marsala. Lo bevvero Obama, il presidente polacco, i nuovi cardinali, il Governo e, due volte, i collaboratori al pranzo di fine anno. Contando anche la riserva 20 anni Solera e il passito Bukkuram, De Bartoli è in ${parola(debartoli.length)} menù.`;
+  const L=340,H=96;
+  $('g2').innerHTML=svgRiga(qDiario.length,L,H,(m,i,x,p)=>{
+    const m87=m.viniP.some(isM87), dolce=m.viniP.find(isDolce);
+    const cls=m87?'bc-m87':(dolce?'bc-dolce':''), w=Math.min(p*.84,14), cx=x+p/2, k=con.indexOf(m)+1;
+    const coppa=`M${cx-w/2} ${H-92} H${cx+w/2} C${cx+w/2} ${H-60} ${cx+w*.3} ${H-44} ${cx} ${H-42} C${cx-w*.3} ${H-44} ${cx-w/2} ${H-60} ${cx-w/2} ${H-92} Z`;
+    const liq=`M${cx-w/2+1.4} ${H-78} H${cx+w/2-1.4} C${cx+w/2-1.6} ${H-58} ${cx+w*.28} ${H-46} ${cx} ${H-44.5} C${cx-w*.28} ${H-46} ${cx-w/2+1.6} ${H-58} ${cx-w/2+1.4} ${H-78} Z`;
+    const tit=dataLunga(m.data)+' — '+m.occasione+(dolce?' — '+dolce.vino+' ('+tipoTesto(dolce)+')':'');
+    return `<g><title>${esc(tit)}</title>${cls?`<path class="bc-liq ${cls}" d="${liq}" style="transition-delay:${(i*0.05).toFixed(2)}s"/>`:''}<path class="bc-vetro" d="${coppa} M${cx} ${H-42} V${H-3} M${cx-w*.4} ${H-2} H${cx+w*.4}"/>${m87?`<text class="bc-n" x="${cx}" y="${H-98}">${k}</text>`:''}</g>`;
+  });
+  $('c2lista').innerHTML=con.map((m,i)=>`<li><span class="k">${i+1}</span><div><b>${esc(dataLunga(m.data))} · ${esc(ospite(m))}</b><span>Dolce: ${esc(m.piatti.filter(p=>!/^frutta$/i.test(p)).slice(-1)[0])}</span></div></li>`).join('');
+})();
+
+/* capitolo 3: viaggi */
+(function(){
+  const viaggi=perData.filter(m=>m.tipo==='viaggio').reverse();
+  const righe=viaggi.map(m=>{
+    const r=REGIONI[m.data]; if(!r) return {m,cl:'ign',r:null};
+    if(m.viniP.length&&m.viniP.every(v=>/^vini regionali/i.test(v.vino))) return {m,r,cl:'reg'};
+    const rv=m.viniP.map(regioneSicura); /* regione di ogni vino: null se non attribuibile o di certezza bassa */
+    const noti=rv.filter(Boolean), dentro=noti.filter(x=>r.visita.includes(x));
+    const cl=noti.length===0?'ign':dentro.length===noti.length?'tutti':dentro.length===0?'no':'parte';
+    return {m,r,cl,rv,fuori:[...new Set(noti.filter(x=>!r.visita.includes(x)))]};
+  });
+  const c=k=>righe.filter(x=>x.cl===k).length;
+  const val=righe.filter(x=>x.cl!=='ign');
+  $('c3a').innerHTML=`Fuori da Roma il vino tende a venire dalla regione visitata. Su ${val.length} viaggi con il menù, in ${c('tutti')} tutti i vini riconoscibili sono del posto; in ${parola(c('reg'))} il menù scrive solo «vini regionali in abbinamento».`;
+  const no=righe.filter(x=>x.cl==='no');
+  const cass=righe.find(x=>x.m.data==='2014-03-15');
+  $('c3b').innerHTML=`In ${parola(c('parte'))} viaggi la regione c'è solo in parte. In ${parola(no.length)} non c'è affatto${cass&&cass.cl==='no'?`: ${no.length>1?'per esempio ':''}a Cassino, nel ${cass.m.data.slice(0,4)}, si bevvero un ${esc(cass.m.vini[0].vino)} e un ${esc(cass.m.vini[1].vino)}`:''}.`;
+  $('c3nota').textContent='Tipo e regione di ogni vino vengono da una verifica sulla denominazione e sulle schede dei produttori. Dove la verifica non basta il pallino resta vuoto e il vino non è contato.';
+  $('metodoRegioni').textContent='Tipo (bollicine, bianco, rosato, rosso, dolce, Marsala) e regione di ogni vino vengono da una verifica sulla denominazione e sulle schede dei produttori o dei rivenditori. Nel capitolo 3 i vini con regione incerta non sono contati e il loro pallino resta vuoto; nell\'archivio un «?» accanto al tipo segnala che è incerto.';
+  const ordine={tutti:0,reg:1,parte:2,no:3,ign:4};
+  const s=$('somma'); s.style.setProperty('--n',val.length);
+  s.setAttribute('aria-label',`${c('tutti')} viaggi con tutti i vini della regione, ${c('reg')} con vini regionali, ${c('parte')} in parte, ${c('no')} con vini di altre regioni`);
+  s.innerHTML=[...val].sort((a,b)=>ordine[a.cl]-ordine[b.cl]).map((x,i)=>`<i class="${x.cl==='tutti'?'':x.cl}" style="transition-delay:${(i*0.04).toFixed(2)}s"></i>`).join('');
+  $('viaggi').innerHTML=righe.map((x,i)=>{
+    const r=x.r, m=x.m;
+    let punti='';
+    if(!r) punti='';
+    else if(x.cl==='reg') punti='<em class="regtxt">vini regionali</em>';
+    else punti=x.rv.map((v,j)=>{const w=m.viniP[j],t=tipoTesto(w);return `<i class="${v==null?'ign':r.visita.includes(v)?'si':'fuori'}" title="${esc(w.vino+(t?' ('+t+')':'')+' — '+(v||'regione non attribuibile'))}"></i>`;}).join('');
+    const fuori=x.fuori&&x.fuori.length?`<span class="fuori-nomi">da fuori: ${esc(lista(x.fuori))}</span>`:'';
+    return `<li style="transition-delay:${(i*0.03).toFixed(2)}s"><span class="dove">${esc(r?r.dove:m.luogo)} <small>${m.data.slice(0,4)}${/da verificare/.test(m.luogo)?' · luogo da verificare':''}</small></span><span class="punti">${punti}</span>${fuori}</li>`;
+  }).join('');
+})();
+
+/* archivio */
+const conteggio={};
+DATI.forEach(m=>{new Set(m.viniP.map(v=>v.gruppo).filter(Boolean)).forEach(g=>{conteggio[g]=(conteggio[g]||0)+1;});});
+const cantine=Object.keys(conteggio).sort((a,b)=>conteggio[b]-conteggio[a]||a.localeCompare(b,'it'));
+$('fCant').insertAdjacentHTML('beforeend',[...cantine].sort((a,b)=>a.localeCompare(b,'it')).map(c=>`<option value="${esc(c)}">${esc(c)} (${conteggio[c]})</option>`).join(''));
+const piuPresenti=cantine.filter(c=>conteggio[c]>=3);
+$('topCantine').innerHTML='Le cantine più presenti: '+piuPresenti.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="false">${esc(c)}</button><sup>${conteggio[c]}</sup>`).join(', ');
+const nVini=DATI.reduce((s,m)=>s+m.viniP.length,0), nAnn=DATI.reduce((s,m)=>s+m.viniP.filter(v=>v.annata).length,0);
+$('archSotto').textContent=`${DATI.length} menù, ${nVini} vini (${nAnn} con l'annata), ${cantine.length} cantine. Dal più recente al più vecchio.`;
+
+const TIPO={quirinale:'Al Quirinale',viaggio:'In viaggio',altri:'Altro'};
+function evid(t,q){const s=esc(t);if(!q)return s;const n=norm(t);const i=n.indexOf(q);if(i<0)return s;
+  // evidenzia solo se la lunghezza normalizzata coincide (niente accenti spostati)
+  if(n.length!==String(t).length) return s;
+  return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length));}
+function scheda(m,q){
+  const col=m.presidente==='Napolitano'?'var(--amaranto)':'var(--viola)';
+  const vini=m.viniP.length?`<ul class="v-vini">${m.viniP.map(v=>`<li><span class="v-ann${v.annata?'':' vuota'}">${v.annata||'–'}</span><span><span class="v-vino">${evid(v.vino,q)}</span><span class="v-cant">${v.nome?evid(v.nome,q):'cantina non indicata'}${v.segno?`<span class="segno" title="${v.segno==='dedotta'?'Cantina non scritta sul menù, dedotta dal nome del vino':'Lettura da verificare'}">${v.segno}</span>`:''}${tipoTesto(v)?`<span class="tipo"${v.certezza==='bassa'?' title="Tipo non certo: verifica incompleta"':''}>${tipoTesto(v)}</span>`:''}</span></span></li>`).join('')}</ul>`:'<p class="v-novini">Vini non indicati.</p>';
+  let fonte;
+  if(m.origine==='diario') fonte=`Diario storico del Quirinale · <a href="${esc(m.fonti[0])}">scheda</a>`;
+  else fonte=`Ricostruito dalla stampa · affidabilità <span class="v-aff">${esc(m.affidabilita)}</span> · `+m.fonti.map(u=>`<a href="${esc(u)}">${esc(new URL(u).hostname.replace(/^www\./,''))}</a>`).join(', ');
+  return `<article class="voce" style="--c:${col}"><div class="v-testa"><span class="v-data">${dataBreve(m.data)}</span><span class="v-tipo">${TIPO[m.tipo]||''} · ${m.presidente}</span></div><h3>${evid(m.occasione,q)}</h3><p class="v-luogo">${evid(m.luogo,q)}</p>${vini}<p class="v-piatti"><b>Menù</b>${m.piatti.map(p=>evid(p,q)).join(' · ')}</p>${m.note?`<p class="v-nota">${esc(m.note)}</p>`:''}<p class="v-fonte">${fonte}</p></article>`;
+}
+const ordinati=[...DATI].sort((a,b)=>a.data<b.data?1:-1);
+function aggiorna(){
+  const q=norm($('q').value.trim()), p=$('fPres').value, c=$('fCant').value;
+  const parole=q.split(/\s+/).filter(Boolean);
+  const res=ordinati.filter(m=>(!p||m.presidente===p)&&(!c||m.viniP.some(v=>v.gruppo===c))&&parole.every(w=>m.testo.includes(w)));
+  const perAnno={};res.forEach(m=>{const a=m.data.slice(0,4);perAnno[a]=(perAnno[a]||0)+1;});
+  let html='',prec='';
+  res.forEach(m=>{const a=m.data.slice(0,4);if(a!==prec){html+=`<h3 class="anno"><span>${a}</span><small>${perAnno[a]} ${perAnno[a]===1?'menù':'menù'}</small></h3>`;prec=a;}html+=scheda(m,parole.length===1?parole[0]:'');});
+  $('lista').innerHTML=res.length?html:'<p class="vuoto">Nessun menù trovato. Prova con un\'altra parola.</p>';
+  $('conta').textContent=res.length===DATI.length?`Tutti i ${DATI.length} menù`:`${res.length} menù su ${DATI.length}`;
+  $('azzera').hidden=!(q||p||c);
+  document.querySelectorAll('#topCantine button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c?'true':'false'));
+}
+$('q').addEventListener('input',aggiorna);
+$('fPres').addEventListener('change',aggiorna);
+$('fCant').addEventListener('change',aggiorna);
+$('topCantine').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('fCant').value=$('fCant').value===b.dataset.c?'':b.dataset.c;aggiorna();});
+$('azzera').addEventListener('click',()=>{$('q').value='';$('fPres').value='';$('fCant').value='';aggiorna();});
+aggiorna();
+
+/* fonti in fondo */
+$('fontiDiario').innerHTML=perData.filter(m=>m.origine==='diario').map(m=>`<a href="${esc(m.fonti[0])}">${dataBreve(m.data)}</a>`).join('');
+$('fontiStampa').innerHTML=perData.filter(m=>m.origine!=='diario').reverse().map(m=>`<li>${dataBreve(m.data)} · ${esc(m.occasione)} · affidabilità ${esc(m.affidabilita)} · ${m.fonti.map(u=>`<a href="${esc(u)}">${esc(new URL(u).hostname.replace(/^www\./,''))}</a>`).join(', ')}</li>`).join('');
+
+/* comparsa allo scorrimento */
+(function(){
+  const els=document.querySelectorAll('.rivela');
+  const statico=location.hash.indexOf('statico')>=0||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window);
+  if(statico){document.documentElement.classList.add('statico');els.forEach(e=>e.classList.add('visto'));return;}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target);}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(e=>io.observe(e));
+})();
+</script>
+</body>
+</html>

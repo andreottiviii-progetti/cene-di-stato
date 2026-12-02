@@ -1,0 +1,1728 @@
+[
+ {
+  "data": "2026-02-05",
+  "presidente": "Mattarella",
+  "tipo": "altri",
+  "luogo": "Fabbrica del Vapore, Milano",
+  "occasione": "Cena di gala per i capi di Stato all'apertura di Milano-Cortina 2026",
+  "piatti": [
+   "Paccheri alla Vittorio",
+   "Tributo a Milano (cotoletta di vitello con crema di patate allo zafferano)",
+   "Tiramisù",
+   "Petits fours"
+  ],
+  "vini": [
+   {
+    "vino": "Venezia Giulia Dut'un",
+    "cantina": "Vie di Romans",
+    "annata": 2022
+   },
+   {
+    "vino": "Rosso del Sebino Maurizio Zanella",
+    "cantina": "Ca' del Bosco",
+    "annata": 2021
+   },
+   {
+    "vino": "Ben Ryé",
+    "cantina": "Donnafugata",
+    "annata": 2023
+   }
+  ],
+  "origine": "stampa",
+  "fonti": [
+   "https://winenews.it/it/la-cucina-dei-cerea-nel-piatto-chicche-enoiche-italiane-nel-calice-per-il-via-a-milano-cortina_581808/"
+  ],
+  "affidabilita": "bassa",
+  "note": "Non è certo che l'ospitante fosse Mattarella (altre testate: cena del CIO); altre testate citano vini diversi."
+ },
+ {
+  "data": "2025-04-09",
+  "presidente": "Mattarella",
+  "tipo": "quirinale",
+  "luogo": "Quirinale, Salone delle Feste",
+  "occasione": "Cena di Stato per Re Carlo III e la Regina Camilla",
+  "piatti": [
+   "Verdure degli orti di Castelporziano",
+   "Bottoncini di pasta con caponata di melanzane",
+   "Spigola in crosta di sale con patate arrosto, carciofi e fiori di zucca",
+   "Torta gelato fiordilatte e lamponi"
+  ],
+  "vini": [
+   {
+    "vino": "Trentodoc Ferrari Riserva Lunelli",
+    "cantina": "Ferrari (Lunelli)",
+    "annata": 2016
+   },
+   {
+    "vino": "Etna Bianco Sul Vulcano",
+    "cantina": "Donnafugata",
+    "annata": null
+   },
+   {
+    "vino": "Biancolella d'Ischia Vigna del Lume",
+    "cantina": "Cantine Mazzella",
+    "annata": null
+   },
+   {
+    "vino": "Moscato Rosa Pasithea Rosa",
+    "cantina": "Girlan",
+    "annata": null
+   }
+  ],
+  "origine": "stampa",
+  "fonti": [
+   "https://winenews.it/it/dalle-bollicine-trentodoc-ferrari-alletna-bianco-donnafugata-tutti-i-vini-del-re_555091/",
+   "https://www.egnews.it/i-brindisi-al-qurinale-in-onore-dei-reali-inglesi/",
+   "https://www.ansa.it/sito/notizie/politica/2025/04/09/per-re-carlo-verdure-di-castelporziano-e-spigola-al-sale_f4572796-1113-4e53-9085-d2a014694a07.html"
+  ],
+  "affidabilita": "media",
+  "note": "Versione alternativa della vigilia (Cookist e altri, da indiscrezioni): tre vini di Poggio Le Volpi (Roma DOC Riserva Rosso 2020, Lazio IGP Donnaluce 2023, Frascati Metodo Classico Asonia 2020). ANSA dice solo 'bianchi e rossi del Lazio'. Probabile che la lista WineNews sia quella servita, da confermare."
+ },
+ {
+  "data": "2024-06-13",
+  "presidente": "Mattarella",
+  "tipo": "viaggio",
+  "luogo": "Castello Svevo, Brindisi",
+  "occasione": "Cena offerta da Mattarella ai leader del G7",
+  "piatti": [
+   "Fagottini di scorfano con pomodorini secchi ed erbe aromatiche su barattieri e fiaschetto di Torre Guaceto",
+   "Tortelli di gallinella con julienne di pesce serra affumicato",
+   "Filetti di dentice con mandorle di Toritto e salsa di topinambur",
+   "Crema di burrata con crumble di tarallo dolce e ciliegie Ferrovia"
+  ],
+  "vini": [
+   {
+    "vino": "Franciacorta Annamaria Clementi",
+    "cantina": "Ca' del Bosco",
+    "annata": 2015
+   },
+   {
+    "vino": "Fiano",
+    "cantina": "Tenuta Bocca di Lupo (Antinori)",
+    "annata": null
+   },
+   {
+    "vino": "Furia di Calafuria",
+    "cantina": "Masseria Maime (Antinori)",
+    "annata": null
+   },
+   {
+    "vino": "Moscato di Trani Estasi",
+    "cantina": "Franco Di Filippo",
+    "annata": null
+   }
+  ],
+  "origine": "stampa",
+  "fonti": [
+   "https://www.dire.it/13-06-2024/1052809-g7-per-i-leader-cena-di-pesce-ecco-il-menu-offerto-da-mattarella/",
+   "https://www.winetaste.it/i-27-vini-e-una-cedrata-per-i-leader-del-g7-in-puglia-toscana-in-testa/"
+  ],
+  "affidabilita": "media",
+  "note": "Startmag, il giorno prima, citava vini di Tenute Rubino: non verificato."
+ },
+ {
+  "data": "2021-10-30",
+  "presidente": "Mattarella",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Cena di gala per i leader del G20",
+  "piatti": [
+   "Salmone marinato all'aneto con polvere di olive",
+   "Risotto alla zucca",
+   "Filetti di spigola con verdure di Castelporziano, sfoglia di pomodoro e sedano rapa, cuori di carciofo, patate farcite",
+   "Crema di mandarino al vapore"
+  ],
+  "vini": [],
+  "origine": "stampa",
+  "fonti": [
+   "https://www.firenzepost.it/2021/10/30/g20-cena-al-quirinale-con-risotto-alla-zucca-spigola-e-crema-al-mandarino/",
+   "https://www.lasicilia.it/adnkronos/news/g20_salmone_all_aneto_e_verdure_di_castelporziano_nel_menu_dei_leader_al_quirinale-1380191/"
+  ],
+  "affidabilita": "alta",
+  "note": "Vini non trovati (articolo AGI del 29/10/2021 da aprire)."
+ },
+ {
+  "data": "2019-03-22",
+  "presidente": "Mattarella",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Cena di Stato per Xi Jinping",
+  "piatti": [
+   "Tortelli ripieni di carbonara",
+   "Sella di vitello al tartufo",
+   "Babà alla frutta"
+  ],
+  "vini": [
+   {
+    "vino": "Trentodoc Perlé Nero Riserva",
+    "cantina": "Ferrari",
+    "annata": null
+   }
+  ],
+  "origine": "stampa",
+  "fonti": [
+   "https://www.ferraritrento.com/en/toasting-with-ferrari-for-the-visit-of-the-chinese-president-xi-jinping-to-quirinale/",
+   "https://www.ansa.it/canale_terraegusto/notizie/dolce_e_salato/2019/03/22/xi-a-roma-tortelli-vitello-e-baba-in-menu-cena-a-quirinale_57874339-f983-4e35-962d-b250ce1a0366.html"
+  ],
+  "affidabilita": "alta",
+  "note": "Altri vini solo 'da tutta Italia' e un Marsala (da estratto). Il Brunello in regalo non fu servito."
+ },
+ {
+  "data": "2017-11-30",
+  "presidente": "Mattarella",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Pranzo per il presidente del Libano Michel Aoun",
+  "piatti": [
+   "Cavatelli con vongole e bottarga",
+   "Filetti di pesce spatola e involtini di orata all'aneto",
+   "Strudel di mele"
+  ],
+  "vini": [
+   {
+    "vino": "Vino del Friuli Venezia Giulia",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Vino della Calabria",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "stampa",
+  "fonti": [
+   "https://www.gustoh24.it/presidente-mattarella-buon-lavoro-e-lora-del-pranzo-al-quirinale/"
+  ],
+  "affidabilita": "media",
+  "note": "Solo le regioni dei vini."
+ },
+ {
+  "data": "2014-12-29",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Pranzo di fine anno con Segretario generale e collaboratori",
+  "piatti": [
+   "Cappelletti in brodo",
+   "Stinco di vitello brasato",
+   "Patate arrosto",
+   "Carciofi alla giudia",
+   "Sformatini di zucca e castagne",
+   "Semifreddo al torrone",
+   "Dolci natalizi"
+  ],
+  "vini": [
+   {
+    "vino": "Ribolla gialla",
+    "cantina": "Pighin",
+    "annata": null
+   },
+   {
+    "vino": "Aglianico del Vulture",
+    "cantina": "Cantine del Notaio",
+    "annata": null
+   },
+   {
+    "vino": "Marsala Superiore riserva",
+    "cantina": "De Bartoli",
+    "annata": 1987
+   },
+   {
+    "vino": "Giulio Ferrari Riserva del Fondatore",
+    "cantina": "Ferrari (Lunelli)",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023922"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-12-17",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Renzi) prima del Consiglio europeo",
+  "piatti": [
+   "Mezzi paccheri di Gragnano al ragù bianco",
+   "Filetti di spigola al timo",
+   "Carciofi alla romana",
+   "Patate arrosto",
+   "Cime di rapa",
+   "Strudel di mele"
+  ],
+  "vini": [
+   {
+    "vino": "Greco di Tufo",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   },
+   {
+    "vino": "Rosso di Montalcino",
+    "cantina": "Col d'Orcia",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023854"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-11-19",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con i Reali di Spagna Felipe VI e Letizia",
+  "piatti": [
+   "Risotto alle erbe aromatiche",
+   "Filetti di spigola al rosmarino",
+   "Sformatini di patate e porri",
+   "Scarola con uvetta e pinoli",
+   "Zucca allo zafferano",
+   "Bonèt"
+  ],
+  "vini": [
+   {
+    "vino": "Terre Alte",
+    "cantina": "Livio Felluga",
+    "annata": null
+   },
+   {
+    "vino": "Dolcetto di Dogliani",
+    "cantina": "Poderi Luigi Einaudi",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023752"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-11-05",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il presidente della Finlandia Sauli Niinistö",
+  "piatti": [
+   "Mezzi paccheri con broccoli, guanciale e pomodori secchi",
+   "Filetti di pezzogna con pomodorini e olive",
+   "Patate al forno",
+   "Sformati di carciofi",
+   "Zucca allo zafferano",
+   "Strudel di mele"
+  ],
+  "vini": [
+   {
+    "vino": "Vermentino di Gallura",
+    "cantina": "Funtanaliras",
+    "annata": null
+   },
+   {
+    "vino": "Montefalco Rosso",
+    "cantina": "Arnaldo Caprai",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023649"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-10-22",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Renzi) prima del Consiglio europeo",
+  "piatti": [
+   "Pappardelle di grano saraceno con cicoria e pomodori secchi",
+   "Filetti di rombo in crosta di verdure",
+   "Patate arrosto, scarola con uvetta e pinoli",
+   "Pomodorini con caponata",
+   "Crostata di frutta fresca",
+   "Frutta tagliata"
+  ],
+  "vini": [
+   {
+    "vino": "Verdicchio dei Castelli di Jesi",
+    "cantina": "Azienda Santa Barbara",
+    "annata": null
+   },
+   {
+    "vino": "Lacrima di Morro d'Alba",
+    "cantina": "Lucchetti",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023493"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-10-15",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale (da verificare)",
+  "occasione": "Pranzo per i capi di Stato e di governo del vertice ASEM",
+  "piatti": [
+   "Maltagliati con San Pietro e carciofi d'Albenga",
+   "Filetti di spigola farciti con pomodori canditi",
+   "Sformati di broccoli e zucca",
+   "Mazzetti di verdure",
+   "Patate al forno",
+   "Dolce al cioccolato",
+   "Bavaresi e cestini di frutti rossi"
+  ],
+  "vini": [
+   {
+    "vino": "Ferrari Perlé",
+    "cantina": "Ferrari (Tenute Lunelli)",
+    "annata": 2007
+   },
+   {
+    "vino": "Villa Margon",
+    "cantina": "Tenute Lunelli",
+    "annata": null
+   },
+   {
+    "vino": "Teuto",
+    "cantina": "Tenute Lunelli",
+    "annata": null
+   },
+   {
+    "vino": "Passito di Montefalco Sagrantino",
+    "cantina": "Tenute Lunelli",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023454"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-09-10",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il presidente della Tunisia Moncef Marzouki",
+  "piatti": [
+   "Mezze maniche alle melanzane",
+   "Filetti di pagro con pomodorini e olive",
+   "Patate arrosto",
+   "Pomodori farciti",
+   "Fagiolini al vapore",
+   "Gelato con cialde"
+  ],
+  "vini": [
+   {
+    "vino": "Greco di Tufo",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   },
+   {
+    "vino": "Sassoalloro",
+    "cantina": "Biondi Santi",
+    "annata": null
+   },
+   {
+    "vino": "Passito di Pantelleria Ben Ryé",
+    "cantina": "Donnafugata",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023249"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-07-14",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il presidente dell'Azerbaigian Ilham Aliyev",
+  "piatti": [
+   "Fusilli al pesto",
+   "Filetto di vitello al rosmarino",
+   "Patate fondenti",
+   "Fagiolini al vapore",
+   "Pomodorini con caponata",
+   "Gelato con cialde"
+  ],
+  "vini": [
+   {
+    "vino": "Vermentino della Riviera Ligure",
+    "cantina": "Serre - Lupi",
+    "annata": null
+   },
+   {
+    "vino": "Lacrima di Morro d'Alba Guardengo",
+    "cantina": "Lucchetti",
+    "annata": null
+   },
+   {
+    "vino": "Passito di Pantelleria Bukkuram",
+    "cantina": "De Bartoli",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023171"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-07-06",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Friuli Venezia Giulia (Redipuglia) e Slovenia",
+  "occasione": "Messa da Requiem a Redipuglia e visita in Slovenia",
+  "piatti": [
+   "Ravioli ripieni di ricotta e spinaci",
+   "Petto di faraona ai lamponi",
+   "Patate al forno",
+   "Spinaci",
+   "Gelato alla crema con fichi giulebbati al rum"
+  ],
+  "vini": [
+   {
+    "vino": "Metodo Classico 1648",
+    "cantina": "Angoris",
+    "annata": null
+   },
+   {
+    "vino": "Friuli Isonzo Malvasia",
+    "cantina": "Cantina Produttori Cormòns",
+    "annata": null
+   },
+   {
+    "vino": "Collio Friulano",
+    "cantina": "Azienda Agricola Raccaro",
+    "annata": null
+   },
+   {
+    "vino": "Cili",
+    "cantina": "Azienda Felcaro",
+    "annata": null
+   },
+   {
+    "vino": "Colli Orientali del Friuli Picolit",
+    "cantina": "Livio Felluga",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023132"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-06-17",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Renzi) prima del Consiglio europeo",
+  "piatti": [
+   "Mezze maniche alle melanzane",
+   "Filetti di pezzogna al rosmarino",
+   "Patate arrosto, fagiolini al vapore, pomodori alle erbe aromatiche",
+   "Gelato con cialde"
+  ],
+  "vini": [
+   {
+    "vino": "Fiano di Avellino Pietracalda",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   },
+   {
+    "vino": "Dolcetto di Dogliani",
+    "cantina": "Poderi Luigi Einaudi",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-022990"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-04-28",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il presidente della Polonia Komorowski",
+  "piatti": [
+   "Ravioli di ricotta e spinaci al pomodoro e basilico",
+   "Filetto di vitello al rosmarino",
+   "Patate fondenti",
+   "Fagiolini al vapore",
+   "Pomodorini con caponata",
+   "Gelato con cialde"
+  ],
+  "vini": [
+   {
+    "vino": "Vermentino della Riviera Ligure",
+    "cantina": "Serre - Lupi",
+    "annata": null
+   },
+   {
+    "vino": "Rosso di Montalcino",
+    "cantina": "Col d'Orcia",
+    "annata": null
+   },
+   {
+    "vino": "Marsala Superiore riserva",
+    "cantina": "De Bartoli",
+    "annata": 1987
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023790"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-04-03",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con la regina Elisabetta II e il principe Filippo",
+  "piatti": [
+   "Risotto alle erbe aromatiche",
+   "Agnello arrosto",
+   "Millefoglie di patate",
+   "Sformatini di caponata",
+   "Fagiolini al vapore",
+   "Bonet"
+  ],
+  "vini": [
+   {
+    "vino": "Lugana Il Sestante",
+    "cantina": "Tommasi",
+    "annata": null
+   },
+   {
+    "vino": "Brunello di Montalcino magnum",
+    "cantina": "San Polo",
+    "annata": 2008
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023700"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-03-27",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il presidente degli Stati Uniti Barack Obama",
+  "piatti": [
+   "Tonnarelli di kamut al ragù bianco",
+   "Filetti di spigola con pomodorini e olive",
+   "Sformatini di patate e porri",
+   "Pomodori canditi con caponata",
+   "Asparagi al vapore",
+   "Babà con frutta"
+  ],
+  "vini": [
+   {
+    "vino": "Abbazia di Rosazzo",
+    "cantina": "Livio Felluga",
+    "annata": 2011
+   },
+   {
+    "vino": "San Leonardo",
+    "cantina": "Tenuta San Leonardo",
+    "annata": 1999
+   },
+   {
+    "vino": "Marsala Superiore Riserva",
+    "cantina": "De Bartoli",
+    "annata": 1987
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023609"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-03-18",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione per i nuovi cardinali italiani",
+  "piatti": [
+   "Fusilli al pesto",
+   "Cimatino di vitello al marsala",
+   "Millefoglie di patate",
+   "Mazzetto di fagiolini",
+   "Pomodorini farciti",
+   "Torta di frutta fresca"
+  ],
+  "vini": [
+   {
+    "vino": "Dolcetto di Dogliani",
+    "cantina": "Poderi Luigi Einaudi",
+    "annata": null
+   },
+   {
+    "vino": "Marsala Superiore riserva",
+    "cantina": "De Bartoli",
+    "annata": 1987
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023505"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-03-15",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Cassino",
+  "occasione": "70° della distruzione di Cassino",
+  "piatti": [
+   "Risotto al pesto di basilico con zucca gialla, polvere d'amaretto di Sassello e veletta di parmigiano reggiano",
+   "Guancia di maialino con crema di patate e caponatina di verdure, julienne di prosciutto San Daniele",
+   "Babà alla crema e frutti di bosco"
+  ],
+  "vini": [
+   {
+    "vino": "Vermentino di Sardegna",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Sangiovese delle Marche",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023466"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-03-14",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Renzi) prima del Consiglio europeo",
+  "piatti": [
+   "Cavatelli alle verdure",
+   "Lombata di vitello al rosmarino",
+   "Sformatini di patate e porri",
+   "Cuori di carciofi farciti",
+   "Pomodori con caponata",
+   "Babà con frutta"
+  ],
+  "vini": [
+   {
+    "vino": "Chianti Classico riserva",
+    "cantina": "Vignamaggio",
+    "annata": null
+   },
+   {
+    "vino": "Marsala Superiore riserva",
+    "cantina": "De Bartoli",
+    "annata": 1987
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023453"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-02-25",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Catania",
+  "occasione": "Impegni a Catania",
+  "piatti": [
+   "Arancino di riso con ragù di triglia e finocchietto selvatico",
+   "Tataki di ricciola Sikano",
+   "Cornucopia, cialda di cannolo ripieno di ricotta, marmellata di arance e gelato al marsala"
+  ],
+  "vini": [
+   {
+    "vino": "Vignammare",
+    "cantina": "Barraco",
+    "annata": 2012
+   },
+   {
+    "vino": "Grillo",
+    "cantina": "Barraco (da verificare)",
+    "annata": 2008
+   },
+   {
+    "vino": "Nero d'Avola",
+    "cantina": "Barraco (da verificare)",
+    "annata": 2011
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023337"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2014-02-19",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con i Reali del Belgio Filippo e Matilde",
+  "piatti": [
+   "Tonnarelli di kamut con ragù di verdure",
+   "Filetto di vitello con patate alla salvia",
+   "Carciofi alla giudia",
+   "Involtini di verza",
+   "Sformati di porri",
+   "Crema al caramello"
+  ],
+  "vini": [
+   {
+    "vino": "Gavi di Gavi Rovereto",
+    "cantina": "Michele Chiarlo",
+    "annata": null
+   },
+   {
+    "vino": "Flaccianello della Pieve",
+    "cantina": "Fontodi",
+    "annata": null
+   },
+   {
+    "vino": "Passito di Pantelleria Ben Ryé",
+    "cantina": "Donnafugata",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023274"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-12-28",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Pranzo di fine anno con Segretario generale e collaboratori",
+  "piatti": [
+   "Fregula sarda ai frutti di mare",
+   "Agnello farcito con cotolette panate",
+   "Carciofi alle erbe",
+   "Sformatini di patate e porri",
+   "Scarola con uvetta e pinoli",
+   "Semifreddo di ricotta con canditi e frutta secca",
+   "Dolci natalizi"
+  ],
+  "vini": [
+   {
+    "vino": "Greco di Tufo",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   },
+   {
+    "vino": "Sagrantino di Montefalco 25 anni",
+    "cantina": "Arnaldo Caprai",
+    "annata": null
+   },
+   {
+    "vino": "Marsala Superiore riserva",
+    "cantina": "De Bartoli",
+    "annata": 1987
+   },
+   {
+    "vino": "Giulio Ferrari Riserva del Fondatore",
+    "cantina": "Ferrari (Lunelli)",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023828"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-12-12",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Letta) prima del Consiglio europeo",
+  "piatti": [
+   "Crespelle di cicoria con fonduta di pecorino",
+   "Filetti di pezzogna al timo",
+   "Scarola con uvetta e pinoli",
+   "Sformatini di zucca",
+   "Patate e porri",
+   "Strudel di mele"
+  ],
+  "vini": [
+   {
+    "vino": "Gavi di Rovereto",
+    "cantina": "Michele Chiarlo",
+    "annata": null
+   },
+   {
+    "vino": "Morellino di Scansano",
+    "cantina": "Biondi Santi",
+    "annata": null
+   },
+   {
+    "vino": "Marsala Superiore riserva 20 anni Solera",
+    "cantina": "De Bartoli",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023699"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-10-22",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Letta) prima del Consiglio europeo",
+  "piatti": [
+   "Pappardelle di grano saraceno con cicoria e pomodori secchi",
+   "Involtini di pesce spada con pomodori e capperi",
+   "Patate fondenti",
+   "Carciofi alle erbe",
+   "Sformatini di cimone (lettura incerta)",
+   "Gelato con cialde",
+   "Frutta"
+  ],
+  "vini": [
+   {
+    "vino": "Vigna di Gabri",
+    "cantina": "Donnafugata",
+    "annata": null
+   },
+   {
+    "vino": "Lacrima di Morro d'Alba Superiore",
+    "cantina": "Lucchetti",
+    "annata": null
+   },
+   {
+    "vino": "Privilegio",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023260"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-07-07",
+  "presidente": "Napolitano",
+  "tipo": "altri",
+  "luogo": "Milano",
+  "occasione": "Sessione istituzionale 'Verso Expo 2015'",
+  "piatti": [
+   "Penne di grano duro ai pomodorini confit, melanzane e pancetta croccante",
+   "Rollè di pollo brianzolo, verdure di stagione",
+   "Gelato alla vaniglia con fragole",
+   "Caffè"
+  ],
+  "vini": [
+   {
+    "vino": "Mombrione - Collina del Milanese",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Montebiotto - Collina del Milanese",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024126"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-06-26",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il Governo (Letta) prima del Consiglio europeo",
+  "piatti": [
+   "Mezze maniche con melanzane e ricotta infornata",
+   "Spigola al vapore",
+   "Sformatini di patate e funghi chiodini",
+   "Fagiolini verdi",
+   "Gelato con cialde",
+   "Frutta"
+  ],
+  "vini": [
+   {
+    "vino": "Fiano di Avellino Pietracalda",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   },
+   {
+    "vino": "Dolcetto di Dogliani",
+    "cantina": "Poderi Luigi Einaudi",
+    "annata": null
+   },
+   {
+    "vino": "Moscato di Pantelleria Kabir",
+    "cantina": "Donnafugata",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024094"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-06-09",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Bologna (da verificare)",
+  "occasione": "Concerto in onore di Claudio Abbado (Orchestra Mozart)",
+  "piatti": [
+   "Flan di zucchine dolci al parmigiano reggiano",
+   "Sfoglia gialla con ricotta, spinaci e noce moscata",
+   "Strudel di mele, crema zabaione"
+  ],
+  "vini": [
+   {
+    "vino": "Terre Bianche Cuvée",
+    "cantina": "Sella & Mosca",
+    "annata": null
+   },
+   {
+    "vino": "Marchese di Villamarina Alghero DOC",
+    "cantina": "Sella & Mosca",
+    "annata": null
+   },
+   {
+    "vino": "Malvasia dei Colli Bolognesi",
+    "cantina": "Vallania",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024011"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-03-24",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Toscana (Sant'Anna di Stazzema)",
+  "occasione": "Commemorazione dell'eccidio di Sant'Anna di Stazzema con il presidente tedesco Gauck",
+  "piatti": [
+   "Paccheri al pesce cappone (gallinella di mare)",
+   "Branzino cotto nel sale con maionese, verdure croccanti e patate",
+   "Tortino caldo alle mele con gelato di crema"
+  ],
+  "vini": [
+   {
+    "vino": "Vini regionali in abbinamento",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023529"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-03-06",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Colazione con il presidente del Myanmar Thein Sein",
+  "piatti": [
+   "Mezzelune di burrata con crema di zucchine e pomodori secchi",
+   "Filetti di spigola al vapore",
+   "Patate al prezzemolo",
+   "Carciofi alle erbe",
+   "Finocchi gratinati",
+   "Crostata di ricotta e visciole"
+  ],
+  "vini": [
+   {
+    "vino": "Vigna di Gabri",
+    "cantina": "Donnafugata",
+    "annata": null
+   },
+   {
+    "vino": "Taurasi",
+    "cantina": "Di Meo",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023399"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2013-02-06",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Milano",
+  "occasione": "San Vittore e conferenza ISPI",
+  "piatti": [
+   "Maccheroncini di pasta fresca con ricciola, pomodorini pachino e pesto di pistacchi",
+   "Filetto di rombo con battuto mediterraneo e patate naturali",
+   "Semifreddo al mandarino con carpaccio di frutta fresca"
+  ],
+  "vini": [
+   {
+    "vino": "Falanghina",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   },
+   {
+    "vino": "Franciacorta Gran Cuvée Nectar",
+    "cantina": "Bellavista",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023194"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2012-12-28",
+  "presidente": "Napolitano",
+  "tipo": "quirinale",
+  "luogo": "Quirinale",
+  "occasione": "Pranzo di fine anno con Segretario generale e collaboratori",
+  "piatti": [
+   "Raviolini di pomodori canditi con fonduta di basilico",
+   "Bollito misto con salsa verde e mostarda di Cremona",
+   "Babà monoporzione con frutti di bosco e gelatina al moscato",
+   "Dolci natalizi"
+  ],
+  "vini": [
+   {
+    "vino": "Fiano di Avellino Pietracalda",
+    "cantina": "Feudi di San Gregorio",
+    "annata": 2011
+   },
+   {
+    "vino": "Taurasi riserva",
+    "cantina": "Di Meo",
+    "annata": 2004
+   },
+   {
+    "vino": "Passito di Pantelleria Ben Ryé",
+    "cantina": "Donnafugata",
+    "annata": null
+   },
+   {
+    "vino": "Franciacorta",
+    "cantina": "Bellavista",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024036"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2012-11-19",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Napoli, Palazzo Reale",
+  "occasione": "Pranzo in onore dei presidenti di Polonia (Komorowski) e Germania (Gauck)",
+  "piatti": [
+   "Mezzi paccheri di Gragnano al coccio e pomodorini del Vesuvio",
+   "Filetti di spigola del Golfo con salsa mediterranea",
+   "Mazzetti di fagiolini",
+   "Patate al naturale",
+   "Babà al rum"
+  ],
+  "vini": [
+   {
+    "vino": "Biancolella d'Ischia Frassitelli",
+    "cantina": "Casa d'Ambra",
+    "annata": null
+   },
+   {
+    "vino": "Furore",
+    "cantina": "Cantine Marisa Cuomo",
+    "annata": null
+   },
+   {
+    "vino": "Passito Mel",
+    "cantina": "Cantine Caggiano",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023761"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2012-09-21",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Siena (Pontignano)",
+  "occasione": "XX Convegno di Pontignano 'Regno Unito e Italia'",
+  "piatti": [
+   "Salumi misti di cinta senese",
+   "Selezione di formaggi di diversa stagionatura",
+   "Malfatti alla senese",
+   "Controfiletto di chianina in riduzione al vino nobile",
+   "Tortino di verdure e fagioli cannellini",
+   "Dolci tipici senesi"
+  ],
+  "vini": [
+   {
+    "vino": "Chianti Colli Senesi DOCG",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Chianti Classico DOCG",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Vino Nobile di Montepulciano DOCG",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Brunello di Montalcino DOCG",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023310"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2012-06-07",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Veneto (Venezia)",
+  "occasione": "Zone terremotate dell'Emilia e 94° della Marina a Venezia",
+  "piatti": [
+   "Spaghetti alle vongole",
+   "Piatto di prosciutto, mozzarella e formaggi vari",
+   "Fragole con gelato"
+  ],
+  "vini": [
+   {
+    "vino": "Serprino Colli Euganei",
+    "cantina": null,
+    "annata": null
+   },
+   {
+    "vino": "Bianco Colli Euganei DOC",
+    "cantina": "Montegrande",
+    "annata": null
+   },
+   {
+    "vino": "Moscato Fior d'arancio spumante",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024101"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2012-04-25",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Pesaro",
+  "occasione": "67° anniversario della Liberazione, Pesaro e Recanati",
+  "piatti": [
+   "Entratina di passatelli alla pesarese in brodo di pesce",
+   "Tortelloni di pesce con filetti di sogliola e radicchio",
+   "San Pietro al guazzetto",
+   "Agretti e asparagi al vapore, patate al forno",
+   "Gelato artigianale di pistacchio e crema con fragoline"
+  ],
+  "vini": [
+   {
+    "vino": "Vini regionali in abbinamento",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023799"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-12-09",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Napoli (da verificare)",
+  "occasione": "Convegno 'Le Accademie Nazionali e la Storia d'Italia'",
+  "piatti": [
+   "Julienne di seppioline",
+   "Gamberetti in salsa citronette",
+   "Filetti di gallinella di mare",
+   "Patate al vapore",
+   "Scarola con uvetta e pinoli",
+   "Sfogliatelle e babà mignon"
+  ],
+  "vini": [
+   {
+    "vino": "Fiano",
+    "cantina": "Feudi di San Gregorio",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024043"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-10-06",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Aosta",
+  "occasione": "Visita a Biella, Aosta e Cuneo",
+  "piatti": [
+   "Tavolozza di piccole delizie valdostane",
+   "Gnocchetti di zucca saltati con porri caramellati, noci e coppa al ginepro",
+   "Croccante morbido di maialino al profumo di miele di millefiori e rosmarino",
+   "Morbido di mele renette e yogurt con croccante alla cannella"
+  ],
+  "vini": [
+   {
+    "vino": "Vin Mousseux Refrain Dry",
+    "cantina": "Quatremillemètres",
+    "annata": null
+   },
+   {
+    "vino": "Torrette Supérieur",
+    "cantina": "Frères Grosjean",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023435"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-06-10",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "La Spezia",
+  "occasione": "93ª Festa della Marina",
+  "piatti": [
+   "Orata al forno con patate e verdure",
+   "Composta di frutta fresca"
+  ],
+  "vini": [
+   {
+    "vino": "Vermentino Colli di Luni Etichetta nera",
+    "cantina": null,
+    "annata": 2010
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-024099"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-05-11",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Firenze",
+  "occasione": "Visita alla città di Firenze",
+  "piatti": [
+   "Risotto ai fiori di zucca",
+   "Filetto di Chianina grigliato all'olio del Chianti aromatizzato al pepe verde",
+   "Patate novelle",
+   "Buontalenti su mela caramellata al profumo di cannella"
+  ],
+  "vini": [
+   {
+    "vino": "Silentium",
+    "cantina": "Cantine Aliani",
+    "annata": null
+   },
+   {
+    "vino": "Chianti Classico",
+    "cantina": "Tenuta di Nozzole",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023848"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-03-18",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Milano",
+  "occasione": "150° dell'Unità d'Italia a Torino, Milano e Varese",
+  "piatti": [
+   "Cialda di Parmigiano con insalatina di cuori di carciofo",
+   "Riso Carnaroli agli asparagi di Cantello",
+   "Filetto di vitello alle erbe fini con tortino di patate al rosmarino e verdure novelle",
+   "Tagliata di frutta"
+  ],
+  "vini": [
+   {
+    "vino": "Breganze Bi Di Bi",
+    "cantina": "F. Maculan",
+    "annata": 2009
+   },
+   {
+    "vino": "Merlot Pasquale",
+    "cantina": "Caschia Ronchetto (da verificare)",
+    "annata": 2007
+   },
+   {
+    "vino": "Moscato S. Stefano",
+    "cantina": null,
+    "annata": 2009
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023538"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-01-31",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Milano/Bergamo",
+  "occasione": "Museo del Novecento, commemorazione di Padoa-Schioppa, visita a Bergamo",
+  "piatti": [
+   "Mezze maniche alle verdure di stagione",
+   "Tagliata di filetto al profumo di rosmarino con contorno di stagione",
+   "Crème brûlée"
+  ],
+  "vini": [
+   {
+    "vino": "Faber",
+    "cantina": "La Cantalupa",
+    "annata": null
+   },
+   {
+    "vino": "Terre di Franciacorta Ronco della Seta",
+    "cantina": "Compagnoni",
+    "annata": null
+   },
+   {
+    "vino": "Moscato d'Asti Lumine",
+    "cantina": "Ca' de Gal",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023203"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2011-01-26",
+  "presidente": "Napolitano",
+  "tipo": "altri",
+  "luogo": "Roma",
+  "occasione": "Pranzo offerto dalla Fondazione Italia-Cina",
+  "piatti": [
+   "Cannolo al ragù bianco di cinta senese e salsa di parmigiano",
+   "Guancia di manzo brasata al vino rosso con purè di patate al timo e verdure di stagione",
+   "Piccola torta caprese con salsa alla vaniglia"
+  ],
+  "vini": [
+   {
+    "vino": "Sharis (Chardonnay e Ribolla gialla IGT delle Venezie)",
+    "cantina": "Livio Felluga (dedotta)",
+    "annata": 2009
+   },
+   {
+    "vino": "Vertigo (Merlot e Cabernet Sauvignon IGT Venezia Giulia)",
+    "cantina": "Livio Felluga (dedotta)",
+    "annata": 2009
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023151"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2008-11-04",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Padova",
+  "occasione": "Giornata dell'Unità nazionale, Redipuglia - Vittorio Veneto - Padova (pranzo privato in prefettura)",
+  "piatti": [
+   "Zuppa di verdure e pesce",
+   "Filetto di San Pietro in guazzetto",
+   "Radicchio al forno di Treviso",
+   "Zuppa di frutti di bosco"
+  ],
+  "vini": [
+   {
+    "vino": "Sauvignon del Friuli",
+    "cantina": "Rodaro",
+    "annata": null
+   },
+   {
+    "vino": "Moscato Fior d'arancio",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023472"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2008-04-28",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Bolzano",
+  "occasione": "Avvio scavo della Galleria di base del Brennero",
+  "piatti": [
+   "Ravioli di patate con fonduta di formaggio di malga e schiuma al tartufo su crema di spinaci",
+   "San Pietro rosolato con gremolata di capperi su crema di patate e olive con carciofi",
+   "Crema al lime con cappuccino di fragole",
+   "Petits fours Laurin"
+  ],
+  "vini": [
+   {
+    "vino": "Sauvignon Prail",
+    "cantina": "Cantina Colterenzo",
+    "annata": 2006
+   },
+   {
+    "vino": "Chardonnay Sanct Valentin",
+    "cantina": "Cantina San Michele Appiano",
+    "annata": 2005
+   },
+   {
+    "vino": "Moscato Rosa",
+    "cantina": "Franz Haas",
+    "annata": 2002
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023614"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2008-03-31",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Lazio/Toscana (da verificare)",
+  "occasione": "85° anniversario dell'Aeronautica Militare e 60° della Costituzione",
+  "piatti": [
+   "Piccolo sformato di verdure in salsa di basilico e pinoli con scaglie di parmigiano",
+   "Filetto di branzino al profumo di timo e limone in crosta di patate novelle",
+   "Riccioli di verdurine grigliate",
+   "Buontalenti con fragoline di bosco di Vallombrosa e lingue di gatto"
+  ],
+  "vini": [
+   {
+    "vino": "Bianco Terre di Franciacorta",
+    "cantina": "Terre di Ducco",
+    "annata": null
+   },
+   {
+    "vino": "Chardonnay Le Bruniche",
+    "cantina": "Tenuta di Nozzole",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023523"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2008-03-26",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Friuli Venezia Giulia",
+  "occasione": "Centenario del Cantiere navale di Monfalcone e altri impegni",
+  "piatti": [
+   "Granzeola al naturale",
+   "Risotto di scampi e fiori di zucca",
+   "Branzino al sale con patate a vapore",
+   "Composta di frutta fresca"
+  ],
+  "vini": [
+   {
+    "vino": "Malvasia Collio",
+    "cantina": "Kante",
+    "annata": null
+   },
+   {
+    "vino": "Ribolla Gialla",
+    "cantina": null,
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023510"
+  ],
+  "affidabilita": null,
+  "note": null
+ },
+ {
+  "data": "2008-03-02",
+  "presidente": "Napolitano",
+  "tipo": "viaggio",
+  "luogo": "Marche",
+  "occasione": "Visita alla Regione Marche",
+  "piatti": [
+   "Risotto con fiori di zucca, limone e tartufo nero di Acqualagna",
+   "Tournedos alla Rossini con tricolore di verdure al vapore",
+   "Parfait all'arancio",
+   "Frivolezze tiepide"
+  ],
+  "vini": [
+   {
+    "vino": "Bianchello del Metauro Celso",
+    "cantina": "Guerrieri",
+    "annata": null
+   },
+   {
+    "vino": "Guerriero Nero",
+    "cantina": "Guerrieri",
+    "annata": null
+   },
+   {
+    "vino": "Vino Passito Dorato",
+    "cantina": "Garofoli",
+    "annata": null
+   }
+  ],
+  "origine": "diario",
+  "fonti": [
+   "https://archivio.quirinale.it/aspr/diari/EVENT-002-023393"
+  ],
+  "affidabilita": null,
+  "note": null
+ }
+]

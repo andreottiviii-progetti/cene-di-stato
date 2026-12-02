@@ -1,0 +1,913 @@
+{
+ "metodo": "Classificazione del 2/12/2026. Tipo e regione dedotti dalla denominazione o dalla cantina quando noti (certezza alta, nessuna fonte); per i casi dubbi ricerca web su schede di produttori e rivenditori, con una sola fonte (certezza media) o solo deduzione dal contesto del menù (certezza bassa). Bollicine = metodo classico, Franciacorta, Trentodoc, spumanti e frizzanti; dolce = passiti, moscati dolci, vini da dessert. Regione = quella della vigna/cantina che produce il vino. Nome cantina riportato come nei dati.",
+ "vini": [
+  {
+   "vino": "Abbazia di Rosazzo",
+   "cantina": "Livio Felluga",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Aglianico del Vulture",
+   "cantina": "Cantine del Notaio",
+   "tipo": "rosso",
+   "regione": "Basilicata",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Ben Ryé",
+   "cantina": "Donnafugata",
+   "tipo": "dolce",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Bianchello del Metauro Celso",
+   "cantina": "Guerrieri",
+   "tipo": "bianco",
+   "regione": "Marche",
+   "certezza": "media",
+   "fonte": "https://www.grandcruwijnen.nl/en/2023-guerrieri-celso-bianchello-del-metauro-superiore",
+   "nota": "Bianchello del Metauro Superiore, Azienda Guerrieri (Valle del Metauro)."
+  },
+  {
+   "vino": "Bianco Colli Euganei DOC",
+   "cantina": "Montegrande",
+   "tipo": "bianco",
+   "regione": "Veneto",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Bianco Terre di Franciacorta",
+   "cantina": "Terre di Ducco",
+   "tipo": "bianco",
+   "regione": "Lombardia",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Vino fermo (Terre di Franciacorta), non spumante."
+  },
+  {
+   "vino": "Biancolella d'Ischia Frassitelli",
+   "cantina": "Casa d'Ambra",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Biancolella d'Ischia Vigna del Lume",
+   "cantina": "Cantine Mazzella",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Breganze Bi Di Bi",
+   "cantina": "F. Maculan",
+   "tipo": "bianco",
+   "regione": "Veneto",
+   "certezza": "media",
+   "fonte": "https://bottleofitaly.com/products/bidibi-maculan",
+   "nota": "Venduto come vino bianco di Maculan (Breganze); uvaggio non indicato."
+  },
+  {
+   "vino": "Brunello di Montalcino DOCG",
+   "cantina": "",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Brunello di Montalcino magnum",
+   "cantina": "San Polo",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Chardonnay Le Bruniche",
+   "cantina": "Tenuta di Nozzole",
+   "tipo": "bianco",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Chardonnay Sanct Valentin",
+   "cantina": "Cantina San Michele Appiano",
+   "tipo": "bianco",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Chianti Classico",
+   "cantina": "Tenuta di Nozzole",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Chianti Classico DOCG",
+   "cantina": "",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Chianti Classico riserva",
+   "cantina": "Vignamaggio",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Chianti Colli Senesi DOCG",
+   "cantina": "",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Cili",
+   "cantina": "Azienda Felcaro",
+   "tipo": "non_noto",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "bassa",
+   "fonte": null,
+   "nota": "Nessuna scheda trovata online per vino e produttore. Regione dedotta dal luogo del menù (Redipuglia/Friuli Venezia Giulia, luglio 2014); tipo ignoto."
+  },
+  {
+   "vino": "Colli Orientali del Friuli Picolit",
+   "cantina": "Livio Felluga",
+   "tipo": "dolce",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Collio Friulano",
+   "cantina": "Azienda Agricola Raccaro",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Dolcetto di Dogliani",
+   "cantina": "Poderi Luigi Einaudi",
+   "tipo": "rosso",
+   "regione": "Piemonte",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Etna Bianco Sul Vulcano",
+   "cantina": "Donnafugata",
+   "tipo": "bianco",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Faber",
+   "cantina": "La Cantalupa",
+   "tipo": "non_noto",
+   "regione": "Lombardia",
+   "certezza": "bassa",
+   "fonte": null,
+   "nota": "Nessuna scheda trovata. Regione dedotta dal menù (Milano/Bergamo, gennaio 2011), accanto a un vino di Franciacorta; tipo ignoto."
+  },
+  {
+   "vino": "Falanghina",
+   "cantina": "Feudi di San Gregorio",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Ferrari Perlé",
+   "cantina": "Ferrari (Tenute Lunelli)",
+   "tipo": "bollicine",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Fiano",
+   "cantina": "Feudi di San Gregorio",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Fiano",
+   "cantina": "Tenuta Bocca di Lupo (Antinori)",
+   "tipo": "bianco",
+   "regione": "Puglia",
+   "certezza": "media",
+   "fonte": "https://www.xtrawine.com/products/tormaresca-furia-di-calafuria-salento-rosato-2025",
+   "nota": "Bocca di Lupo è la tenuta Tormaresca (Antinori) in Puglia, area Castel del Monte."
+  },
+  {
+   "vino": "Fiano di Avellino Pietracalda",
+   "cantina": "Feudi di San Gregorio",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Flaccianello della Pieve",
+   "cantina": "Fontodi",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Franciacorta",
+   "cantina": "Bellavista",
+   "tipo": "bollicine",
+   "regione": "Lombardia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Franciacorta Annamaria Clementi",
+   "cantina": "Ca' del Bosco",
+   "tipo": "bollicine",
+   "regione": "Lombardia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Franciacorta Gran Cuvée Nectar",
+   "cantina": "Bellavista",
+   "tipo": "bollicine",
+   "regione": "Lombardia",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Franciacorta demi-sec (semisecco)."
+  },
+  {
+   "vino": "Friuli Isonzo Malvasia",
+   "cantina": "Cantina Produttori Cormòns",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Furia di Calafuria",
+   "cantina": "Masseria Maime (Antinori)",
+   "tipo": "rosato",
+   "regione": "Puglia",
+   "certezza": "media",
+   "fonte": "https://www.xtrawine.com/products/tormaresca-furia-di-calafuria-salento-rosato-2025",
+   "nota": "Rosato Salento IGT (Tormaresca/Antinori), tenuta Masseria Maime."
+  },
+  {
+   "vino": "Furore",
+   "cantina": "Cantine Marisa Cuomo",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "media",
+   "fonte": "https://www.vino.com/en/dettaglio/costa-damalfi-doc-furore-bianco-cantine-marisa-cuomo-2025.html",
+   "nota": "Costa d'Amalfi Furore Bianco (Falanghina e Biancolella). Esiste anche un Furore Rosso; il menù (Napoli, pesce) fa pensare al bianco."
+  },
+  {
+   "vino": "Gavi di Gavi Rovereto",
+   "cantina": "Michele Chiarlo",
+   "tipo": "bianco",
+   "regione": "Piemonte",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Gavi di Rovereto",
+   "cantina": "Michele Chiarlo",
+   "tipo": "bianco",
+   "regione": "Piemonte",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Giulio Ferrari Riserva del Fondatore",
+   "cantina": "Ferrari (Lunelli)",
+   "tipo": "bollicine",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Greco di Tufo",
+   "cantina": "Feudi di San Gregorio",
+   "tipo": "bianco",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Grillo",
+   "cantina": "Barraco (da verificare)",
+   "tipo": "bianco",
+   "regione": "Sicilia",
+   "certezza": "media",
+   "fonte": "https://www.vinissimus.com/en/wine/barraco-grillo-vignammare/",
+   "nota": "Produttore: Nino Barraco, Marsala (TP). Grillo = vitigno bianco; Catania, febbraio 2014."
+  },
+  {
+   "vino": "Guerriero Nero",
+   "cantina": "Guerrieri",
+   "tipo": "rosso",
+   "regione": "Marche",
+   "certezza": "media",
+   "fonte": "https://www.vino.com/en/dettaglio/marche-igt-rosso-guerriero-nero-guerrieri-2024_v.html",
+   "nota": "Marche IGT rosso (Montepulciano, Sangiovese, Cabernet)."
+  },
+  {
+   "vino": "Lacrima di Morro d'Alba",
+   "cantina": "Lucchetti",
+   "tipo": "rosso",
+   "regione": "Marche",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Lacrima di Morro d'Alba Guardengo",
+   "cantina": "Lucchetti",
+   "tipo": "rosso",
+   "regione": "Marche",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Lacrima di Morro d'Alba Superiore",
+   "cantina": "Lucchetti",
+   "tipo": "rosso",
+   "regione": "Marche",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Lugana Il Sestante",
+   "cantina": "Tommasi",
+   "tipo": "bianco",
+   "regione": "Veneto",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Lugana a cavallo tra Veneto e Lombardia; la cantina Tommasi ha le vigne sul lato veneto (Peschiera)."
+  },
+  {
+   "vino": "Malvasia Collio",
+   "cantina": "Kante",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Malvasia dei Colli Bolognesi",
+   "cantina": "Vallania",
+   "tipo": "bianco",
+   "regione": "Emilia-Romagna",
+   "certezza": "bassa",
+   "fonte": null,
+   "nota": "Denominazione bolognese; la Malvasia dei Colli Bolognesi può essere secca o dolce/frizzante: stile non verificato."
+  },
+  {
+   "vino": "Marchese di Villamarina Alghero DOC",
+   "cantina": "Sella & Mosca",
+   "tipo": "rosso",
+   "regione": "Sardegna",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Alghero rosso (Cabernet Sauvignon)."
+  },
+  {
+   "vino": "Marsala Superiore Riserva",
+   "cantina": "De Bartoli",
+   "tipo": "marsala",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Marsala Superiore riserva",
+   "cantina": "De Bartoli",
+   "tipo": "marsala",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Marsala Superiore riserva 20 anni Solera",
+   "cantina": "De Bartoli",
+   "tipo": "marsala",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Merlot Pasquale",
+   "cantina": "Caschia Ronchetto (da verificare)",
+   "tipo": "rosso",
+   "regione": "Lombardia",
+   "certezza": "bassa",
+   "fonte": "https://www.varesenews.it/2006/11/una-vendemmia-da-incorniciare/245872/",
+   "nota": "Probabile Cascina Ronchetto (Morazzone, Varese), che fa vino solo da merlot. Il vino 'Pasquale' non è stato trovato. Menù Milano, marzo 2011."
+  },
+  {
+   "vino": "Metodo Classico 1648",
+   "cantina": "Angoris",
+   "tipo": "bollicine",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Mombrione - Collina del Milanese",
+   "cantina": "",
+   "tipo": "non_noto",
+   "regione": "Lombardia",
+   "certezza": "bassa",
+   "fonte": "https://italianwinecentral.com/denomination/igp-collina-del-milanese/",
+   "nota": "Collina del Milanese IGT (Lombardia) può essere bianco, rosso o rosato; il vino Mombrione non è stato trovato, tipo ignoto."
+  },
+  {
+   "vino": "Montebiotto - Collina del Milanese",
+   "cantina": "",
+   "tipo": "non_noto",
+   "regione": "Lombardia",
+   "certezza": "bassa",
+   "fonte": "https://italianwinecentral.com/denomination/igp-collina-del-milanese/",
+   "nota": "Collina del Milanese IGT: vedi Mombrione; il vino Montebiotto non è stato trovato, tipo ignoto."
+  },
+  {
+   "vino": "Montefalco Rosso",
+   "cantina": "Arnaldo Caprai",
+   "tipo": "rosso",
+   "regione": "Umbria",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Morellino di Scansano",
+   "cantina": "Biondi Santi",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Moscato Fior d'arancio",
+   "cantina": "",
+   "tipo": "dolce",
+   "regione": "Veneto",
+   "certezza": "bassa",
+   "fonte": "https://italianwinecentral.com/?p=501",
+   "nota": "Fior d'Arancio Colli Euganei (Veneto) esiste fermo, spumante e passito, sempre dolce; versione non indicata. Menù Padova 2008."
+  },
+  {
+   "vino": "Moscato Fior d'arancio spumante",
+   "cantina": "",
+   "tipo": "bollicine",
+   "regione": "Veneto",
+   "certezza": "media",
+   "fonte": "https://italianwinecentral.com/?p=501",
+   "nota": "Colli Euganei Fior d'Arancio spumante: spumante dolce. Menù Venezia 2012."
+  },
+  {
+   "vino": "Moscato Rosa",
+   "cantina": "Franz Haas",
+   "tipo": "dolce",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Moscato Rosa Pasithea Rosa",
+   "cantina": "Girlan",
+   "tipo": "dolce",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Moscato S. Stefano",
+   "cantina": "",
+   "tipo": "dolce",
+   "regione": "Piemonte",
+   "certezza": "bassa",
+   "fonte": "https://www.vino.com/dettaglio/moscato-d-asti-docg-i-vignaioli-di-santo-stefano-2025.html",
+   "nota": "Senza cantina. Ipotesi: Moscato d'Asti de I Vignaioli di Santo Stefano (Santo Stefano Belbo, Piemonte); non confermato. Menù Milano 2011."
+  },
+  {
+   "vino": "Moscato d'Asti Lumine",
+   "cantina": "Ca' de Gal",
+   "tipo": "dolce",
+   "regione": "Piemonte",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Moscato di Pantelleria Kabir",
+   "cantina": "Donnafugata",
+   "tipo": "dolce",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Moscato di Trani Estasi",
+   "cantina": "Franco Di Filippo",
+   "tipo": "dolce",
+   "regione": "Puglia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Nero d'Avola",
+   "cantina": "Barraco (da verificare)",
+   "tipo": "rosso",
+   "regione": "Sicilia",
+   "certezza": "media",
+   "fonte": "https://primalwine.com/blogs/natural-wine-producers-primal-wine/nino-barraco",
+   "nota": "Nero d'Avola = vitigno rosso; produttore Nino Barraco, Marsala."
+  },
+  {
+   "vino": "Passito Mel",
+   "cantina": "Cantine Caggiano",
+   "tipo": "dolce",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Passito di Montefalco Sagrantino",
+   "cantina": "Tenute Lunelli",
+   "tipo": "dolce",
+   "regione": "Umbria",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Tenuta Castelbuono (Bevagna/Montefalco)."
+  },
+  {
+   "vino": "Passito di Pantelleria Ben Ryé",
+   "cantina": "Donnafugata",
+   "tipo": "dolce",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Passito di Pantelleria Bukkuram",
+   "cantina": "De Bartoli",
+   "tipo": "dolce",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Privilegio",
+   "cantina": "Feudi di San Gregorio",
+   "tipo": "dolce",
+   "regione": "Campania",
+   "certezza": "media",
+   "fonte": "https://www.xtrawine.com/products/feudi-san-gregorio-passito-privilegio-0-375l-2022",
+   "nota": "Passito di Fiano, Irpinia DOC."
+  },
+  {
+   "vino": "Ribolla Gialla",
+   "cantina": "",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "bassa",
+   "fonte": null,
+   "nota": "Senza cantina; Ribolla gialla = bianco del Friuli, ma può essere anche spumante: stile non indicato (menù Monfalcone 2008)."
+  },
+  {
+   "vino": "Ribolla gialla",
+   "cantina": "Pighin",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Rosso del Sebino Maurizio Zanella",
+   "cantina": "Ca' del Bosco",
+   "tipo": "rosso",
+   "regione": "Lombardia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Rosso di Montalcino",
+   "cantina": "Col d'Orcia",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Sagrantino di Montefalco 25 anni",
+   "cantina": "Arnaldo Caprai",
+   "tipo": "rosso",
+   "regione": "Umbria",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "San Leonardo",
+   "cantina": "Tenuta San Leonardo",
+   "tipo": "rosso",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Sangiovese delle Marche",
+   "cantina": "",
+   "tipo": "rosso",
+   "regione": "Marche",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Sassoalloro",
+   "cantina": "Biondi Santi",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Sauvignon Prail",
+   "cantina": "Cantina Colterenzo",
+   "tipo": "bianco",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "media",
+   "fonte": "https://www.vinissimus.com/en/wine/colterenzio-sauvignon-prail",
+   "nota": "Correzione: la cantina è Colterenzio (Cornaiano, Alto Adige), scritta 'Colterenzo' nei dati; il Sauvignon Prail è Alto Adige DOC."
+  },
+  {
+   "vino": "Sauvignon del Friuli",
+   "cantina": "Rodaro",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Serprino Colli Euganei",
+   "cantina": "",
+   "tipo": "bollicine",
+   "regione": "Veneto",
+   "certezza": "media",
+   "fonte": "https://www.quotidiano.net/itinerari/vini/serprino-doc-la-glera-vulcanica-non-chiamatelo-prosecco-1ae07596",
+   "nota": "Serprino (Glera) dei Colli Euganei: frizzante o spumante, bianco con bollicine."
+  },
+  {
+   "vino": "Sharis (Chardonnay e Ribolla gialla IGT delle Venezie)",
+   "cantina": "Livio Felluga (dedotta)",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Silentium",
+   "cantina": "Cantine Aliani",
+   "tipo": "rosso",
+   "regione": "Puglia",
+   "certezza": "bassa",
+   "fonte": "https://www.flaschenpost.ch/en/silentium-primitivo-di-manduria-doc_silentium",
+   "nota": "Unico 'Silentium' trovato: Primitivo di Manduria (rosso, Puglia). Il legame con Aliani non è confermato."
+  },
+  {
+   "vino": "Taurasi",
+   "cantina": "Di Meo",
+   "tipo": "rosso",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Taurasi riserva",
+   "cantina": "Di Meo",
+   "tipo": "rosso",
+   "regione": "Campania",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Terre Alte",
+   "cantina": "Livio Felluga",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Terre Bianche Cuvée",
+   "cantina": "Sella & Mosca",
+   "tipo": "bianco",
+   "regione": "Sardegna",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Terre di Franciacorta Ronco della Seta",
+   "cantina": "Compagnoni",
+   "tipo": "bianco",
+   "regione": "Lombardia",
+   "certezza": "media",
+   "fonte": "https://www.xtrawine.com/collections/monzio-compagnoni",
+   "nota": "Ronco della Seta: Terre di Franciacorta fermo di Monzio Compagnoni, versione bianca (esiste anche un rosso)."
+  },
+  {
+   "vino": "Teuto",
+   "cantina": "Tenute Lunelli",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "media",
+   "fonte": "https://gazzettadelgusto.it/vino/tenute-lunelli-dal-trentodoc-ai-rossi-di-umbria-e-toscana/",
+   "nota": "Correzione: Teuto è il rosso della tenuta Podernovo (Toscana), non dell'Umbria."
+  },
+  {
+   "vino": "Torrette Supérieur",
+   "cantina": "Frères Grosjean",
+   "tipo": "rosso",
+   "regione": "Valle d'Aosta",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Trentodoc Ferrari Riserva Lunelli",
+   "cantina": "Ferrari (Lunelli)",
+   "tipo": "bollicine",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Trentodoc Perlé Nero Riserva",
+   "cantina": "Ferrari",
+   "tipo": "bollicine",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Venezia Giulia Dut'un",
+   "cantina": "Vie di Romans",
+   "tipo": "bianco",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Verdicchio dei Castelli di Jesi",
+   "cantina": "Azienda Santa Barbara",
+   "tipo": "bianco",
+   "regione": "Marche",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vermentino Colli di Luni Etichetta nera",
+   "cantina": "",
+   "tipo": "bianco",
+   "regione": "Liguria",
+   "certezza": "media",
+   "fonte": null,
+   "nota": "Colli di Luni è a cavallo tra Liguria e Toscana; regione scelta per il menù e per la denominazione (prevalentemente ligure), da confermare."
+  },
+  {
+   "vino": "Vermentino della Riviera Ligure",
+   "cantina": "Serre - Lupi",
+   "tipo": "bianco",
+   "regione": "Liguria",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vermentino di Gallura",
+   "cantina": "Funtanaliras",
+   "tipo": "bianco",
+   "regione": "Sardegna",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vermentino di Sardegna",
+   "cantina": "",
+   "tipo": "bianco",
+   "regione": "Sardegna",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vertigo (Merlot e Cabernet Sauvignon IGT Venezia Giulia)",
+   "cantina": "Livio Felluga (dedotta)",
+   "tipo": "rosso",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vigna di Gabri",
+   "cantina": "Donnafugata",
+   "tipo": "bianco",
+   "regione": "Sicilia",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vignammare",
+   "cantina": "Barraco",
+   "tipo": "bianco",
+   "regione": "Sicilia",
+   "certezza": "media",
+   "fonte": "https://www.vinissimus.com/en/wine/barraco-grillo-vignammare/",
+   "nota": "Grillo in purezza, Terre Siciliane IGT, Marsala."
+  },
+  {
+   "vino": "Villa Margon",
+   "cantina": "Tenute Lunelli",
+   "tipo": "rosso",
+   "regione": "Trentino-Alto Adige",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Rosso della tenuta Margon (Trentino)."
+  },
+  {
+   "vino": "Vin Mousseux Refrain Dry",
+   "cantina": "Quatremillemètres",
+   "tipo": "bollicine",
+   "regione": "Valle d'Aosta",
+   "certezza": "media",
+   "fonte": "https://www.xtrawine.com/en/wines/la-crotta-de-vegneron-refrain-quatremillemetres-dry/p30511",
+   "nota": "Spumante secco di cooperative valdostane (La Crotta di Vegneron)."
+  },
+  {
+   "vino": "Vini regionali in abbinamento",
+   "cantina": "",
+   "tipo": "non_noto",
+   "regione": null,
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Voce generica."
+  },
+  {
+   "vino": "Vino Nobile di Montepulciano DOCG",
+   "cantina": "",
+   "tipo": "rosso",
+   "regione": "Toscana",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vino Passito Dorato",
+   "cantina": "Garofoli",
+   "tipo": "dolce",
+   "regione": "Marche",
+   "certezza": "alta",
+   "fonte": null
+  },
+  {
+   "vino": "Vino del Friuli Venezia Giulia",
+   "cantina": "",
+   "tipo": "non_noto",
+   "regione": "Friuli Venezia Giulia",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Voce generica."
+  },
+  {
+   "vino": "Vino della Calabria",
+   "cantina": "",
+   "tipo": "non_noto",
+   "regione": "Calabria",
+   "certezza": "alta",
+   "fonte": null,
+   "nota": "Voce generica."
+  }
+ ]
+}
