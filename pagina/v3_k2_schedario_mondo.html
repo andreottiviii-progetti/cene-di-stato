@@ -261,7 +261,7 @@ const NOME_EV={quirinale:"Al Quirinale",viaggio:"In viaggio",altri:"Da altri"};
 const NOME_TIPO=Object.assign({fortificato:"fortificato",liquore:"liquore",distillato:"distillato",analcolico:"analcolico",altro:"altra bevanda"},TIPO_VINO);
 const NON_VINO=["altro","liquore","distillato","analcolico"];
 const NOME_FONTE={ufficiale:"Fonte ufficiale",archivio:"Archivio",stampa:"Dalla stampa","asta-collezione":"Da asta o collezione",cantina:"Dalla cantina",libro:"Da un libro",blog:"Da un blog",diario:"Fonte"};
-const SPECIALE={tipo:["MENÙ TIPO · SENZA DATA","esempio di menù, senza data né ospite"],nocena:["NON È UNA CENA DI STATO",""],fuori:["CENA ALL’ESTERO","offerta fuori dal paese, durante una visita"],noospite:["OSPITE NON INDICATO","il menù non dice per chi era"]};
+const SPECIALE={tipo:["MENÙ TIPO · SENZA DATA","esempio di menù, senza data né ospite"],nocena:["NON È UNA CENA DI STATO",""],fuori:["CENA ALL’ESTERO","offerta fuori dal paese, durante una visita"],noospite:["OSPITE NON INDICATO","il menù non dice per chi era"],terr:["ALLORA TERRITORIO FRANCESE","banchetto durante un viaggio del presidente francese"]};
 const IT=m=>m.paese==="Italia", cls=m=>IT(m)?"t-"+m.ev:"t-estero";
 const annoDi=m=>m.data?m.data.slice(0,4):"senza data";
 MENU.forEach(m=>{m.piatti=m.piatti||[];m.vini=m.vini||[];m.ing=m.ing||[];m.pit=m.pit||[];m.fonti=m.fonti||[]});

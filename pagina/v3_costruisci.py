@@ -237,6 +237,10 @@ def breve_estero(m):
     return s
 
 
+SEGNI_PER_ID = {   # segni decisi dal committente per singole voci (3/12/2026)
+    'bangladesh-2024-01-11': 'nocena',    # ricevimento a buffet dopo il giuramento del governo
+    'slovacchia-2026-01-13': 'nocena',    # pranzo di Capodanno con gli ex presidenti
+}
 OSPITI_ROTTI = ('Très',)          # ospiti letti male dal programma di raccolta: valgono come "non indicato"
 OCCASIONI_NUDE = ('Pranzo ufficiale', 'Cena ufficiale', 'Pranzo', 'Cena')   # senza ospite e senza altro: non si sa se era un pasto di Stato
 MESI_CORTI = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic']
@@ -247,13 +251,15 @@ def fuori_dai_conti(m, sp):
     dice che era un pasto ufficiale preciso (un vertice, una visita, un anniversario)."""
     if sp == 'noospite':
         return (m.get('occasione') or '').strip() in OCCASIONI_NUDE
+    if sp == 'terr':
+        return False      # banchetti ufficiali: contano, sotto il paese del luogo
     return bool(sp)
 
 
 def breve_senza_ospite(m):
     """Etichetta per le schede senza ospite: luogo e data, per esempio 'Eliseo, 26 ott 1963'."""
     l = re.split(r"[(,]", m.get('luogo') or m['paese'])[0].strip()
-    l = re.sub(r"^(Palazzo dell'|Palazzo di |Palazzo del |Castello di |Hôtel de |Palazzo )", '', l)
+    l = re.sub(r"^(Palazzo dell'|Palazzo di |Palazzo del |Castello di |Hôtel de )", '', l)
     d = (m.get('data') or '').split('-')
     quando = ('%d %s %s' % (int(d[2]), MESI_CORTI[int(d[1]) - 1], d[0])) if len(d) == 3 else ('%s %s' % (MESI_CORTI[int(d[1]) - 1], d[0]) if len(d) == 2 else (d[0] or 'senza data'))
     return '%s, %s' % (l[0].upper() + l[1:], quando)
@@ -263,9 +269,19 @@ def speciale(m):
     """Voci che restano nello schedario ma non sono cene di Stato del paese: vanno segnate sulla scheda
     e non entrano nei confronti tra paesi (decisione del committente, 2/12/2026).
     'tipo' = menù-tipo senza data né ospite; 'nocena' = non è una cena di Stato; 'fuori' = cena offerta all'estero;
+    'terr' = banchetto in Algeria o Tunisia quando erano territori francesi (resta nei conti);
     'noospite' = la fonte non dice chi era l'ospite (quarto giro: 75 menù dell'archivio dell'Eliseo; vale anche
     per gli ospiti letti male, come 'Très')."""
     occ = m.get('occasione') or ''
+    anno = int(m['data'][:4]) if m.get('data') else None
+    if m.get('id') in SEGNI_PER_ID:
+        return SEGNI_PER_ID[m['id']]
+    # banchetti dell'Ottocento presi dalla raccolta di menù della New York Public Library: civici o privati
+    if m.get('file') == 'giro5_americhe.json' and anno and anno < 1900:
+        return 'nocena'
+    # viaggi del presidente francese in Algeria e Tunisia quando erano territori francesi
+    if anno and ((m['paese'] == 'Algeria' and anno < 1962) or (m['paese'] == 'Tunisia' and anno < 1956)):
+        return 'terr'
     if occ.startswith('Menù-tipo'):
         return 'tipo'
     if m.get('ospite_non_indicato') or (m.get('ospite') or '').strip() in OSPITI_ROTTI:
@@ -323,7 +339,7 @@ PROCESSO = re.compile(
     r"agente|\bgiro\b|record|dataset|\bfoi\b|stesso limite|stessi limiti|come sopra|inclus|utile|interessa|da cercare|da escludere|"
     r"lacuna|campione|titolo|\btesto\b|coerent|concord|coincid|contrast|compaiono|pertinent|esempio|\bcaso\b|da trovare|restano da|resi noti|"
     r"non not[oi]|sconosciut|non risulta|non precisat|cronista|pool report|pubblic|riprodott|scriv|\bdice\b|\bdicono\b|parla|nomina|ricorda|ricevut|"
-    r"\d{1,2}/\d{1,2}/\d{2,4}|\+|=|&|\bvs\b|→|['\"«»]|^\d|viene da|dei piatti dal|herald|allegat|data il men", re.I)
+    r"\d{1,2}/\d{1,2}/\d{2,4}|\+|=|&|\bvs\b|→|['\"«»]|^\d|viene da|dei piatti dal|herald|allegat|data il men|tenuto per|tenuta per", re.I)
 EVENTO = re.compile(r"chef|cuoc|cucin|invitat|ospit|brindisi|musica|concert|orchestra|cantant|cantarono|intratteniment|a tema|servit|portat|tavol|"
                     r"vin[oi]\b|piatt|dolce|dessert|cena|pranzo|banchetto|ricevimento|bicchier|bottigli|analcolic|succ[oh]|\bt[eè]\b|birra|"
                     r"sak[eé]|ingredient|vegetarian|maiale|alcol|ballo|violin|fiori|tulipan", re.I)

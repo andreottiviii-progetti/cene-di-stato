@@ -1,0 +1,115 @@
+[
+ {
+  "paese": "Sudafrica",
+  "data": "2023-08-22",
+  "ospitante": "Cyril Ramaphosa, presidente del Sudafrica",
+  "ospite": "Capi di Stato e di governo dei paesi BRICS (Brasile, Russia, India, Cina) e delegazioni",
+  "occasione": "Cena di benvenuto della vigilia del 15° vertice BRICS",
+  "luogo": "Johannesburg (Sandton; sala non indicata dalla fonte)",
+  "piatti": [
+   "KwaZulu-Natal tiger prawns, prawn aioli, prawn jus, grilled squid (gamberoni tigre del KwaZulu-Natal con aioli e jus di gambero e calamaro alla griglia)",
+   "Onion and sweet corn bhaji (bhaji di cipolla e mais dolce)",
+   "Lemon and lobster aioli, Uphutu crust, naartjie and lobster jus (aioli di limone e astice, crosta di uphuthu [polenta sbriciolata], mandarino e jus di astice)",
+   "'Wilderness of Limpopo': potatoes, wild spinach and springbok venison (\"Natura selvaggia del Limpopo\": patate, spinaci selvatici e carne di springbok)"
+  ],
+  "vini": [
+   {
+    "vino": "Veenwouden (vino ufficiale dei pranzi e delle cene di Stato del vertice; etichetta non precisata)",
+    "cantina": "Veenwouden",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Sudafrica",
+    "regione_vino": "Paarl"
+   }
+  ],
+  "fonti": [
+   "https://businessreport.co.za/news/south-africa/2023-08-29-humble-ingredients-with-world-class-appeal-what-chef-wandile-mabaso-fed-brics-leaders",
+   "https://busrep.co.za/the-star/news/veenwouden-wine-steals-the-show-at-the-brics-summit-7d40119f-381b-4c21-a8a5-b61ee02913c7"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Menu dello chef Wandile Mabaso, con i vini scelti dal sommelier Xolani Mancotywa; la cucina era presentata come un viaggio nel Sudafrica indigeno. Le etichette dei vini non sono indicate: la stampa dice solo che Veenwouden era il vino ufficiale delle occasioni di Stato del vertice.",
+  "appunti": "Business Report/IOL (articolo del 29/8/2023 sul menu dei tre giorni) aperto con WebFetch: piatti letti li'. Il giorno e' scritto come 'martedi'': vertice 22-24/8/2023, quindi 22/8. Pagina IOL originale: 403, lasciata stare. Articolo The Star/Business Report su Veenwouden: 525 all'apertura, il dato sul vino viene dal riassunto del motore di ricerca (da riverificare). I vini sono 'compilati dal sommelier' ma nessuna etichetta e' nominata. Non e' certo che le portate elencate siano tutte quelle della serata (frammenti dell'articolo)."
+ },
+ {
+  "paese": "Sudafrica",
+  "data": "2023-08-23",
+  "ospitante": "Cyril Ramaphosa, presidente del Sudafrica",
+  "ospite": "Capi di Stato e di governo dei paesi BRICS, leader africani e del Sud globale, rappresentanti di organismi internazionali",
+  "occasione": "Spettacolo culturale e banchetto di Stato del 15° vertice BRICS",
+  "luogo": "Gallagher Convention Centre, Midrand (Johannesburg)",
+  "piatti": [
+   "Karoo lamb (agnello del Karoo)"
+  ],
+  "vini": [
+   {
+    "vino": "Veenwouden (vino ufficiale dei pranzi e delle cene di Stato del vertice; etichetta non precisata)",
+    "cantina": "Veenwouden",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Sudafrica",
+    "regione_vino": "Paarl"
+   }
+  ],
+  "fonti": [
+   "https://www.gov.za/news/speeches/president-cyril-ramaphosa-xv-brics-summit-cultural-performance-and-state-banquet-23",
+   "https://businessreport.co.za/news/south-africa/2023-08-29-humble-ingredients-with-world-class-appeal-what-chef-wandile-mabaso-fed-brics-leaders",
+   "https://www.sanews.gov.za/south-africa/brics-diversity-its-greatest-strength"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "Banchetto di Stato di Ramaphosa per il vertice BRICS: il piatto forte era l'agnello del Karoo e lo chef Wandile Mabaso ha dedicato una portata a ciascuno dei cinque paesi BRICS (non elencate). Nel discorso di brindisi il presidente ha presentato la serata come un viaggio tra le culture e i cibi del Sudafrica.",
+  "appunti": "Il discorso ufficiale (gov.za, 23/8/2023) nomina lo chef Mabaso e il sommelier Mancotywa ma non elenca piatti ne' vini. L'articolo Business Report dice 'banquet dinner at Gallagher Estate' e 'Karoo lamb'; il luogo 'Gallagher Convention Centre' viene dal riassunto di una ricerca su sanews.gov.za (non aperto). Il giorno dopo (24/8) ci fu un 'China banquet' di fusione sudafricano-cinese, senza piatti elencati (liquore cinese Fenjiu, da un articolo del Daily News non aperto). Menu parziale: manca l'elenco completo."
+ },
+ {
+  "paese": "Sudafrica",
+  "data": "2004-04-27",
+  "ospitante": "Thabo Mbeki, presidente del Sudafrica",
+  "ospite": "Circa 1.500 ospiti tra capi di Stato (circa 40) e capi di governo stranieri e invitati",
+  "occasione": "Pranzo per i capi di Stato dopo l'insediamento del secondo mandato di Mbeki",
+  "luogo": "Tenda (marquee) nella tenuta di Bryntirion, Pretoria",
+  "piatti": [
+   "Smoked chicken breast (petto di pollo affumicato)",
+   "Chargrilled fillet of beef (filetto di manzo alla brace)",
+   "Oxtail (coda di bue)",
+   "Morogo (verdura selvatica sudafricana, tipo spinacio)",
+   "Chakalaka (contorno piccante di verdure)",
+   "Dessert (dolce, non precisato)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.iol.co.za/news/south-africa/astronomic-gastronomic-menu-for-big-bash-211327",
+   "https://mg.co.za/article/2004-04-26-pretoria-ready-for-mbekis-r90m-bash/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Menu annunciato alla vigilia dallo chef Ryan Donald per le giornate di insediamento; la stampa non conferma i piatti realmente serviti. Nessun vino indicato.",
+  "appunti": "Fonte unica: anteprima IOL di Eleanor Momberg (pagina 403 alla lettura diretta; dettagli letti nel riassunto del motore di ricerca, da riverificare). Mail & Guardian del 26/4/2004 aperto: conferma pranzo alle 14 e date, ma nessun piatto. Data del giorno: 27/4/2004."
+ },
+ {
+  "paese": "Sudafrica",
+  "data": "2004-04-27",
+  "ospitante": "Thabo Mbeki, presidente del Sudafrica",
+  "ospite": "Circa 3.500 invitati (cittadini e delegazioni) all'insediamento",
+  "occasione": "Pranzo di festa dopo l'insediamento del secondo mandato di Mbeki",
+  "luogo": "Union Buildings, Pretoria",
+  "piatti": [
+   "Rooibos-smoked kabeljou (kabeljou, pesce di mare sudafricano, affumicato al rooibos)",
+   "Franschhoek salmon trout (trota salmonata di Franschhoek)",
+   "Butter-fried Karoo leg of lamb (cosciotto di agnello del Karoo fritto nel burro)",
+   "Tripe (trippa)",
+   "Smoked ostrich (struzzo affumicato)",
+   "Durban roast chicken (pollo arrosto alla maniera di Durban)",
+   "Morogo (verdura selvatica sudafricana)",
+   "Samp and beans (mais spezzato con fagioli)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.iol.co.za/news/south-africa/astronomic-gastronomic-menu-for-big-bash-211327"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "Menu annunciato alla vigilia dallo chef Ryan Donald, con piatti della tradizione sudafricana; la stampa non conferma i piatti realmente serviti. Nessun vino indicato.",
+  "appunti": "Stessa anteprima IOL dell'altro pranzo del giorno; lettura solo tramite riassunto del motore di ricerca (pagina 403). Da riverificare con il testo integrale (Wayback Machine o Lexis)."
+ }
+]

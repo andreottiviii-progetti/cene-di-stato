@@ -5,8 +5,15 @@ e biblioteche presidenziali), archivi e stampa. Primo giro: danimarca.json, usa.
 area_nord.json, area_francese.json, area_mondo.json (note nei .md accanto). Secondo giro: giro2_asia_america.json,
 giro2_est.json, giro2_mediterraneo.json, giro2_storici.json (note in giro2_rapporto.md). Terzo giro: i sei
 file giro3_*.json (note in giro3_rapporto.md; "paese" può essere anche un organismo: G7, G20, NATO...).
-Quarto giro: i sei file giro4_*.json (note in giro4_rapporto.md). I "completamenti" elencati in fondo a quel
-rapporto (per esempio i vini della cena per Pertini) sono scritti a parole, non in un file: qui NON sono applicati.
+Quarto giro: i sei file giro4_*.json (note in giro4_rapporto.md). Quinto giro: i cinque file giro5_*.json
+(note nei .md accanto; hanno in più il campo "appunti", note di lavoro che restano nel file unito e non vanno
+mai in pagina).
+
+Completamenti: dati/esteri/completamenti.json contiene i dati in più per voci già presenti, quando un rapporto
+li scrive in modo esplicito (vini della cena per Hariri del 1993, piatti e vini della cena per Pertini del 1982,
+piatti del banchetto per Santos del 2016). La voce si trova per paese, data e nome dell'ospite; se non si trova
+o ce n'è più d'una il programma si ferma. Gli altri completamenti dei rapporti, scritti solo a parole
+(Croazia 2013, Svezia 2018, Napolitano all'Eliseo...), NON sono applicati.
 Quando la fonte non dice chi era l'ospite ("non indicato dalla fonte": 75 menù dell'archivio dell'Eliseo)
 l'ospite diventa null e la voce è segnata con "ospite_non_indicato"; lo stesso testo nel luogo diventa null.
 
@@ -44,7 +51,9 @@ Metodo: ogni voce viene portata allo stesso schema, senza cambiare i testi:
                     non è stata confermata, corretta o integrata dal ricontrollo
   verifica, verifica_dettaglio   esito e testo del ricontrollo del secondo giro (solo voci ricontrollate)
   ospite_non_indicato   true se la fonte non dice chi era l'ospite
-  giro          da 1 a 4
+  completata    da quale rapporto vengono i dati aggiunti con completamenti.json (solo voci completate)
+  appunti       note di lavoro del quinto giro (mai in pagina)
+  giro          da 1 a 5
   doppia        id della voce del secondo giro che racconta la stessa cena (la voce resta, ma non va contata)
   file          file di provenienza
 Non scarta nulla. Si può rilanciare quante volte si vuole: riscrive il file da capo.
@@ -60,7 +69,8 @@ FILE = ['danimarca', 'usa', 'area_sud_uk', 'area_nord', 'area_francese', 'area_m
         'giro3_africa', 'giro3_medioriente_asiacentrale', 'giro3_asia_oceania', 'giro3_europa_organismi',
         'giro3_americhe', 'giro3_fonti_trasversali',
         'giro4_africa', 'giro4_balcani_est', 'giro4_europa_storica', 'giro4_medioriente', 'giro4_usa_giappone',
-        'giro4_francia_italiani']
+        'giro4_francia_italiani',
+        'giro5_africa', 'giro5_medioriente', 'giro5_asia_pacifico', 'giro5_americhe', 'giro5_europa']
 # tra due doppioni vale il file che viene dopo in FILE, tranne queste coppie (vale il primo dei due)
 PREFERITI = [('giro3_americhe', 'giro3_europa_organismi'), ('giro3_americhe', 'giro3_fonti_trasversali')]
 TIPI_VINO = {'spumante': 'bollicine', 'champagne': 'bollicine', 'liquoroso': 'fortificato'}   # nomi diversi per lo stesso tipo
@@ -134,6 +144,27 @@ def applica_conferme(per_file):
     print('conferme applicate:', dict(esiti))
 
 
+def applica_completamenti(per_file):
+    """Aggiunge vini, piatti e fonti alle voci indicate in completamenti.json (in memoria)."""
+    comp = [c for c in json.load(open(ESTERI / 'completamenti.json', encoding='utf-8')) if 'paese' in c]
+    for c in comp:
+        trovate = [m for voci in per_file.values() for m in voci
+                   if m['paese'] == c['paese'] and m.get('data') == c['data'] and c['ospite_contiene'].lower() in (m.get('ospite') or '').lower()]
+        if len(trovate) != 1:
+            sys.exit('ERRORE: completamento %s %s %s: trovate %d voci invece di una' % (c['paese'], c['data'], c['ospite_contiene'], len(trovate)))
+        m = trovate[0]
+        if c.get('sostituisci_piatti'):
+            m['piatti'] = list(c['sostituisci_piatti'])
+        if c.get('aggiungi_vini'):
+            gia = {(v.get('vino'), v.get('annata')) for v in m.get('vini') or []}
+            m['vini'] = (m.get('vini') or []) + [v for v in c['aggiungi_vini'] if (v['vino'], v.get('annata')) not in gia]
+        for f in c.get('aggiungi_fonti') or []:
+            if f not in (m.get('fonti') or []):
+                m.setdefault('fonti', []).append(f)
+        m['_completata'] = c['origine']
+        print('  completata: %s %s (%s): %d piatti, %d vini' % (c['paese'], c['data'], c['ospite_contiene'], len(m['piatti']), len(m['vini'])))
+
+
 def parole(testo):
     t = unicodedata.normalize('NFD', (testo or '').lower())
     t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
@@ -185,6 +216,7 @@ def main():
     tutte, conta_id = [], collections.Counter()
     per_file = {nome: json.load(open(ESTERI / (nome + '.json'), encoding='utf-8')) for nome in FILE}
     applica_conferme(per_file)
+    applica_completamenti(per_file)
     for nome in FILE:
         for m in per_file[nome]:
             note = m.get('note') or ''
@@ -218,6 +250,7 @@ def main():
                 'vuota': not piatti and not vini,
                 'da_confermare': m.get('affidabilita') == 'bassa' or ('sintesi' in sigle and m.get('_verifica') not in ('confermata', 'corretta', 'integrata')),
                 'verifica': m.get('_verifica'), 'verifica_dettaglio': m.get('_verifica_dettaglio'),
+                'completata': m.get('_completata'), 'appunti': pulisci(m.get('appunti')),
                 'ospite_non_indicato': senza_ospite,
                 'giro': int(nome[4]) if nome.startswith('giro') else 1, 'doppia': None,
                 'file': nome + '.json',

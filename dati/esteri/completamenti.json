@@ -1,0 +1,49 @@
+[
+ {
+  "_come_si_legge": "Completamenti per voci già presenti negli altri file. unisci_esteri.py cerca la voce con stesso paese, stessa data e ospite che contiene il testo di 'ospite_contiene', poi: 'aggiungi_vini' si aggiunge ai vini, 'sostituisci_piatti' prende il posto dei piatti, 'aggiungi_fonti' si aggiunge alle fonti. 'origine' dice in quale rapporto è scritto il completamento. Qui vanno solo dati scritti in modo esplicito nei rapporti."
+ },
+ {
+  "paese": "Francia",
+  "data": "1993-10-14",
+  "ospite_contiene": "Hariri",
+  "origine": "giro5_medioriente.md, sezione 'Completamenti per voci già presenti'",
+  "perche": "Nel giro 4 la voce aveva come unica bevanda 'Jus de Fruits': sulla carta ci sono anche tre vini.",
+  "aggiungi_vini": [
+   {"vino": "Corton-Charlemagne", "cantina": null, "annata": null, "tipo": "bianco", "paese_vino": "Francia", "regione_vino": "Borgogna"},
+   {"vino": "Château Cos d'Estournel", "cantina": "Château Cos d'Estournel", "annata": 1987, "tipo": "rosso", "paese_vino": "Francia", "regione_vino": "Bordeaux"},
+   {"vino": "Comtes de Champagne Rosé", "cantina": "Taittinger", "annata": 1983, "tipo": "bollicine", "paese_vino": "Francia", "regione_vino": "Champagne"}
+  ]
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1982-03-25",
+  "ospite_contiene": "Pertini",
+  "origine": "giro4_rapporto.md e giro4_usa_giappone.md (archivio UPI, articolo del 26/3/1982)",
+  "perche": "La voce non aveva né piatti né vini.",
+  "sostituisci_piatti": [
+   "Mousse di gamberi in gelatina con cheese twists",
+   "Filetto di vitello in crosta dorata con salsa alle erbe fini",
+   "Asparagi al burro",
+   "Insalata bibb",
+   "Bel Paese con fragole e amaretti"
+  ],
+  "aggiungi_vini": [
+   {"vino": "Chardonnay", "cantina": "Jekel", "annata": 1980, "tipo": "bianco", "paese_vino": "Stati Uniti", "regione_vino": null},
+   {"vino": "Cabernet Sauvignon", "cantina": "Louis M. Martini", "annata": 1968, "tipo": "rosso", "paese_vino": "Stati Uniti", "regione_vino": null},
+   {"vino": "Demi-sec", "cantina": "Schramsberg", "annata": 1979, "tipo": "bollicine", "paese_vino": "Stati Uniti", "regione_vino": null}
+  ],
+  "aggiungi_fonti": ["https://www.upi.com/Archives/1982/03/26/Crooners-Frank-Sinatra-and-Perry-Como-stole-the-show/6036385966800"]
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "2016-11-01",
+  "ospite_contiene": "Santos",
+  "origine": "giro5_americhe.md, riga sulla Colombia",
+  "perche": "La voce aveva solo il dolce; i tre vini indicati nel rapporto c'erano già.",
+  "sostituisci_piatti": [
+   "Sogliola di Dover con gamberetti allo zafferano",
+   "Fagiano arrosto con crauti, porto e tartufo",
+   "Entremets di mango e frutto della passione"
+  ]
+ }
+]
