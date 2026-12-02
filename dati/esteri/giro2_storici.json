@@ -1,0 +1,1906 @@
+[
+ {
+  "paese": "Regno Unito",
+  "data": "2003-11-19",
+  "ospitante": "Elisabetta II",
+  "ospite": "George W. Bush (Presidente degli Stati Uniti), visita di Stato 18-21 novembre 2003",
+  "occasione": "Banchetto di Stato",
+  "luogo": "Buckingham Palace",
+  "piatti": [
+   "Consommé with sorrel (consommé all'acetosa)",
+   "Roast halibut with herbs (halibut arrosto alle erbe)",
+   "Breast of chicken with basil (petto di pollo al basilico)",
+   "Roast potatoes, savoy cabbage and salad (patate arrosto, verza e insalata)",
+   "Vanilla praline and coffee ice cream (praline alla vaniglia e gelato al caffe')"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.hellomagazine.com/royalty/465210/statebanquet/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Menu da Hello! (articolo del 20/11/2003, circa 170 invitati). I vini NON sono citati ne' da Hello! ne' dalle pagine ufficiali royal.uk (solo discorsi). Colma un buco del primo giro (area_sud_uk elencava 'USA 2003 (Bush)' senza menu)."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1994-07-25",
+  "ospitante": "Bill Clinton e Hillary Clinton",
+  "ospite": "Re Hussein I e regina Noor (Giordania) e Yitzhak Rabin (primo ministro, Israele) con la signora Rabin",
+  "occasione": "Cena di gala (black tie) dopo la firma della dichiarazione di Washington",
+  "luogo": "Casa Bianca, State Dining Room",
+  "piatti": [
+   "Layered duck and pheasant with marinated leeks, sugar snaps and fresh corn, Oregon truffle dressing (strati di anatra e fagiano con porri marinati, piselli e mais, condimento al tartufo dell'Oregon)",
+   "Filet of lamb with nectarine chutney, roasted vegetables, quinoa pilaf, wild mushroom and rosemary sauce (filetto di agnello con chutney di nettarine, quinoa e salsa ai funghi)",
+   "Mache greens and watercress with avocado and citrus dressing (insalata di soncino e crescione con avocado)",
+   "Frozen nougat with mango sherbet, berries, passion fruit sabayon and macarons (nougat gelato con sorbetto al mango)"
+  ],
+  "vini": [
+   {
+    "vino": "Mount Madrona Chardonnay",
+    "cantina": null,
+    "annata": 1992,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California"
+   },
+   {
+    "vino": "Hagafen Cabernet Sauvignon",
+    "cantina": "Hagafen",
+    "annata": 1988,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa, vino kosher)"
+   },
+   {
+    "vino": "Baron Herzog Brut",
+    "cantina": "Baron Herzog",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California"
+   }
+  ],
+  "fonti": [
+   "https://clintonwhitehouse6.archives.gov/1994/07/1994-07-25-white-house-dinner-honoring-pm-rabin-and-king-hussein.html"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Comunicato ufficiale della Casa Bianca di Clinton (archivio nazionale). Il comunicato non separa cantina e vino: le cantine dedotte dai nomi (Hagafen, Baron Herzog) sono mie. Vini kosher per l'ospite israeliano (probabile, non dichiarato)."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1995-02-09",
+  "ospitante": "Bill Clinton e Hillary Clinton",
+  "ospite": "Helmut Kohl (cancelliere, Germania)",
+  "occasione": "Cena ufficiale di gala (black tie)",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Herb roasted pheasant breast with wild mushroom risotto and tomato basil coulis (petto di fagiano alle erbe, risotto ai funghi)",
+   "Pan seared salmon loin with key lime and ginger (salmone scottato con lime e zenzero)",
+   "Oriental vegetable confetti and rice noodle crisps",
+   "Marinated goat's cheese and vegetable terrine with young greens and balsamic dressing (terrina di caprino e verdure)",
+   "Coffee and roasted hazelnut ice mold; cinnamon sabayon with light chocolate sauce; basket of macaroons (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "Solitude Chardonnay",
+    "cantina": null,
+    "annata": 1993,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California"
+   },
+   {
+    "vino": "LaBoheme Pinot Noir",
+    "cantina": null,
+    "annata": 1992,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "Oregon"
+   },
+   {
+    "vino": "Schramsberg Cremant Demi-Sec",
+    "cantina": "Schramsberg",
+    "annata": 1991,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa)"
+   }
+  ],
+  "fonti": [
+   "https://clintonwhitehouse6.archives.gov/1995/02/1995-02-09-clintons-host-chancellor-kohl-at-official-dinner.html"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Comunicato ufficiale della Casa Bianca di Clinton. Ordine dei vini come nel comunicato. Cantine di Solitude e LaBoheme non indicate. Con un Oregon Pinot e vini californiani: nessun vino tedesco."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1996-05-09",
+  "ospitante": "Bill Clinton e Hillary Clinton",
+  "ospite": "Konstantinos Stefanopoulos (presidente della Repubblica Ellenica)",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Roasted tomato with basil-smoked shrimp, fava bean and eggplant salad, garlic potato sauce (pomodoro arrosto con gamberi, insalata di fave e melanzane)",
+   "Grilled lamb filet with spinach orzo, spicy olive strips and crisp beets, yellow pepper reduction (filetto d'agnello alla griglia con orzo agli spinaci)",
+   "Marinated fresh vegetables with warm Kefalotiri cheese and roasted figs (verdure marinate con formaggio caldo e fichi al forno)",
+   "Oranges with saffron dressing; honey-lemon marbled dessert with black raspberry sauce; baklava, pine nut amaretti and kourabiedes (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "Lolonis Chardonnay Reserve",
+    "cantina": "Lolonis",
+    "annata": 1994,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Mendocino)"
+   },
+   {
+    "vino": "Topolos Zinfandel Pier Heights",
+    "cantina": "Topolos",
+    "annata": 1994,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma)"
+   },
+   {
+    "vino": "Pindar Brut Long Island",
+    "cantina": "Pindar",
+    "annata": 1989,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "New York (Long Island)"
+   }
+  ],
+  "fonti": [
+   "https://clintonwhitehouse6.archives.gov/1996/05/1996-05-09-state-dinner-in-honor-of-president-stephanopoulos.html"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Comunicato ufficiale della Casa Bianca di Clinton. Menu a tema greco, vini tutti americani."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1954-04-26",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Federico IX e regina Ingrid (Danimarca), visita di Stato 26-28 aprile 1954",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam",
+  "piatti": [
+   "Ris de veau a la Panne (animelle)",
+   "Creme de volaille Regence (crema di pollo)",
+   "Truite saumonee au vin du Rhin, sauce mousseline (trota salmonata al vino del Reno)",
+   "Selle d'agneau a la Royale (sella d'agnello)",
+   "Biscuit glace aux violettes (semifreddo alle violette)",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Moet & Chandon Imperial",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1945,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Leoville Las Cases",
+    "cantina": "Leoville Las Cases",
+    "annata": 1934,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMRHCE02:163612022:mpeg21:a00003:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (Eindhovens Dagblad, 27/4/1954). Primo giro: nessun banchetto olandese prima del 2016. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1954-07-21",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Rene Coty (presidente della Repubblica Francese) e signora, visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal), 111 invitati",
+  "piatti": [
+   "Chaud-froid de poularde Grand Duc (pollo freddo in gelatina)",
+   "Consomme Royal Printemps",
+   "Medaillon de saumon Polignac (medaglione di salmone)",
+   "Coeur de filet de boeuf Regence (filetto di manzo)",
+   "Parfait aux fraises (semifreddo alle fragole)",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Moet & Chandon Imperial",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Batard-Montrachet",
+    "cantina": null,
+    "annata": 1950,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Troplong-Mondot",
+    "cantina": "Troplong-Mondot",
+    "annata": 1928,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Emilion)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMRHCG04:235038069:mpeg21:a00048:ocr",
+   "http://resolver.kb.nl/resolve?urn=ABCDDD:010818644:mpeg21:a0112:ocr",
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000041713:mpeg21:a0007:ocr",
+   "http://resolver.kb.nl/resolve?urn=ddd:110586150:mpeg21:a0224:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Quattro giornali concordi (22/7/1954). Il cuoco capo era quello di Soestdijk; 20 maestri di tavola della Marina servirono. Stesso tema 'vino francese per l'ospite francese'. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1954-08-12",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Haakon VII (re di Norvegia), visita di Stato",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal), circa 110 invitati",
+  "piatti": [
+   "Chaud-froid de canard Voisin (anatra fredda in gelatina)",
+   "Potage Agnes Sorel (zuppa di funghi)",
+   "Delices de sole du chateau (sogliola in salsa al vino)",
+   "Gigot d'agneau de lait a la Richelieu (cosciotto di agnello da latte)",
+   "Biscuit glace aux framboises",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Moet & Chandon Imperial",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1945,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Lynch-Bages",
+    "cantina": "Lynch-Bages",
+    "annata": 1934,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000041731:mpeg21:a0010:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB23:001565038:mpeg21:a00067:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000327087:mpeg21:a00002:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMGAGM01:234912038:mpeg21:a00048:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Quattro giornali concordi (12-13/8/1954); il banchetto fu la sera del 12 agosto. Otto portate nel resoconto di un giornale, ma il menu ufficiale ne riporta sei. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1954-11",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Haile Selassie (imperatore d'Etiopia), visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal), 109 invitati",
+  "piatti": [
+   "Galantine de volaille a la Robert",
+   "Clair oxtail soup (consomme di coda di bue)",
+   "Delices de sole a l'Ambassadeur",
+   "Selle de veau braisee Marigny (sella di vitello brasata)",
+   "Fonds d'artichauts barigoule",
+   "Biscuit glace Cote d'Azur",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1943,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1945,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Pichon-Longueville",
+    "cantina": "Pichon-Longueville",
+    "annata": 1938,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMRAZ03:179306033:mpeg21:a00013:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMHCO02:163915033:mpeg21:a00017:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperte] Due giornali regionali del 4/11/1954 (stesso testo). Il giorno esatto del banchetto non e' scritto: e' il 3 o il 4 novembre. In un testo l'annata del Dom Perignon e' illeggibile, nell'altro e' 1943. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1955-04-26",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Gustavo VI Adolfo (re di Svezia) e regina, visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal), 205 invitati",
+  "piatti": [
+   "Delices de langouste a la suedoise (aragosta)",
+   "Consomme a l'Imperatrice",
+   "Paupiettes de sole Aurore (involtini di sogliola)",
+   "Poularde Boieldieu",
+   "Souffle glace comtesse Tosca",
+   "Fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1943,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault Goutte d'Or",
+    "cantina": null,
+    "annata": 1947,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Leoville Las Cases",
+    "cantina": "Leoville Las Cases",
+    "annata": 1934,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMRHCG04:235040097:mpeg21:a00037:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB19:001125097:mpeg21:a00051:ocr",
+   "http://resolver.kb.nl/resolve?urn=ddd:110585974:mpeg21:a0018:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMRAZ03:179307097:mpeg21:a00002:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Quattro giornali del 27/4/1955; le annate dei vini variano per errori di OCR in due testi (1917/1947, 1931/1934): ho scelto quelle di due testi puliti. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1956-06-05",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Carlotta (granduchessa del Lussemburgo) e consorte, visita di Stato",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal)",
+  "piatti": [
+   "Petits souffles froids de jambon au paprika",
+   "Oxtail au xeres (consomme di coda di bue allo sherry)",
+   "Filets de sole archiduc",
+   "Selle de veau braisee a l'orientale",
+   "Biscuit glace Nelusko",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Batard-Montrachet",
+    "cantina": null,
+    "annata": 1947,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Beychevelle",
+    "cantina": "Beychevelle",
+    "annata": 1937,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMRHCG04:235044030:mpeg21:a00006:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (6/6/1956). Per la prima volta alla cena la principessa Beatrice. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1956-10-04",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Jose Figueres (presidente del Costa Rica) e signora, visita ufficiale",
+  "occasione": "Cena di gala",
+  "luogo": "Palazzo Reale, Amsterdam (sala del Trono), 48 invitati",
+  "piatti": [
+   "Schotel kreeftenstaart op Parijse wijze (coda di aragosta alla parigina)",
+   "Gebonden soep (zuppa legata)",
+   "Gefileerde tong (filetti di sogliola)",
+   "Wilde eend met bittere sinaasappeltjes (anatra selvatica alle arance amare)",
+   "IJs met chocolade",
+   "Bonbons, fruit"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Batard-Montrachet",
+    "cantina": null,
+    "annata": 1949,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Moulinet",
+    "cantina": "Moulinet",
+    "annata": 1931,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pomerol)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000389005:mpeg21:a00069:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Una pagina (5/10/1956). Annate lette da OCR sporco (1949 e 1931 da verificare)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1958-03-25",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Elisabetta II e principe Filippo (Regno Unito), visita di Stato 25-27 marzo 1958",
+  "occasione": "Banchetto di Stato (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal), 211 invitati",
+  "piatti": [
+   "Medaillons d'Alsacienne",
+   "Consomme Cordialite",
+   "Supremes de sole du Chateau",
+   "Jambon braise au xeres a la Monselet (prosciutto brasato allo sherry)",
+   "Biscuit glace Princesse Anne",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1953,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau l'Enclos",
+    "cantina": "L'Enclos",
+    "annata": 1947,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pomerol)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010614976:mpeg21:a0091:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB23:001576072:mpeg21:a00039:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMRHCE02:163627072:mpeg21:a00049:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Tre giornali (26/3/1958). Le 4000 tulipani e narcisi sulle tavole; 48 lacche'. Confronta con area_sud_uk (lato britannico): qui il banchetto olandese per la Regina. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1958-03-26",
+  "ospitante": "Governo olandese (primo ministro Drees)",
+  "ospite": "Elisabetta II e principe Filippo (Regno Unito), visita di Stato",
+  "occasione": "Banchetto offerto dal governo (secondo giorno)",
+  "luogo": "Treveszaal (Binnenhof), L'Aia, 56 invitati; cucina dell'hotel De Witte Brug",
+  "piatti": [
+   "Saumon fume Victorien (salmone affumicato)",
+   "Consomme royal",
+   "Dindonneau roti a la Chatelaine (tacchino arrosto)",
+   "Croute de pate de foie gras de Strasbourg",
+   "Parfait aux delices de Westlande (semifreddo con fragole)"
+  ],
+  "vini": [
+   {
+    "vino": "Champagne brut",
+    "cantina": null,
+    "annata": 1949,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Clos de Vougeot",
+    "cantina": null,
+    "annata": 1953,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Cote de Nuits)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000627073:mpeg21:a00068:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB23:001576073:mpeg21:a00035:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Due giornali del 27/3/1958. Il Clos de Vougeot 1953 e' 'il vino preferito della regina Elisabetta' secondo il giornale. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1959-05-20",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Mohammad Reza Pahlavi (scia di Persia), visita di Stato",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal), 193 invitati",
+  "piatti": [
+   "Petit chaud-froid de poularde a la Parisienne",
+   "Creme de champignons aux quenelles, paillettes au Sbrinz",
+   "Delices de sole Cordialite",
+   "Quartier d'agneau de lait printaniere",
+   "Biscuit glace noisettine",
+   "Mignardises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Batard-Montrachet",
+    "cantina": null,
+    "annata": 1950,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Haut-Brion",
+    "cantina": "Haut-Brion",
+    "annata": 1943,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pessac-Leognan)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000260041:mpeg21:a00002:ocr",
+   "http://resolver.kb.nl/resolve?urn=ABCDDD:010875870:mpeg21:a0100:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB23:001571116:mpeg21:a00041:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Tre giornali del 21/5/1959, concordi. Niente maiale (ospite musulmano). Un quarto giornale parla di 'champagne del 1917': errore, il menu dice 1947. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1959-07-08",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Baldovino (re dei Belgi), visita di Stato 8-10 luglio 1959",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Reale, Amsterdam",
+  "piatti": [
+   "Petits souffles froids de jambon a la Polignac",
+   "Consomme Rachel",
+   "Escalopes de queues de homard a la Nantua (code di astice)",
+   "Foulard Devonshire (pollo ripieno)",
+   "Parfait aux fraises",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1949,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault Jobard",
+    "cantina": null,
+    "annata": 1955,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Cheval Blanc",
+    "cantina": "Cheval Blanc",
+    "annata": 1943,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Emilion)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:002054008:mpeg21:a00127:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMRANM03:048417008:mpeg21:a00081:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperta] Una pagina (9/7/1959). L'articolo del menu non nomina l'ospite; un altro giornale del 9/7/1959 (titolo: 'Galadiner in Burgerzaal besloot eerste dag van staatsbezoek', visita di Baldovino) conferma ospite e giorno. Vedi anche la cena di ricambio del 10/7. Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1959-07-10",
+  "ospitante": "Baldovino (re dei Belgi)",
+  "ospite": "Regina Giuliana, principe Bernardo e principesse (ricambio)",
+  "occasione": "Cena di gala di ricambio",
+  "luogo": "Ambasciata del Belgio, L'Aia, circa 70 invitati; servizio e posate portati da Bruxelles",
+  "piatti": [
+   "Caviar malossol sur socle",
+   "La royale de tomates",
+   "Homard a la Parisienne (astice)",
+   "Salade laitue",
+   "Coulibiac, filets de sole",
+   "Bombe noisette, sauce chocolat",
+   "Fruits assortis"
+  ],
+  "vini": [
+   {
+    "vino": "Veuve Clicquot Ponsardin brut",
+    "cantina": "Veuve Clicquot",
+    "annata": 1952,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1950,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Veuve Clicquot Ponsardin sec",
+    "cantina": "Veuve Clicquot",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000273010:mpeg21:a00004:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (11/7/1959). Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1960-03-07",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Manuel Prado Ugarteche (presidente del Peru) e signora, visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Huis ten Bosch (Oranjezaal), L'Aia, 72 invitati",
+  "piatti": [
+   "Medaillons de foie gras a la Perigord au gelee de Madere",
+   "Consomme royal printemps",
+   "Delices de sole Belle-Aurore",
+   "Jambon braise au vin de Bourgogne a la Port Maillot",
+   "Biscuit glace vanille, sauce cerises"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1949,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault Charmes",
+    "cantina": null,
+    "annata": 1955,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Latour",
+    "cantina": "Latour",
+    "annata": 1942,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000271057:mpeg21:a00061:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (8/3/1960). Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1960-07-01",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Arturo Frondizi (presidente dell'Argentina) e signora, visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Huis ten Bosch (Oranjezaal), L'Aia",
+  "piatti": [
+   "Medaillons de saumon",
+   "Consomme aux nids d'hirondelles (zuppa di nidi di rondine)",
+   "Baron d'agneau de lait Saint-Florentin",
+   "Biscuit glace au Grand-Marnier, fraises"
+  ],
+  "vini": [
+   {
+    "vino": "Chablis",
+    "cantina": null,
+    "annata": 1947,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1949,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Chateau Certan de May",
+    "cantina": "Certan de May",
+    "annata": 1945,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pomerol)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011234272:mpeg21:a0151:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (2/7/1960). Fonte: giornale olandese digitalizzato (testo letto da scansione OCR: qualche annata puo' avere errori di lettura)."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1960-10-24",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Bhumibol Adulyadej e regina Sirikit (Thailandia), visita di Stato",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Huis ten Bosch (Oranjezaal), L'Aia, 73 invitati",
+  "piatti": [
+   "Homard en gelee de tortue (astice in gelatina)",
+   "Consomme Cordialite",
+   "Delices de sole a l'Ambassadeur",
+   "Cuissot de chevreuil Grand-Veneur (cosciotto di capriolo)",
+   "Biscuit glace (nome illeggibile)"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1949,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault Jobard",
+    "cantina": null,
+    "annata": 1953,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Montrose",
+    "cantina": "Montrose",
+    "annata": 1945,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Estephe)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000036300:mpeg21:a0098:ocr",
+   "http://resolver.kb.nl/resolve?urn=ABCDDD:010875466:mpeg21:a0089:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperte] Due giornali del 25/10/1960: uno ha il testo OCR molto rovinato (piatti e vini letti in parte), l'altro conferma i tipi di vino (champagne 1949, bianco di Borgogna 1953, Bordeaux rosso 1945) e il menu a grandi linee: aragosta con gelatina di tartaruga, consomme, filetto di sogliola con salsa ai funghi, sella di capriolo guarnita, gelato con biscotti."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1963-04-03",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Adolfo Lopez Mateos (presidente del Messico), visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Huis ten Bosch, L'Aia, circa 70 invitati",
+  "piatti": [
+   "Parfait de foie gras",
+   "Consomme Cordialite",
+   "Delices de sole a l'Ambassadeur",
+   "Selle d'agneau printaniere",
+   "Biscuit glace noisettine",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Veuve Clicquot",
+    "cantina": "Veuve Clicquot",
+    "annata": 1955,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1961,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau du Tertre-Daugay",
+    "cantina": null,
+    "annata": 1955,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Emilion)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:002061004:mpeg21:a00011:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMRHCG04:235064080:mpeg21:a00062:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Due giornali del 4/4/1963 concordi. Il nome del terzo vino ('Chateau du Tertre Daugay') e' come scritto dal giornale."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1964-09-09",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Olav V (re di Norvegia), visita di Stato",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Huis ten Bosch, L'Aia",
+  "piatti": [
+   "Medaillons de langouste en gelee de tortue",
+   "Consomme a la royale",
+   "Delices de sole Belle-Alliance",
+   "Poularde Reine-Blanche",
+   "Biscuit glace au Grand Marnier",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Veuve Clicquot Ponsardin brut",
+    "cantina": "Veuve Clicquot",
+    "annata": 1955,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Pouilly-Fuisse",
+    "cantina": null,
+    "annata": 1959,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Maconnais)"
+   },
+   {
+    "vino": "Richebourg",
+    "cantina": null,
+    "annata": 1946,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Vosne-Romanee)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010616946:mpeg21:a0141:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (10/9/1964): cita 'ieri sera' il banchetto offerto a Huis ten Bosch per il re Olav. Il Richebourg 1946 ritorna nel 1965."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1965-04-21",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Julius Nyerere (presidente della Tanzania), visita ufficiale",
+  "occasione": "Banchetto di gala",
+  "luogo": "Palazzo Huis ten Bosch, L'Aia, circa 80 invitati",
+  "piatti": [
+   "Voorgerecht met kreeft (antipasto di aragosta)",
+   "Heldere soep (consomme)",
+   "Tong (sogliola)",
+   "Lamsbout met voorjaarsgroenten (cosciotto d'agnello con verdure primaverili)",
+   "IJsgerecht met likeur, gebak en fruit"
+  ],
+  "vini": [
+   {
+    "vino": "Champagne",
+    "cantina": null,
+    "annata": 1959,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1961,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Richebourg",
+    "cantina": null,
+    "annata": 1946,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Vosne-Romanee)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010617121:mpeg21:a0169:ocr",
+   "http://resolver.kb.nl/resolve?urn=ddd:010869587:mpeg21:a0049:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Due giornali del 22/4/1965 concordi: nomi in francese non riportati, solo le portate in olandese."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1969-11-24",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Gustav Heinemann (presidente della Germania Federale) e signora, visita di Stato",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam (Krijgsraadzaal), 143 invitati",
+  "piatti": [
+   "Kreeft op artisjokken (aragosta su carciofi)",
+   "Bouillon",
+   "Paupiettes de sole Belle-Alliance",
+   "Jambonneaux de poulards a l'ecossaise (cosce di pollo)",
+   "IJs, fruit"
+  ],
+  "vini": [
+   {
+    "vino": "Veuve Clicquot Ponsardin brut",
+    "cantina": "Veuve Clicquot",
+    "annata": 1962,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Puligny-Montrachet",
+    "cantina": null,
+    "annata": 1964,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Gruaud-Larose",
+    "cantina": "Gruaud-Larose",
+    "annata": 1961,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMSARO03:259068021:mpeg21:a00033:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (25/11/1969). Luci e musica regolate da segnali luminosi per i camerieri (titolo dell'articolo)."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1995-03-15",
+  "ospitante": "Bill Clinton e Hillary Clinton",
+  "ospite": "Hassan II (re del Marocco) con il principe Moulay Rachid e la principessa Lalla Hasna",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Grilled chicken and vegetable tagine with couscous, gingered tomato broth (tagine di pollo e verdure con couscous)",
+   "Lemon thyme marinated lamb chops with roasted garlic sauce, creamy polenta, fresh asparagus, layered eggplant (costolette d'agnello)",
+   "Baked goat's cheese with arugula, endive and walnut sauce (caprino al forno con rucola)",
+   "Grated apricot sherbet with frozen date mousse, orange sauce",
+   "Baklava and rainbow marzipan"
+  ],
+  "vini": [
+   {
+    "vino": "Oak Knoll Pinot Gris",
+    "cantina": "Oak Knoll",
+    "annata": 1993,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "Oregon"
+   },
+   {
+    "vino": "Beaulieu Tapestry",
+    "cantina": "Beaulieu Vineyard",
+    "annata": 1990,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa)"
+   },
+   {
+    "vino": "Scharffenberger Cremant Extra Dry",
+    "cantina": "Scharffenberger",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Mendocino)"
+   }
+  ],
+  "fonti": [
+   "https://clintonwhitehouse6.archives.gov/1995/03/1995-03-15-white-house-state-dinner-honors-king-hassan-ii.html"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Comunicato ufficiale della Casa Bianca di Clinton (archivio nazionale), con menu e vini. Dopo la cena ballo nel Grand Foyer."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1995-03-17",
+  "ospitante": "Bill Clinton e Hillary Clinton",
+  "ospite": "John Bruton (primo ministro d'Irlanda) e signora",
+  "occasione": "Serata ufficiale per il giorno di San Patrizio (buffet irlandese)",
+  "luogo": "Casa Bianca, State Dining Room",
+  "piatti": [
+   "Smoked Irish fishes: salmon, trout, mackerel, eel with soda bread (pesci affumicati irlandesi)",
+   "Variety of Irish cheeses with Hovis bread",
+   "Dublin Bay prawns with Black Bush whiskey (gamberi)",
+   "Tarragon chicken in red potato; poached salmon with watercress on potato bread",
+   "West Cork crab meat flavored with mead (granchio)",
+   "Irish breakfast canape (bacon, pomodoro, salsiccia, uovo di quaglia)",
+   "Braised brisket of beef with horseradish sauce, root vegetables and cabbage (brasato di manzo)",
+   "Limerick ham and asparagus roulade in Irish cheddar sauce",
+   "Black stout fruitcake, Irish whiskey truffles, shortbread, strawberry shamrock pie, Irish coffee cake, Bailey's cream mousse (dolci)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://clintonwhitehouse6.archives.gov/1995/03/1995-03-17-clintons-host-ireland-celebration-honoring-pm-bruton.html"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Comunicato ufficiale della Casa Bianca. Buffet, non cena seduta; il comunicato non elenca i vini."
+ },
+ {
+  "paese": "Francia",
+  "data": "1957-12-17",
+  "ospitante": "Rene Coty (presidente della Repubblica Francese)",
+  "ospite": "Capi di governo del vertice NATO (Eisenhower e altri; solo uomini)",
+  "occasione": "Cena di gala del vertice NATO",
+  "luogo": "Palazzo dell'Eliseo, Parigi",
+  "piatti": [
+   "Consomme",
+   "Tong (sogliola)",
+   "Gebraden fazant 'chatelaine' (fagiano arrosto)",
+   "Ganzenlever met druiven (foie gras con uva)",
+   "Salade",
+   "Ijscreme Chanzy en gebakjes (gelato e pasticcini)"
+  ],
+  "vini": [
+   {
+    "vino": "Riesling",
+    "cantina": null,
+    "annata": 1953,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Alsazia (probabile)"
+   },
+   {
+    "vino": "Chateau Haut-Brion",
+    "cantina": "Haut-Brion",
+    "annata": 1937,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pessac-Leognan)"
+   },
+   {
+    "vino": "La Tache",
+    "cantina": "Domaine de la Romanee-Conti",
+    "annata": 1953,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Vosne-Romanee)"
+   },
+   {
+    "vino": "Veuve Clicquot Ponsardin",
+    "cantina": "Veuve Clicquot",
+    "annata": 1949,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000277068:mpeg21:a00049:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMGEM01:163354069:mpeg21:a00126:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperte] Due giornali olandesi del 19/12/1957 (stesso articolo di agenzia). Gli piatti sono riassunti (l'inviato dice che la preparazione e' troppo complicata da riportare). Riesling e' scritto senza regione; la produzione 'Domaine de la Romanee-Conti' per La Tache e' mia deduzione. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "1950-11-22",
+  "ospitante": "Giuliana (regina dei Paesi Bassi) e Bernardo",
+  "ospite": "Giorgio VI, regina Elisabetta, principessa Margaret, Attlee e altri (64 invitati) - cena di ricambio dopo il banchetto di Stato a Buckingham Palace",
+  "occasione": "Cena di gala offerta dalla Regina olandese durante la visita di Stato nel Regno Unito",
+  "luogo": "Claridge's Hotel, Londra",
+  "piatti": [
+   "Medaillon de Strasbourg (foie gras)",
+   "Tortue claire (consomme di tartaruga)",
+   "Delices de sole Walewska",
+   "Poularde Montmorency",
+   "Bombe Camargo",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Veuve Clicquot",
+    "cantina": "Veuve Clicquot",
+    "annata": 1942,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Chablis",
+    "cantina": null,
+    "annata": 1947,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Langoa-Barton",
+    "cantina": "Langoa-Barton",
+    "annata": 1934,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   },
+   {
+    "vino": "Chateau Lafaurie-Peyraguey",
+    "cantina": "Lafaurie-Peyraguey",
+    "annata": 1937,
+    "tipo": "dolce",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Sauternes)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000372123:mpeg21:a00001:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMGAZS01:000120046:mpeg21:a00069:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (23/11/1950): cena data dalla Regina olandese. Il banchetto di Stato di Buckingham Palace del giorno prima: non trovato. Servizio con camerieri olandesi in livrea di Casa d'Orange. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Francia",
+  "data": "1950-05-24",
+  "ospitante": "Giuliana (regina dei Paesi Bassi)",
+  "ospite": "Vincent Auriol (presidente della Repubblica Francese) e signora - cena di ricambio durante la visita di Stato di Giuliana",
+  "occasione": "Cena di gala offerta dalla Regina",
+  "luogo": "Ambasciata dei Paesi Bassi, Parigi (servizio e argenteria portati dai Paesi Bassi)",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Corton",
+    "cantina": null,
+    "annata": 1937,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna (Cote de Beaune)"
+   },
+   {
+    "vino": "Chateau Lafite",
+    "cantina": null,
+    "annata": 1937,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   },
+   {
+    "vino": "Champagne",
+    "cantina": null,
+    "annata": 1937,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011155371:mpeg21:a0006:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMSAEN01:000067258:mpeg21:a0098:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperte] Due giornali del 25/5/1950: i vini del 1937 ricordano l'anno di nozze della regina. Le portate non sono riportate nel brano letto. Il giorno esatto e' dedotto (seconda giornata della visita). Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Belgio",
+  "data": "1969-02-24",
+  "ospitante": "Baldovino (re dei Belgi)",
+  "ospite": "Richard Nixon (presidente degli Stati Uniti), viaggio in Europa",
+  "occasione": "Pranzo/cena ufficiale (non visita di Stato)",
+  "luogo": "Palazzo reale, Bruxelles",
+  "piatti": [
+   "Filets de sole Cleopatre (sogliola con merluzzo e tartufi)",
+   "Poulet Lucullus (pollo con salsa bruna al tartufo e funghi)",
+   "Notenijs (gelato alle noci)"
+  ],
+  "vini": [
+   {
+    "vino": "Johannisberger",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": "Renania (Riesling)"
+   },
+   {
+    "vino": "Chateau Talbot",
+    "cantina": "Talbot",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   },
+   {
+    "vino": "Moet & Chandon",
+    "cantina": "Moet & Chandon",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011197688:mpeg21:a0396:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una colonna di cronaca gastronomica (1/3/1969) che ha telefonato alle capitali. Giorno e tipo di pasto non precisati: data dedotta dal viaggio (Bruxelles 24/2/1969). Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "1969-02-25",
+  "ospitante": "Elisabetta II",
+  "ospite": "Richard Nixon (presidente degli Stati Uniti), viaggio in Europa",
+  "occasione": "Pranzo ufficiale (non visita di Stato)",
+  "luogo": "Buckingham Palace",
+  "piatti": [
+   "Poached salmon with mousseline sauce and cucumber salad (salmone in camicia)",
+   "Lamb cutlets with French beans and glazed carrots (costolette d'agnello)",
+   "Ice cream with raspberries and orange compote"
+  ],
+  "vini": [],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011197688:mpeg21:a0396:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Il cronista scrive che Buckingham Palace non ha voluto dire i vini. Data dedotta (Londra 25/2/1969). Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Germania",
+  "data": "1969-02-26",
+  "ospitante": "Heinrich Luebke (presidente federale)",
+  "ospite": "Richard Nixon (presidente degli Stati Uniti), viaggio in Europa",
+  "occasione": "Pranzo ufficiale",
+  "luogo": "Bonn",
+  "piatti": [
+   "Cold lobster (astice freddo)",
+   "Franse selderijsoep (zuppa di sedano alla francese)",
+   "Sliced pheasant (fagiano a fette)",
+   "Ice cream with strawberries"
+  ],
+  "vini": [
+   {
+    "vino": "Erbacher Brunnen",
+    "cantina": null,
+    "annata": 1964,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": "Rheingau"
+   },
+   {
+    "vino": "Assmannshaeuser Hoellenberg",
+    "cantina": null,
+    "annata": 1964,
+    "tipo": "rosso",
+    "paese_vino": "Germania",
+    "regione_vino": "Rheingau (Pinot nero)"
+   },
+   {
+    "vino": "Soehnlein Alte Exzellenz",
+    "cantina": "Soehnlein",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Germania",
+    "regione_vino": "Rheingau (Sekt)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011197688:mpeg21:a0396:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Stessa cronaca del 1/3/1969. A cena il cancelliere Kiesinger offri' trota tedesca, tournedos francese e Poire Belle-Helene (senza vini). Data dedotta. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Italia",
+  "data": "1969-02-27",
+  "ospitante": "Giuseppe Saragat (presidente della Repubblica)",
+  "ospite": "Richard Nixon (presidente degli Stati Uniti), viaggio in Europa",
+  "occasione": "Pranzo/cena ufficiale al Quirinale",
+  "luogo": "Palazzo del Quirinale, Roma",
+  "piatti": [
+   "Consomme di verdure",
+   "Fried goldmakreel (pesce 'lampuga/corifena' fritto, in olandese 'goudmakreel')",
+   "Kalfslendestuk met witte truffels (lombata di vitello con tartufi bianchi)",
+   "Radicchio di Treviso",
+   "Asparagi freschi di Albenga",
+   "Feuillete ai lamponi"
+  ],
+  "vini": [
+   {
+    "vino": "Pomino",
+    "cantina": "Frescobaldi",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Toscana"
+   },
+   {
+    "vino": "Barbaresco",
+    "cantina": "Gaja",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Piemonte"
+   },
+   {
+    "vino": "Spumante (Montelera?)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Piemonte (nome illeggibile)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:011197688:mpeg21:a0396:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] CASO ITALIANO IMPORTANTE: il Quirinale del 1969 serve tre vini italiani a Nixon (Pomino Frescobaldi, Barbaresco Gaja, spumante). Una cronaca olandese del 1/3/1969 (una colonna, OCR): il nome dello spumante e' mal letto ('Montelai?'), i produttori dei primi due sono scritti 'Frescobaldi' e 'Gaia' (letti Gaja). Data e tipo di pasto dedotti dal viaggio di Nixon a Roma (27-28/2/1969). Il giornalista ha telefonato ai cuochi: menu non pubblicati. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Francia",
+  "data": "1975-02-25",
+  "ospitante": "Valery Giscard d'Estaing (presidente della Repubblica Francese)",
+  "ospite": "Paul Bocuse e altri grandi cuochi di Francia (Legione d'onore a Bocuse)",
+  "occasione": "Pranzo ufficiale all'Eliseo (non cena di Stato)",
+  "luogo": "Palazzo dell'Eliseo, Parigi",
+  "piatti": [
+   "Soup with small pieces of raw foie gras and truffle slices (zuppa con foie gras crudo e tartufo: la 'zuppa VGE')",
+   "Escalope de saumon frais a l'oseille (salmone con acetosa)",
+   "Eendje in gelei (anatroccolo in gelatina)",
+   "Salade aux oeufs brouilles et fraises des bois",
+   "Chocoladetaart (torta al cioccolato)"
+  ],
+  "vini": [
+   {
+    "vino": "Chateau Margaux",
+    "cantina": "Margaux",
+    "annata": 1926,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Margaux)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=ddd:010958702:mpeg21:a0189:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Una pagina (26/2/1975), solo un vino citato ('tra i vini'). 1926 = anno di nascita di Giscard e di Bocuse. Giornale: 'Onvergetelijk diner op het Elysee'. Il testo dice 'lunch': pranzo. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Paesi Bassi",
+  "data": "1956-10-15",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "William Tubman (presidente della Liberia), visita di Stato",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Amsterdam (Burgerzaal)",
+  "piatti": [
+   "Medaillons de saumon en gelee",
+   "Consomme Rachel",
+   "Timbale de filets de sole Camelite",
+   "Noix de ris de veau braisee Excelsior (noce di animelle)",
+   "Biscuit glace Sultane",
+   "Friandises, fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Meursault",
+    "cantina": null,
+    "annata": 1945,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Moulinet",
+    "cantina": "Moulinet",
+    "annata": 1934,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pomerol)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000259014:mpeg21:a00073:ocr",
+   "http://resolver.kb.nl/resolve?urn=ddd:011207888:mpeg21:a0049:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperte] Due giornali del 16/10/1956 concordi. Lo stesso Chateau Moulinet, del 1931, e' scritto nel menu per Figueres (5/10/1956): errore OCR probabile in uno dei due. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Belgio",
+  "data": "1960-05-30",
+  "ospitante": "Baldovino (re dei Belgi)",
+  "ospite": "Regina Giuliana (Paesi Bassi) e principessa Beatrice, visita di Stato 30 maggio-1 giugno 1960 (il principe Bernardo era malato)",
+  "occasione": "Banchetto di gala (primo giorno)",
+  "luogo": "Palazzo Reale, Bruxelles (sala da ballo)",
+  "piatti": [
+   "Consomme madrilene",
+   "Medaillon de saumon au beurre de Montpellier",
+   "Pintadeau forestiere, pommes paille (faraona)",
+   "Asperges de Malines, sauce mousseline",
+   "Fraises Melba"
+  ],
+  "vini": [
+   {
+    "vino": "Gewurztraminer",
+    "cantina": null,
+    "annata": 1953,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Alsazia"
+   },
+   {
+    "vino": "Chateau Pontet-Canet",
+    "cantina": "Pontet-Canet",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   },
+   {
+    "vino": "Moet & Chandon",
+    "cantina": "Moet & Chandon",
+    "annata": 1953,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=KBNRC01:000036667:mpeg21:a0130:ocr",
+   "http://resolver.kb.nl/resolve?urn=MMKB19:002051024:mpeg21:a00002:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperte] Il menu e' in un articolo del 31/5/1960 (NRC); il secondo giornale conferma la cena e i brindisi. L'annata di Pontet-Canet e' illeggibile nell'OCR ('19-1/7', forse 1947). Primo giro: nessun menu di Laeken/Bruxelles prima del 2025. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Belgio",
+  "data": "1960-06-01",
+  "ospitante": "Regina Giuliana (Paesi Bassi)",
+  "ospite": "Baldovino (re dei Belgi), principessa Paola, principe Alberto e altri (56 invitati) - cena di ricambio",
+  "occasione": "Cena di gala di ricambio (ultima sera della visita)",
+  "luogo": "Ambasciata dei Paesi Bassi, Bruxelles (cucina portata da Soestdijk)",
+  "piatti": [
+   "Kreeftgerecht (aragosta)",
+   "Schildpadsoep (zuppa di tartaruga)",
+   "Gebraden runderhaas, voorjaarsgroenten (filetto di manzo con verdure primaverili)",
+   "Hazelnotenijs (gelato alla nocciola)",
+   "Aardbeien (fragole)"
+  ],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Corton-Charlemagne",
+    "cantina": null,
+    "annata": 1956,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Leoville Las Cases",
+    "cantina": "Leoville Las Cases",
+    "annata": 1934,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Saint-Julien)"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMHCO02:163781027:mpeg21:a00152:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Una pagina (2/6/1960). Il giornale nota che gli ingredienti erano olandesi, tranne aragosta, tartaruga e nocciole. Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Svezia",
+  "data": "1957-05-23",
+  "ospitante": "Regina Giuliana e principe Bernardo (Paesi Bassi)",
+  "ospite": "Gustavo VI Adolfo (re di Svezia), a chiusura della visita di Stato olandese a Stoccolma",
+  "occasione": "Galadiner di commiato offerto dai Paesi Bassi",
+  "luogo": "Grand Hotel, Stoccolma (sala degli specchi)",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Dom Perignon",
+    "cantina": "Moet & Chandon",
+    "annata": 1947,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "http://resolver.kb.nl/resolve?urn=MMKB19:000347046:mpeg21:a00008:ocr"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Una pagina (24/5/1957): cita solo lo champagne; le portate non sono nel brano letto. Tutto il cibo e i servizi furono portati dai Paesi Bassi (cinque cuochi di Soestdijk). Fonte: giornale olandese digitalizzato (Delpher), testo letto da scansione OCR."
+ },
+ {
+  "paese": "Regno Unito",
+  "data": "2005-03-15",
+  "ospitante": "Elisabetta II",
+  "ospite": "Carlo Azeglio Ciampi (Presidente della Repubblica Italiana), visita di Stato 15-18 marzo 2005",
+  "occasione": "Banchetto di Stato",
+  "luogo": "Buckingham Palace",
+  "piatti": [
+   "Chicken and tomato soup",
+   "Poached sea bass fillet",
+   "Saddle of lamb with new potatoes, carrots, broad beans, green and yellow baby squash",
+   "Salad",
+   "Vanilla and chocolate terrine, fresh fruit"
+  ],
+  "vini": [
+   {
+    "vino": "Bollinger Grande Annee",
+    "cantina": "Bollinger",
+    "annata": 1996,
+    "tipo": "spumante",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "La Ina Fino",
+    "cantina": null,
+    "annata": null,
+    "tipo": "liquoroso",
+    "paese_vino": "Spagna",
+    "regione_vino": "Jerez"
+   },
+   {
+    "vino": "Puligny-Montrachet 1er Cru Le Clavaillon",
+    "cantina": "Domaine Leflaive",
+    "annata": 1998,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "La Poja",
+    "cantina": "Allegrini",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Veneto (Valpolicella)"
+   },
+   {
+    "vino": "Fonseca Porto",
+    "cantina": "Fonseca",
+    "annata": 1970,
+    "tipo": "liquoroso",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   }
+  ],
+  "fonti": [
+   "https://firth.com/pe/p_eye023",
+   "https://www.royal.uk/state-banquet-president-italy-15-march-2005",
+   "https://archivio.quirinale.it/aspr/discorsi/HIST-004-002751/presidente/carlo-azeglio-ciampi/toast-by-h-e-the-president-of-the-italian-republic-carlo-azeglio-ciampi-at-the-state-banquet-given-by-h-m-queen-elizabeth-ii-and-h"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "conferma di area_sud_uk 2005-03-15 (La Poja Allegrini 1999), ma SOLO IN PARTE: ho riaperto la stessa pagina del sito fan ColinFirth.com ('In the Public Eye', 18/3/2005), che riporta menu e vini senza citare una fonte. NON ho trovato nessun quotidiano dell'epoca (Times, Telegraph, Corriere, Repubblica) ne' la cantina Allegrini che lo confermino. Le pagine ufficiali (royal.uk, archivio del Quirinale) hanno solo i discorsi e non il menu; i PDF del Quirinale (diari 2005) danno 403. Quindi: banchetto certo, vini da una sola pagina non ufficiale: media, non alta."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1984-01-10",
+  "ospitante": "Ronald Reagan",
+  "ospite": "Zhao Ziyang (premier, Cina), visita ufficiale",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Boeuf farci en croute (manzo in crosta)",
+   "Turbot in court-bouillon (rombo)",
+   "Sorbetto al melograno (pomegranate sorbet)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/chinese-state-visits"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Pagina della White House Historical Association; nessun vino riportato. Dopo la cena: il violinista Isaac Stern."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1985-07-23",
+  "ospitante": "Ronald Reagan",
+  "ospite": "Li Xiannian (presidente, Cina)",
+  "occasione": "Cena di Stato, 125 invitati",
+  "luogo": "Casa Bianca, State Dining Room",
+  "piatti": [
+   "Lobster (aragosta)",
+   "Summer zucchini (zucchine estive)",
+   "Veal fillet (filetto di vitello)",
+   "Lime sabayon (sabayon al lime)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/chinese-state-visits"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Pagina della White House Historical Association; nessun vino riportato. Intrattenimento: Gregg Baker e Grace Bumbry."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1983-04-08",
+  "ospitante": "Ronald Reagan",
+  "ospite": "Osvaldo Hurtado (presidente dell'Ecuador)",
+  "occasione": "Pranzo ufficiale",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Cold cress soup (crema fredda di crescione)",
+   "Saltimbocca di vitello con tagliatelle verdi",
+   "Cuori di carciofo ripieni di funghi",
+   "Ginger mousse with apricot sauce (mousse allo zenzero)"
+  ],
+  "vini": [
+   {
+    "vino": "Edna Valley Vineyard Chardonnay",
+    "cantina": "Edna Valley Vineyard",
+    "annata": 1981,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Edna Valley, San Luis Obispo)"
+   }
+  ],
+  "fonti": [
+   "https://winehistoryproject.org/wines-in-the-white-house-reagan-bush-and-clinton-administrations/"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Sito Wine History Project (non ufficiale, elenca i menu della Casa Bianca). Pranzo, non cena."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1983-07-19",
+  "ospitante": "Ronald Reagan",
+  "ospite": "Isa bin Salman Al Khalifa (emiro del Bahrein)",
+  "occasione": "Cena ufficiale",
+  "luogo": "Casa Bianca",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Edna Valley Vineyard Chardonnay",
+    "cantina": "Edna Valley Vineyard",
+    "annata": 1981,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Edna Valley, San Luis Obispo)"
+   }
+  ],
+  "fonti": [
+   "https://winehistoryproject.org/wines-in-the-white-house-reagan-bush-and-clinton-administrations/"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Wine History Project (non ufficiale); piatti non indicati. Data dall'elenco delle cene di Stato (19/7/1983)."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1991-10-22",
+  "ospitante": "George H. W. Bush",
+  "ospite": "Vaclav Havel (presidente della Cecoslovacchia) e Olga Havlova",
+  "occasione": "Cena di Stato",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Terrine of salmon and seafood (terrina di salmone e frutti di mare)",
+   "Roast veal with apple-brandy sauce, potato nest and red pepper puree (arrosto di vitello)",
+   "Belgian endive, lettuce and cheese salad (insalata con caprino, chevre e erborinato)",
+   "Nougat glace with raspberry sauce and caramel (nougat gelato)"
+  ],
+  "vini": [
+   {
+    "vino": "Edna Valley Vineyard Chardonnay",
+    "cantina": "Edna Valley Vineyard",
+    "annata": 1990,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Edna Valley, San Luis Obispo)"
+   },
+   {
+    "vino": "Caymus Pinot Noir Special Select",
+    "cantina": "Caymus Vineyards",
+    "annata": 1986,
+    "tipo": "rosso",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Napa)"
+   },
+   {
+    "vino": "Ferrari-Carano Eldorado Gold",
+    "cantina": "Ferrari-Carano",
+    "annata": 1989,
+    "tipo": "dolce",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Sonoma, vendemmia tardiva)"
+   }
+  ],
+  "fonti": [
+   "https://winehistoryproject.org/wines-in-the-white-house-reagan-bush-and-clinton-administrations/"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Wine History Project (non ufficiale); data come indicata dal sito. L'unica cena di Stato con piatti e vini completi nel periodo Reagan-Bush su questo sito."
+ },
+ {
+  "paese": "Stati Uniti",
+  "data": "1994-06-28",
+  "ospitante": "Bill Clinton",
+  "ospite": "Eduardo Frei Ruiz-Tagle (presidente del Cile)",
+  "occasione": "Pranzo ufficiale",
+  "luogo": "Casa Bianca",
+  "piatti": [
+   "Cold Hood River shrimp (gamberi freddi)",
+   "Roasted yellowtail snapper in tomato, saffron and fennel broth (ricciola arrosto)",
+   "Watercress and endive with Asiago crisps",
+   "Melon sorbet"
+  ],
+  "vini": [
+   {
+    "vino": "Edna Valley Vineyard Chardonnay",
+    "cantina": "Edna Valley Vineyard",
+    "annata": 1991,
+    "tipo": "bianco",
+    "paese_vino": "Stati Uniti",
+    "regione_vino": "California (Edna Valley, San Luis Obispo)"
+   }
+  ],
+  "fonti": [
+   "https://winehistoryproject.org/wines-in-the-white-house-reagan-bush-and-clinton-administrations/"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Wine History Project (non ufficiale). Pranzo."
+ }
+]

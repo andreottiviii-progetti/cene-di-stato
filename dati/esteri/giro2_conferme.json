@@ -1,0 +1,1133 @@
+[
+ {
+  "file": "area_francese.json",
+  "indice": 2,
+  "esito": "confermata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Il Chateau Margaux 1996 e' confermato dal comunicato della cantina stessa (riassunto del motore di ricerca: cena di Stato all'Eliseo del 25 marzo 2019, oltre 200 invitati). La pagina della cantina non si apre (404), quindi resta una fonte di parte. Altri vini della cena non trovati. SCMP (via Le Figaro) dice che il menu non fu reso pubblico. Nota: l'articolo SCMP (numero 3261657) che parla di cena di Stato e' del 2024, non del 2019; per il 2019 resta valido solo il comunicato di Chateau Margaux.",
+  "fonti": [
+   "https://www.chateau-margaux.com/en/actualites/2019/du-chateau-margaux-a-lelysee (riassunto del motore, pagina 404)",
+   "https://scmp.com/news/china/diplomacy/article/3261657/emmanuel-macron-offers-chinas-xi-jinping-taste-french-hospitality-state-dinner"
+  ],
+  "paese": "Francia",
+  "data": "2019-03-25",
+  "ospite": "Xi Jinping",
+  "vini_corretti": null,
+  "piatti_corretti": null
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 1,
+  "esito": "corretta",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Lista dei vini da Decanter (riassunto del motore, pagina tagliata; elenco mai ufficiale, Le Figaro parlo' di Borgogna, Bordeaux e Champagne): Mouton Rothschild 2004 in doppia magnum (etichetta con acquerello del re), Pol Roger Cuvee Sir Winston Churchill 2013 in magnum, Batard-Montrachet Grand Cru 2018 in magnum del produttore Olivier Leflaive (il produttore e' solo in Decanter, Marie Claire e Mashed non lo nominano). Taste France conferma il tipo di vini. Piatti confermati: astice blu, pollo di Bresse, Comte 30 mesi e Stichelton, macaron Ispahan di Pierre Herme. Il brindisi con Salon 1948 all'Eliseo non e' stato verificato.",
+  "vini_corretti": [
+   {
+    "vino": "Chateau Mouton Rothschild",
+    "cantina": "Chateau Mouton Rothschild",
+    "annata": "2004",
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   },
+   {
+    "vino": "Cuvee Sir Winston Churchill",
+    "cantina": "Pol Roger",
+    "annata": "2013",
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Batard-Montrachet Grand Cru",
+    "cantina": "Olivier Leflaive",
+    "annata": "2018",
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   }
+  ],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.decanter.com/wine-news/king-charles-versailles-banquet-wines-menu-511929/ (titolo)",
+   "https://tastefrance.com/es/node/2666",
+   "https://www.marieclaire.com/celebrity/royals/king-charles-france-visit-celebrity-dinner (riassunto del motore)"
+  ],
+  "paese": "Francia",
+  "data": "2023-09-20",
+  "ospite": "Re Carlo III e la regina Camilla"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 3,
+  "esito": "confermata",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Il titolo di Decanter conferma Petrus e Pol Roger Cuvee Sir Winston Churchill serviti a Macron e Xi. Le annate (2002 e 2000) e il Montrachet Drouhin 2011 non sono verificabili: il testo e' tagliato. Il riassunto di Decanter e SCMP dicono che fu una cena privata sulla Costa Azzurra (Beaulieu), non la cena di Stato dell'Eliseo: la voce ha il luogo giusto. Dettagli aggiunti da Public Senat/ricerca: la cena privata fu al Villa Kerylos di Beaulieu-sur-Mer il 24 marzo 2019, con lo chef tristellato Christophe Bacquie e i cuochi dell'Eliseo. ATTENZIONE: l'articolo SCMP citato nella voce ha un numero (3261657) che lo data al maggio 2024 (visita di Xi del 2024), non al 2019: le annate Petrus 2002 / Pol Roger 2000 / Montrachet 2011 potrebbero appartenere a un'altra cena. Da non dare per certe.",
+  "fonti": [
+   "https://www.decanter.com/wine-news/macron-xi-dinner-petrus-410979/",
+   "https://www.publicsenat.fr/actualites/politique/emmanuel-macron-recoit-le-president-chinois-xi-jinping-a-beaulieu-sur-mer-139511"
+  ],
+  "paese": "Francia",
+  "data": "2019-03-24",
+  "ospite": "Xi Jinping",
+  "vini_corretti": null,
+  "piatti_corretti": null
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 3,
+  "esito": "corretta",
+  "affidabilita_nuova": "media",
+  "dettaglio": "I vini Great Wall Wuxing 2010/2011 non risultano alla cena di Xi: secondo un riassunto di The Drinks Business furono serviti a un pranzo del vertice. Decanter China (pagina aperta) dice che al banchetto di apertura del G20 (4 settembre 2016, Hotel Xizi, Hangzhou) furono serviti due vini della cantina Changyu (Chateau Changyu AFIP Global, Pechino): un Cabernet Sauvignon 2011 e uno Chardonnay 2012. Un riassunto di China Daily da' invece annate invertite (rosso 2012, bianco 2011): discordanza non risolta, vale Decanter China.",
+  "vini_corretti": [
+   {
+    "vino": "Cabernet Sauvignon",
+    "cantina": "Chateau Changyu AFIP Global (Changyu)",
+    "annata": "2011",
+    "tipo": "rosso",
+    "paese_vino": "Cina",
+    "regione_vino": "Pechino"
+   },
+   {
+    "vino": "Chardonnay",
+    "cantina": "Chateau Changyu AFIP Global (Changyu)",
+    "annata": "2012",
+    "tipo": "bianco",
+    "paese_vino": "Cina",
+    "regione_vino": "Pechino"
+   }
+  ],
+  "piatti_corretti": [
+   "Insalate",
+   "Zuppa di funghi pino",
+   "Pesce mandarino in agrodolce",
+   "Gamberi saltati con foglie di te' Longjing",
+   "Polpa di granchio all'arancia",
+   "Filetto di manzo alla Hangzhou",
+   "Verdure brasate",
+   "Pasticcini",
+   "Frutta e gelato",
+   "Caffe' e te'"
+  ],
+  "fonti": [
+   "https://www.decanterchina.com/en/news/g20-banquet-what-world-leaders-drank-over-dinner-in-china"
+  ],
+  "paese": "Cina",
+  "data": "2016-09",
+  "ospite": "Capi di Stato e di governo del G20"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 14,
+  "esito": "corretta",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Elenco vini del banchetto di Windsor (8 luglio 2025) da un dispaccio PA riportato nel riassunto del motore: Domaine Evremond Classic Cuvee Edition I (senza annata), Corton-Charlemagne Grand Cru Etienne Sauzet 2022, Chateau Haut-Brion 1996, Louis Roederer Carte Blanche (senza annata, di solito demi-sec, per il dolce). Decanter (titolo/riassunto) conferma Haut-Brion e Corton-Charlemagne Sauzet 2022 e lo spumante inglese 'debutto' legato a Taittinger: Domaine Evremond e' il progetto inglese di Taittinger nel Kent, quindi la voce originale 'Taittinger' era giusta per la proprieta' ma il nome del vino e' Domaine Evremond. L'annata 2022 del Corton-Charlemagne e' confermata dalle due fonti (insolita ma riportata). Il Roederer Carte Blanche appartiene davvero a questa cena. Piatti da PurePeople (aperta): pollo ruspante di Rhug con verdure estive all'Argenteuil e dolce al ribes nero (menu dello chef Raymond Blanc); a fine pasto un cognac del 1948 (anno di nascita del re). Le pagine di Decanter e della Royal Family non danno il menu completo (testo tagliato o 403).",
+  "vini_corretti": [
+   {
+    "vino": "Domaine Evremond Classic Cuvee Edition I",
+    "cantina": "Domaine Evremond (Taittinger)",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Kent"
+   },
+   {
+    "vino": "Corton-Charlemagne Grand Cru",
+    "cantina": "Etienne Sauzet",
+    "annata": "2022",
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Chateau Haut-Brion Premier Grand Cru Classe",
+    "cantina": "Chateau Haut-Brion",
+    "annata": "1996",
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pessac-Leognan)"
+   },
+   {
+    "vino": "Carte Blanche",
+    "cantina": "Louis Roederer",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Cognac (a fine pasto)",
+    "cantina": null,
+    "annata": "1948",
+    "tipo": "distillato",
+    "paese_vino": "Francia",
+    "regione_vino": "Cognac"
+   }
+  ],
+  "piatti_corretti": [
+   "Pollo ruspante di Rhug Estate con piatto di verdure estive all'Argenteuil (menu di Raymond Blanc)",
+   "Dolce al ribes nero (cassis)"
+  ],
+  "fonti": [
+   "https://www.decanter.com/wine-news/macron-and-king-charles-toast-state-banquet-with-english-sparkling-wine-560888/ (solo titolo)",
+   "https://www.purepeople.com/article/diner-detat-a-windsor-kate-middleton-william-charles-iii-et-camilla-ont-regale-leurs-invites-avec-un-menu-quatre-etoiles_a540229/1",
+   "https://www.inkl.com/news/state-banquet-including-special-cocktail-in-spirit-of-entente-cordiale (403, solo riassunto del motore)"
+  ],
+  "paese": "Regno Unito",
+  "data": "2025-07-08",
+  "ospite": "Emmanuel Macron (Presidente della Francia)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 5,
+  "esito": "confermata",
+  "affidabilita_nuova": "alta",
+  "dettaglio": "Elenco completo confermato da Decanter China (pagina aperta, testo integrale dell'articolo di Decanter, fonti anonime): Ridgeview Grosvenor 2009 Brut, Chateau Haut-Brion 1989, Meursault 1er cru Santenots 2007 Domaine Marquis d'Angerville, Klein Constantia Vin de Constance 2008, Warre's Vintage Port 1977. Tutte e cinque le etichette della voce sono quindi corrette (il titolo Ridgeview e' ora provato). L'articolo non dice se l'elenco sia completo. Piatti gia' coerenti con Decanter (cervo di Balmoral con Madeira e tartufo).",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://decanterchina.com/en/news/xi-jinping-dinner-haut-brion-1989-english-sparkling-wine-uncorked"
+  ],
+  "paese": "Regno Unito",
+  "data": "2015-10-20",
+  "ospite": "Xi Jinping (Presidente della Cina)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 4,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Elenco vini del banchetto del 3 marzo 2015 (da un articolo di Glass of Bubbly nel riassunto del motore, pagina 403, che dice 'il menu in forma completa'): Camel Valley Pinot Noir Brut 2008, Felton Road Chardonnay 2008 (Central Otago), Vosne-Romanee 1er cru 1999 di Domaine Hudelot-Noellat, G.H. Mumm demi-sec, Warre's Vintage Port 1977. Una sola fonte specializzata: da trattare con cautela. Il Camel Valley e' confermato anche da un'altra fonte (riassunto Drinks Business). Pagina di Camel Valley e sito reale non elencano i vini. Piatti confermati: sogliola di Dover con funghi e salsa di crostacei, noisettes di agnello di Windsor, torta al cioccolato speziata.",
+  "vini_corretti": [
+   {
+    "vino": "Pinot Noir Brut",
+    "cantina": "Camel Valley",
+    "annata": "2008",
+    "tipo": "bollicine",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Cornovaglia"
+   },
+   {
+    "vino": "Chardonnay",
+    "cantina": "Felton Road",
+    "annata": "2008",
+    "tipo": "bianco",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Central Otago"
+   },
+   {
+    "vino": "Vosne-Romanee 1er Cru",
+    "cantina": "Domaine Hudelot-Noellat",
+    "annata": "1999",
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Borgogna"
+   },
+   {
+    "vino": "Demi-Sec",
+    "cantina": "G.H. Mumm",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Vintage Port",
+    "cantina": "Warre's",
+    "annata": "1977",
+    "tipo": "fortificato",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   }
+  ],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://glassofbubbly.com/?p=28623 (403, riassunto del motore)",
+   "https://www.camelvalley.com/news/camel-valley-headlines-wines-served-at-state-banquet",
+   "https://www.royal.uk/mexico-state-visit-programme"
+  ],
+  "paese": "Regno Unito",
+  "data": "2015-03-03",
+  "ospite": "Enrique Peña Nieto (Presidente del Messico)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 6,
+  "esito": "corretta",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Riassunti di Decanter e Glass of Bubbly (pagine 403): spumante Gusbourne Blanc de Blancs 2007 e Chardonnay Dog Point 2011 (Marlborough) confermati; in piu' Chateau Pichon-Longueville Baron (Pauillac, 2eme cru classe) 1990. Il banchetto fu il 1 novembre 2016 secondo Decanter, 31 ottobre secondo altre fonti: arrivo del presidente il 31, banchetto la sera dopo e' plausibile, non risolto. Piatti non trovati (solo il dessert al mango e frutto della passione).",
+  "vini_corretti": [
+   {
+    "vino": "Blanc de Blancs",
+    "cantina": "Gusbourne",
+    "annata": "2007",
+    "tipo": "bollicine",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Kent"
+   },
+   {
+    "vino": "Chardonnay",
+    "cantina": "Dog Point",
+    "annata": "2011",
+    "tipo": "bianco",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Marlborough"
+   },
+   {
+    "vino": "Chateau Pichon-Longueville Baron",
+    "cantina": "Chateau Pichon-Longueville Baron",
+    "annata": "1990",
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Pauillac)"
+   }
+  ],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.decanter.com/wine-news/english-sparkling-wine-served-columbian-royal-banquet-341410 (riassunto)",
+   "https://glassofbubbly.com/?p=32479 (riassunto)"
+  ],
+  "paese": "Regno Unito",
+  "data": "2016-11-01",
+  "ospite": "Juan Manuel Santos (Presidente della Colombia)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 11,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Dalla pagina della cantina Camel Valley (aperta, 27/11/2023): al banchetto di Stato per il presidente sudcoreano fu servito il Camel Valley Special Reserve 2015 (spumante della Cornovaglia, oro ai campionati mondiali degli spumanti), versato dal re e dalla regina. Gli altri vini non sono noti. Piatti confermati dalla stampa (ITV): tortina con uovo in camicia e crema di spinaci, fagiano con crocchette di sedano rapa e salsa al Calvados, insalata, gelato al mango.",
+  "vini_corretti": [
+   {
+    "vino": "Special Reserve",
+    "cantina": "Camel Valley",
+    "annata": "2015",
+    "tipo": "bollicine",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Cornovaglia"
+   }
+  ],
+  "piatti_corretti": [
+   "Tortina con uovo in camicia e crema di spinaci",
+   "Fagiano con crocchette di sedano rapa e salsa al Calvados",
+   "Insalata",
+   "Bomba di gelato al mango"
+  ],
+  "fonti": [
+   "https://www.camelvalley.com/news/camel-valley-headlines-wines-served-at-state-banquet",
+   "https://itv.com/news/2023-11-21/king-dines-with-blackpink-at-banquet-for-south-korean-president (riassunto del motore)"
+  ],
+  "paese": "Regno Unito",
+  "data": "2023-11-21",
+  "ospite": "Yoon Suk Yeol (Presidente della Corea del Sud)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 12,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "New Zealand Herald (aperta) elenca i vini del banchetto del 25 giugno 2024: Kumeu River Hunting Hill Chardonnay 2016 (la scelta neozelandese della lista principale), Coates & Seely Brut Reserve NV (spumante inglese dell'Hampshire), Chateau d'Angludet Margaux 2014, Laurent-Perrier Cuvee Rose NV. L'articolo parla di cinque vini ma ne elenca quattro: il quinto manca. Piatti confermati da Majesty Magazine: langostini scozzesi, rombo della Cornovaglia, gelato con sorbetto di pesca su pesche compresse.",
+  "vini_corretti": [
+   {
+    "vino": "Hunting Hill Chardonnay",
+    "cantina": "Kumeu River",
+    "annata": "2016",
+    "tipo": "bianco",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Auckland (Kumeu)"
+   },
+   {
+    "vino": "Brut Reserve",
+    "cantina": "Coates & Seely",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Hampshire"
+   },
+   {
+    "vino": "Chateau d'Angludet",
+    "cantina": "Chateau d'Angludet",
+    "annata": "2014",
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Bordeaux (Margaux)"
+   },
+   {
+    "vino": "Cuvee Rose",
+    "cantina": "Laurent-Perrier",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://nzherald.co.nz/lifestyle/king-charles-queen-camilla-serve-nz-chardonnay-at-state-banquet-for-japanese-emperor-and-empress/VMBEXUEVFVHU3E5FPZ5LB7IDCU"
+  ],
+  "paese": "Regno Unito",
+  "data": "2024-06-25",
+  "ospite": "Naruhito (Imperatore del Giappone)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 13,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Trovato un solo dei cinque vini: lo spumante Chapel Down Grand Reserve 2018 (Kent), servito al banchetto del 3 dicembre 2024 (articolo Produced in Kent, aperto). Gli altri quattro vini restano senza nome. Piatti confermati dalla stampa: tortina di astice della Cornovaglia con uova di quaglia, fagiano di Windsor avvolto in cavolo verza con crema di sedano rapa, gratin di patate, salsa al tartufo, verdure invernali; menu halal; cocktail analcolico di melograno affumicato e zenzero con guarnizione di lime nero.",
+  "vini_corretti": [
+   {
+    "vino": "Grand Reserve",
+    "cantina": "Chapel Down",
+    "annata": "2018",
+    "tipo": "bollicine",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Kent"
+   }
+  ],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.producedinkent.co.uk/news/chapel-down-sparkles-at-buckingham-palace-state-banquet"
+  ],
+  "paese": "Regno Unito",
+  "data": "2024-12-03",
+  "ospite": "Tamim bin Hamad Al Thani (Emiro del Qatar)"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 1,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Il banchetto di Stato del 9 novembre 2017 alla Grande Sala del Popolo (la cena nella Citta' Proibita fu l'8 novembre, non e' questa voce) ebbe vini Great Wall dell'Hebei. Secondo Quartz (riassunto del motore, 403): rosso Great Wall 2009 e bianco Great Wall 2011; secondo Decanter (riassunto): 'Chief Winemaker's Selection' 2009, un Cabernet Sauvignon; The Daily Meal (aperto) cita un Great Wall Riesling 2011 a 198 yuan, probabile bianco. Le etichette esatte restano non lette; Trump non beve alcol. Piatti: Daily Meal e stampa concordano su pollo kung pao, bistecca di manzo stufata in salsa di pomodoro, filetti di cernia in olio di peperoncino, verdure brasate in brodo: la cernia era 'in olio di peperoncino', non 'al vapore' come nella voce.",
+  "vini_corretti": [
+   {
+    "vino": "Chief Winemaker's Selection (Cabernet Sauvignon)",
+    "cantina": "Great Wall (Changcheng)",
+    "annata": "2009",
+    "tipo": "rosso",
+    "paese_vino": "Cina",
+    "regione_vino": "Hebei"
+   },
+   {
+    "vino": "Bianco Great Wall (probabile Riesling)",
+    "cantina": "Great Wall (Changcheng)",
+    "annata": "2011",
+    "tipo": "bianco",
+    "paese_vino": "Cina",
+    "regione_vino": "Hebei"
+   }
+  ],
+  "piatti_corretti": [
+   "Pollo kung pao",
+   "Bistecca di manzo stufata in salsa di pomodoro",
+   "Filetti di cernia in olio di peperoncino",
+   "Verdure brasate in brodo"
+  ],
+  "fonti": [
+   "https://www.thedailymeal.com/eat/menu-trump-china-steak-kung-pao-chicken-and-wine/111017/",
+   "https://qz.com/1125979/trumps-state-dinner-in-china-featured-kung-pao-chicken-and-a-30-chinese-white-wine (403, riassunto)",
+   "https://www.decanter.com/wine-news/president-xi-serves-chinese-wine-trump-dinner-379598 (titolo)"
+  ],
+  "paese": "Cina",
+  "data": "2017-11-09",
+  "ospite": "Donald Trump (presidente degli Stati Uniti), visita di Stato"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 13,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Nessun vino trovato per il banchetto del 27 maggio 2019. Il menu piu' completo (riassunto del motore, fonte non identificata): consomme alla royale, rombo alla mugnaia con salsa di pomodoro, costata di manzo arrosto, insalata di stagione, gelato 'Monte Fuji', melone e uva. Royal Central (aperto, via AP) conferma consomme, cote de boeuf e frutta, sei portate, circa 200 ospiti.",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Consomme alla royale",
+   "Rombo alla mugnaia con salsa di pomodoro",
+   "Costata di manzo arrosto (cote de boeuf)",
+   "Insalata di stagione",
+   "Gelato 'Monte Fuji'",
+   "Melone e uva"
+  ],
+  "fonti": [
+   "https://royalcentral.co.uk/?p=125452"
+  ],
+  "paese": "Giappone",
+  "data": "2019-05-27",
+  "ospite": "Donald Trump e Melania Trump, visita di Stato"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 9,
+  "esito": "corretta",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Dom Perignon 1995, Mouton 1988 e Yquem 1990 non sono verificabili: Decanter e Drinks Business si aprono tagliati. Verificato solo che a Parigi (cena all'Eliseo, 5 aprile 2004, Chirac e la Regina per il centenario dell'Entente cordiale) il menu era pensato sui gusti della Regina: foie gras e vini di Bordeaux, con lo Chateau d'Yquem tra i preferiti (Taste France). Il riassunto di Decanter dice che il menu era: foie gras con gelatina di Sauternes, quaglie ripiene di spugnole (morille) con patate Saladine, dolce Chambord al cioccolato e menta. Data precisa: 5 aprile 2004 (discorso di Chirac sul sito dell'Eliseo). Il 1985 Chateau Margaux citato da Nature in un riassunto non e' legato con certezza a questa cena.",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Foie gras con gelatina di Sauternes",
+   "Quaglie ripiene alle morille con patate Saladine",
+   "Dolce Chambord al cioccolato e menta"
+  ],
+  "fonti": [
+   "https://tastefrance.com/es/node/2666",
+   "https://www.decanter.com/wine-news/mouton-on-the-list-again-as-chirac-toasts-entente-102289/ (riassunto)",
+   "https://www.hellomagazine.com/royalty/465696/queenstatevisit/"
+  ],
+  "paese": "Francia",
+  "data": "2004-04",
+  "ospite": "Elisabetta II"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 10,
+  "esito": "confermata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Pagina Bonjour Paris riaperta: menu dello chef Guillaume Gomez con foie gras, agnello di Sisteron con verdure, formaggi (Rochefort, Reblochon), dolci estivi; sommelier: Sauternes e premier cru di Bordeaux, senza annate. La voce e' corretta. La data (6 giugno 2014) non e' scritta sulla pagina.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://bonjourparis.com/food-and-drink/le-diner-detat-a-tool-of-french-soft-power/"
+  ],
+  "paese": "Francia",
+  "data": "2014-06-06",
+  "ospite": "Elisabetta II e il principe Filippo"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 12,
+  "esito": "confermata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Scattidigusto (riaperto): il menu coincide con la voce (terrina in crosta, verdure farcite alla provenzale, sogliola con olandese, filetto alla Rossini con Perigueux, fragoline, souffle al cioccolato) e sui vini dice solo che il pasto inizio' con champagne, senza etichetta. Astice blu e caviale citati da altre fonti non risultano nel menu pubblicato. Nessun vino aggiuntivo trovato.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.scattidigusto.it/menu-trump-macron-ducasse-parigi"
+  ],
+  "paese": "Francia",
+  "data": "2017-07-13",
+  "ospite": "Donald e Melania Trump"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 12,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Cena dei leader del 28 giugno 2019 alla Osaka State Guest House. Pagine aperte (Associazione dei vini di Osaka e Kansai Wine, vini da fornitura locale): spumante Gomeisan Kitahata Delaware 2015 (Katashimo Wine Food, Osaka), rosso KOBE WINE Benediction 2016 (Kobe Minori no Kosha, Hyogo), grappa Budoka 35 gradi Delaware invecchiata in botte (Katashimo), liquore di prugna 'Umeshu Golden Party' (Kawachi Wine, Osaka). Dai riassunti del motore: brindisi con il sake Akishika 'Ikkan-zukuri' junmai daiginjo (Akishika Shuzo, Osaka), poi sake Suehiro 'Yamahai junmai ginjo' (Fukushima) e Akishika 'Nyukon no Itteki'; un Chateau Jun Koshu 2018 e lo spumante di sake 'Awa Sake' di Nanbu Bijin sono citati solo da blog. I siti del ministero (menu e vini) danno 403: non letti.",
+  "vini_corretti": [
+   {
+    "vino": "Gomeisan Kitahata Delaware (spumante)",
+    "cantina": "Katashimo Wine Food",
+    "annata": "2015",
+    "tipo": "bollicine",
+    "paese_vino": "Giappone",
+    "regione_vino": "Osaka"
+   },
+   {
+    "vino": "KOBE WINE Benediction",
+    "cantina": "Kobe Minori no Kosha",
+    "annata": "2016",
+    "tipo": "rosso",
+    "paese_vino": "Giappone",
+    "regione_vino": "Hyogo"
+   },
+   {
+    "vino": "Budoka 35 gradi Delaware (grappa invecchiata in botte)",
+    "cantina": "Katashimo Wine Food",
+    "annata": null,
+    "tipo": "distillato",
+    "paese_vino": "Giappone",
+    "regione_vino": "Osaka"
+   },
+   {
+    "vino": "Umeshu Golden Party (liquore di prugna)",
+    "cantina": "Kawachi Wine",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Giappone",
+    "regione_vino": "Osaka"
+   },
+   {
+    "vino": "Akishika Ikkan-zukuri junmai daiginjo (sake del brindisi)",
+    "cantina": "Akishika Shuzo",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Giappone",
+    "regione_vino": "Osaka"
+   },
+   {
+    "vino": "Yamahai junmai ginjo (sake)",
+    "cantina": "Suehiro Shuzo",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Giappone",
+    "regione_vino": "Fukushima"
+   }
+  ],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.osaka-winery.com/2020/06/28/g20%E6%99%A9%E9%A4%90%E4%BC%9A%E3%81%A7%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%B3%E6%8F%90%E4%BE%9B/",
+   "https://www.kansai-wine.com/single-post/2019/07/02/G20%E5%A4%A7%E9%98%AA%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88%E3%81%A7%E3%83%AF%E3%82%A4%E3%83%B3%E6%8F%90%E4%BE%9B",
+   "https://www.mofa.go.jp/mofaj/gaiko/g20/osaka19/jp/topics/foods_dinner_01.html (403, solo riassunto del motore)"
+  ],
+  "paese": "Giappone",
+  "data": "2019-06-28",
+  "ospite": "Leader del G20"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 11,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Per il pranzo di lavoro del 20 maggio 2023 al Grand Prince Hotel Hiroshima (12:10, circa 80 minuti; bevande curate dal sommelier Shinya Tasaki) il ministero degli Esteri giapponese (menu PDF, letto solo nel riassunto del motore perche' le pagine danno 403) elenca: umeshu Sakurao Selected Cask Aging (Sakurao Distillery, Hatsukaichi), vino bianco L'Orient Koshu Vigne de Nakagawa 2021 (Shirayuri Winery, Yamanashi), sake junmai daiginjo 35 Kamo Kinshu (Kanemitsu Shuzo, Higashihiroshima). Il piatto: cucina giapponese kaiseki (hassun, mukozuke, zuppa, grigliato, riso, dolce al matcha). Nota: la cena dei leader del 19 maggio all'Iwaso (Miyajima) ebbe altri vini (tra cui il rosso Fuji no Yume 2021 di Yamano-kyo Ota Winery) ed e' un altro evento.",
+  "vini_corretti": [
+   {
+    "vino": "L'Orient Koshu Vigne de Nakagawa",
+    "cantina": "Shirayuri Winery",
+    "annata": "2021",
+    "tipo": "bianco",
+    "paese_vino": "Giappone",
+    "regione_vino": "Yamanashi"
+   },
+   {
+    "vino": "Junmai daiginjo 35 Kamo Kinshu (sake)",
+    "cantina": "Kanemitsu Shuzo",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Giappone",
+    "regione_vino": "Hiroshima"
+   },
+   {
+    "vino": "Sakurao Selected Cask Aging (umeshu)",
+    "cantina": "Sakurao Distillery",
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Giappone",
+    "regione_vino": "Hiroshima"
+   }
+  ],
+  "piatti_corretti": [
+   "Hassun (antipasto)",
+   "Mukozuke (sashimi)",
+   "Nimono-wan (zuppa in brodo)",
+   "Yakimono (grigliato)",
+   "Shiizakana (piatto forte)",
+   "Riso e zuppa di miso",
+   "Parfait al matcha"
+  ],
+  "fonti": [
+   "https://www.mofa.go.jp/mofaj/ms/g7hs_s/page1_001699.html (403, riassunto del motore)",
+   "https://www.mofa.go.jp/mofaj/files/100506401.pdf (403, riassunto)"
+  ],
+  "paese": "Giappone",
+  "data": "2023-05-20",
+  "ospite": "Leader G7 e paesi invitati"
+ },
+ {
+  "file": "usa.json",
+  "indice": 0,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Piatti confermati dalla pagina della associazione: granchio del Maryland, filetto di manzo, patate waffle, fagiolini alle mandorle, insalata di indivia e crescione, brie, mousse al moka. Intrattenimento: Robert Merrill e i New Christy Minstrels (LBJ Library: solo i Minstrels). Il libro 'Wine and the White House' di Frederick Ryan e le carte della LBJ Library sono il posto dove cercare i vini.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1964-01-14",
+  "ospite": "Antonio Segni (presidente della Repubblica, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 1,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Piatti confermati: pompano della Florida ('Pompano Moro'), controfiletto di manzo arrosto, sedano brasato, asparagi, Charlotte Russe.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1965-04-20",
+  "ospite": "Aldo Moro (presidente del Consiglio, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 2,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Menu dei piatti non pubblicato (solo la torta di compleanno per i 69 anni di Saragat). Nessun vino trovato.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1967-09-19",
+  "ospite": "Giuseppe Saragat (presidente della Repubblica, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 3,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Del menu si sa solo la frase del brindisi di Colombo: salmone del fiume Columbia e filetto 'Potenza'. Nessun vino trovato.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1971-02-18",
+  "ospite": "Emilio Colombo (presidente del Consiglio, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 4,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Data confermata: cena di Stato del 17 aprile 1973 (programma della Nixon Library: dopo cena Frank Sinatra nella East Room); la data del 18 aprile di Wikipedia non regge. Menu e vini non trovati.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1973-04-17",
+  "ospite": "Giulio Andreotti (presidente del Consiglio, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 63,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Dopo la cena (25 marzo 1982, State Dining Room) cantarono Sinatra e Perry Como (foto WHHA). La Reagan Library ha un fascicolo 'State Dinner, President Pertini of Italy' in 4 parti, il contenuto non e' consultabile online. Menu e vini non trovati.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1982-03-25",
+  "ospite": "Sandro Pertini (presidente della Repubblica, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 64,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Piatti confermati dalla pagina WHHA: mozzarella alle erbe spedita dall'Italia, medaglioni di vitello alla piemontese, funghi porcini gratinati, gnocchi al jalapeno. Intrattenimento: il violinista Isaac Stern. Il cartoncino con i vini e' nella raccolta FOIA della Bush Library (solo su catalog.archives.gov, il cui robots.txt vieta l'accesso automatico: non scaricato, e il riferimento a Cossiga non compare nell'elenco aperto).",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1989-10-11",
+  "ospite": "Francesco Cossiga (presidente della Repubblica, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 65,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Piatti confermati dalla pagina WHHA: terrina di funghi primavera, mousseline al tartufo, corona di agnello, tartufini al cioccolato. La Bush Library ha il cartoncino del menu del 6 marzo 1990 (Cards-Menus, First Lady's Calligraphy Office, contenitore 27997-058), digitalizzato come PDF su catalog.archives.gov: non scaricato per il divieto di robots.txt, quindi i vini restano ignoti.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1990-03-06",
+  "ospite": "Giulio Andreotti (presidente del Consiglio, Italia)"
+ },
+ {
+  "file": "usa.json",
+  "indice": 66,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non trovati: la White House Historical Association (pagina aperta) riporta solo i piatti e dice che i vini non sono citati; stampa d'epoca (NYT, Washington Post) e archivi presidenziali non sono apribili senza abbonamento o danno 403; la ricerca web non ha dato liste di vini. Piatti confermati dalla pagina WHHA: zuppa di zucchine, agnello con polenta al basilico, funghi portabello e peperoni arrostiti, 'strawberry surprise' con crema bruciata al limone, torrone di mandorle e pistacchi in una gondola di castagne. Cena del 2 aprile 1996 nella East Room (8:37 di sera, brindisi di Clinton). Le pagine della Casa Bianca di Clinton con i vini non coprono questa data.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.whitehousehistory.org/press-room/press-timelines/italian-state-dinners-at-the-white-house"
+  ],
+  "paese": "Stati Uniti",
+  "data": "1996-04-02",
+  "ospite": "Oscar Luigi Scalfaro (presidente della Repubblica, Italia)"
+ },
+ {
+  "file": "area_nord.json",
+  "indice": 13,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Il Chateau Pavie 2005 non e' confermato da nessuna fonte aperta: Hart van Nederland (aperta) dice solo 'si e' servito un ottimo vino' senza nome; altre pagine olandesi (nieuws.nl, MAX) parlano del servizio ma non nominano vini; la pagina di Linda.nl e' 404. Vini_corretti vuoto = nessun vino confermato. Il sospetto e' che il 'Pavie' venga dal nome di un'enoteca dell'Aia (Pavie, Haags Wijnhuis) trovata dal motore di ricerca, quindi il dato va TOLTO. Piatti confermati (Hart van Nederland): tonno alla griglia con mousse di cipolle di Amsterdam, filetto di vitello con salsa di gallinacci e asparagi, tortina al cioccolato con fave tonka. Cena del 24 giugno 2025 (3 portate, servizio nel cristallo del matrimonio dei reali).",
+  "vini_corretti": [],
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.hartvannederland.nl/entertainment/evenementen/artikelen/zuid-holland-menu-diner-paleis-ten-bosch-navo",
+   "https://nieuws.nl/koningshuis/ronde-tafels-gedekt-voor-navo-diner-op-huis-ten-bosch",
+   "https://www.maxvandaag.nl/?p=168019"
+  ],
+  "paese": "Paesi Bassi",
+  "data": "2025-06-24",
+  "ospite": "Capi di Stato e di governo del vertice NATO"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 5,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Non verificabile: la pagina di Drinks Business (agosto 2026) risponde 403 e dal riassunto del motore non si capisce l'annata servita ne' se la cena sia del 14 luglio 2026 o di un altro anno (un altro testo della stessa testata parla di un 2025). La Grande Sendree 2012 di Drappier esiste (Gault&Millau la valuta 89/100, 55% pinot nero e 45% chardonnay) ma il legame con la cena resta una sola fonte, di parte (il produttore). Tenere la voce con avviso.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.thedrinksbusiness.com/2026/08/champagne-drappier-served-at-presidential-banquet/ (403)",
+   "https://fr.gaultmillau.com/en/wineries/drappier/drappier-grande-sendree-2012"
+  ],
+  "paese": "Francia",
+  "data": "2026-07-14",
+  "ospite": "Capi di Stato e di governo"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 8,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non verificabili. Date accertate: il dinner a Versailles fu la sera del 1 giugno 1961 alle 20 nella Galleria degli Specchi (cristalli Baccarat, porcellane di Sevres, vermeil di Napoleone; sito della Reggia, aperto), il piatto principale era un filetto di Charolais. La cena dell'Eliseo fu il 31 maggio. Le pagine di Versailles e dell'associazione culturale franco-americana non elencano i vini; Slate.fr (403) non apribile. La lista Riesling 1955 / Cheval Blanc 1953 / Corton Grancey 1953 / Lanson 1952 resta senza conferma e senza certezza di quale pasto sia.",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Filetto di Charolais (piatto principale, cena a Versailles del 1 giugno 1961)"
+  ],
+  "fonti": [
+   "https://en.chateauversailles.fr/discover/history/key-dates/kennedys-versailles",
+   "https://frenchamericancultural.org/2021/06/25/60-years-ago-the-kennedys-at-versailles/"
+  ],
+  "paese": "Francia",
+  "data": "1961-06",
+  "ospite": "John F. e Jacqueline Kennedy"
+ },
+ {
+  "file": "area_francese.json",
+  "indice": 16,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Nessun menu ne' vino trovato. AGI e LaPresse parlano del pranzo/cena di Stato all'Eliseo ma la pagina AGI da' 403 e non si apre; ricerche successive non danno liste di vini.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.agi.it/politica/news/2021-07-05/mattarella-macron-abbraccio-13155395/ (403)"
+  ],
+  "paese": "Francia",
+  "data": "2021-07-05",
+  "ospite": "Sergio Mattarella"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 4,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Non verificato in questo giro (nessuna fonte nuova cercata, budget di ricerche riservato alle voci piu' recenti): la voce poggia su un solo articolo di 163.com sul vino di Tonghua.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://m.163.com/dy/article/KTIH28E005429OWB.html (non riaperta)"
+  ],
+  "paese": "Cina",
+  "data": "1949-10-01",
+  "ospite": "Circa 800 invitati"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 5,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Vini non verificati. Dagli Archivi Nazionali (riassunto) il banchetto di benvenuto del 21 febbraio 1972 nella Grande Sala del Popolo aveva zuppa di pinne di squalo, funghi neri con senape verde, germogli di bambu'; il mao-tai e' attestato ai banchetti della Grande Sala (Holdridge) ma non datato con certezza al 21; lo spumante californiano di Nixon al commiato non trovato in nessuna fonte. Il brindisi televisivo dei due leader fu il 25 febbraio.",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Zuppa di pinne di squalo",
+   "Funghi neri con senape verde",
+   "Germogli di bambu' spugnosi"
+  ],
+  "fonti": [
+   "https://prologue.blogs.archives.gov/2011/07/20/whats-cooking-wednesdays-dinner-diplomacy-thaws-the-cold-war (riassunto)",
+   "https://www.nixonlibrary.gov/research/almanac/february-21-1972"
+  ],
+  "paese": "Cina",
+  "data": "1972-02",
+  "ospite": "Richard Nixon (presidente degli Stati Uniti)"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 14,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Data confermata: la cena di Stato al Palazzo Imperiale fu il 24 aprile 2014 (il 23 fu la cena privata di sushi da Jiro con Abe). ABC News (aperta): menu con consomme reale, orata rossa al vapore con champagne, cosciotto d'agnello arrosto, insalata di stagione, frutta e gelato a forma di monte Fuji; bevande a disposizione: sake, Hennessy e champagne Moet. Le foto della Casa Bianca confermano lo champagne versato, ma non l'etichetta (Moet e' citato solo dall'articolo).",
+  "vini_corretti": [
+   {
+    "vino": "Champagne (secondo ABC News, Moet)",
+    "cantina": "Moet & Chandon (non confermato)",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Sake (a disposizione)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Giappone",
+    "regione_vino": null
+   }
+  ],
+  "piatti_corretti": [
+   "Consomme reale",
+   "Orata rossa cotta al vapore con champagne",
+   "Cosciotto d'agnello arrosto",
+   "Insalata di stagione",
+   "Frutta e gelato a forma di monte Fuji"
+  ],
+  "fonti": [
+   "https://abcnews.com/International/president-obama-eating-japan/story?id=23454238",
+   "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/04/021-asia-1"
+  ],
+  "paese": "Giappone",
+  "data": "2014-04-24",
+  "ospite": "Barack Obama, visita di Stato"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 15,
+  "esito": "confermata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Data accertata: banchetto di Corte del 25 marzo 2025 per il presidente Lula e la moglie (prima visita di Stato con cerimonia al Palazzo Imperiale dal 2019; la principessa Aiko presente; abito 'informale' su richiesta brasiliana). Da Mynavi (aperta): antipasti di cucina giapponese e sake servito in calici di vetro Edo Kiriko; da ITmedia (aperta, citando NHK): antipasto con bastoncini di sushi (bo-zushi) ai frutti di mare. Nessun vino con nome trovato.",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Antipasti di cucina giapponese, tra cui sushi in stecca (bo-zushi) ai frutti di mare"
+  ],
+  "fonti": [
+   "https://news.mynavi.jp/article/20261002-5061630/",
+   "https://nlab.itmedia.co.jp/cont/articles/3397552/"
+  ],
+  "paese": "Giappone",
+  "data": "2025",
+  "ospite": "Presidente del Brasile e consorte, visita di Stato"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 16,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Nessun menu ne' vino trovato: le fonti italiane (Sky TG24, ambasciata) non lo riportano; il sito del ministero giapponese e della Corte non lo pubblicano (pranzo ridotto, solo delegazioni). Una ricerca in giapponese non ha dato nulla.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://tg24.sky.it/mondo/2025/03/04/mattarella-giappone-imperatore-naruhito-incontro-tokyo"
+  ],
+  "paese": "Giappone",
+  "data": "2025-03-04",
+  "ospite": "Sergio Mattarella (presidente della Repubblica italiana), con la figlia Laura"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 21,
+  "esito": "integrata",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Data e luogo corretti: la cena ufficiale fu l'8 novembre 2023 (non il 7) nella Sala degli Ospiti (Yeongbingwan) della Casa Blu (Cheongwadae), Seul, dopo il vertice. Menu coreano: japchae ai funghi, pesce okdom (tilefish) di Jeju alla griglia, galbijjim di corte (costine brasate); brindisi con una bevanda coreana di omija (schisandra) e 'vino italiano' senza nome (Newsseoul, aperto). Nessuna etichetta trovata.",
+  "vini_corretti": [
+   {
+    "vino": "Vino italiano (etichetta non indicata)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Italia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Liquore di omija (schisandra) per il brindisi",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": "Corea del Sud",
+    "regione_vino": null
+   }
+  ],
+  "piatti_corretti": [
+   "Japchae ai funghi",
+   "Okdom (tilefish) di Jeju alla griglia",
+   "Galbijjim di corte (costine brasate)"
+  ],
+  "fonti": [
+   "https://newsseoul.co.kr/news/view/1065584406916155",
+   "https://www.newsis.com/view/NISX20231108_0002514462"
+  ],
+  "paese": "Corea del Sud",
+  "data": "2023-11-07",
+  "ospite": "Sergio Mattarella (presidente della Repubblica italiana), visita di Stato"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 23,
+  "esito": "corretta",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Piatti verificati su The Quint (aperto): shorba al coriandolo, aloo tikki con palak papdi, zarkhez zameen (verdura di stagione cotta nel suo succo), dal Raisina; carne: raan-ali-shaan (agnello marinato) e salmone rosa speziato cajun cotto nel tandoor; dolci: torta di mele e nocciole con caramello salato, malpua rabri roll. Nessuna fonte parla di bevande alcoliche: quasi certamente cena senza alcol.",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Shorba al coriandolo",
+   "Aloo tikki con palak papdi",
+   "Zarkhez zameen (verdura di stagione cotta nel suo succo)",
+   "Dal Raisina",
+   "Raan-ali-shaan (agnello marinato)",
+   "Salmone rosa speziato cajun cotto nel forno di argilla",
+   "Torta di mele e nocciole con caramello salato",
+   "Malpua rabri roll"
+  ],
+  "fonti": [
+   "https://www.thequint.com/amp/story/news/india/rashtrapati-bhavan-in-all-its-grandeur-hosts-the-president-trump"
+  ],
+  "paese": "India",
+  "data": "2020-02-25",
+  "ospite": "Donald Trump, visita ufficiale"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 24,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Non riaperta: la pagina Deccan Herald da' 403. Resta la voce originale (brindisi con succo di frutta); nessun vino.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.deccanherald.com/india/toast-wine-not-juice-state-2527982 (403)"
+  ],
+  "paese": "India",
+  "data": "2010-11-08",
+  "ospite": "Barack Obama e Michelle Obama"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 25,
+  "esito": "integrata",
+  "affidabilita_nuova": "alta",
+  "dettaglio": "Cena del 5 ottobre 2026 a Rashtrapati Bhavan (Business Today, aperto): zuppa di ortica selvatica ladakhi (Za Thuk), insalata Labo-Na Tsonma, antipasti (Kimb Chaat, Nadur kebab con Dooyn Chetin, Phorok Nangka), piatti (Chaman Qaliya, Haakh, Dum Olav, Tsok Wangun), pulao con Mujj Chatni, pane Sheermal e Katlam, dolci (Shufta, Phirin, Phaymer) e frutta. Bevande: solo Kahwa, tè al burro ladakhi (Gur Gur Chai) e tè di rosa selvatica: niente vino ne' alcol.",
+  "vini_corretti": [],
+  "piatti_corretti": [
+   "Za Thuk (zuppa di ortica selvatica del Ladakh con piselli e miglio tostato)",
+   "Labo-Na Tsonma (insalata con labo, chhurpi, kalari, mela secca, noci, capperi selvatici)",
+   "Kimb Chaat",
+   "Nadur kebab con Dooyn Chetin",
+   "Phorok Nangka (raviolo del Ladakh)",
+   "Chaman Qaliya",
+   "Haakh",
+   "Dum Olav",
+   "Tsok Wangun",
+   "Pulao Kana Gucch con Mujj Chatni",
+   "Pane Sheermal e Katlam",
+   "Shufta, Phirin, Phaymer (dolce di orzo del Ladakh)",
+   "Frutta fresca"
+  ],
+  "fonti": [
+   "https://www.businesstoday.in/india/story/from-nadur-kebab-to-gur-gur-chai-inside-president-droupadi-murmus-kashmir-ladakh-feast-for-swiss-president-parmelin-559773-2026-10-06"
+  ],
+  "paese": "India",
+  "data": "2026-10",
+  "ospite": "Guy Parmelin (presidente della Confederazione svizzera)"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 28,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Nessun menu: la pagina ufficiale gg.ca ha solo il brindisi; il governatore generale ospitante era David Johnston, la cena fu il 27 giugno 2017 a Rideau Hall. Fonti ufficiali indicano come politica dell'ente vini canadesi VQA (Niagara e Okanagan), ma i vini di questa sera non sono nominati.",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://gg.ca/en/node/4569"
+  ],
+  "paese": "Canada",
+  "data": "2017-06-27",
+  "ospite": "Sergio Mattarella (presidente della Repubblica italiana), visita di Stato"
+ },
+ {
+  "file": "area_mondo.json",
+  "indice": 30,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Data e evento chiariti: il ricevimento 'Friends of Canada' fu il 21 febbraio 2017 al Museo Vasa di Stoccolma, ospitato dal governatore generale David Johnston e da Sharon Johnston, con re Carlo XVI Gustavo, regina Silvia, principe Carlo Filippo e principessa Sofia e circa 400 invitati; chef Louis Charest, ingredienti canadesi e svedesi. La cena di gala reale del 20 febbraio e' un altro evento. I vini (otto, tutti canadesi) e il Painted Rock Merlot 2013 non sono verificabili: Vancouver Sun (403).",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.gg.ca/en/node/4385",
+   "https://royalwatcherblog.com/2017/02/22/canadian-state-visit-to-sweden-day-2/"
+  ],
+  "paese": "Canada",
+  "data": "2017-02",
+  "ospite": "Re Carlo XVI Gustavo e famiglia reale svedese (cena ricambio)"
+ },
+ {
+  "file": "area_nord.json",
+  "indice": 17,
+  "esito": "corretta",
+  "affidabilita_nuova": "media",
+  "dettaglio": "Piatti verificati su Dagbladet (aperto), cena di gala del 24 marzo 2026, quattro portate: asparagi bianchi e verdi con tartufo e formaggio 'Gullsporen'; trota di montagna (fjellorret) leggermente affumicata con uova di coregone e lompe di patate; agnello con zucca, spugnole e crema di cipolla, jus al rosmarino e aglio nero; ribes nero con rotolo e gelato al cacao. Correzione: non 'salmerino artico' ma trota di montagna. Vini non citati (il sito della Casa Reale da' 429).",
+  "vini_corretti": null,
+  "piatti_corretti": [
+   "Asparagi bianchi e verdi, tartufo, formaggio 'Gullsporen'",
+   "Trota di montagna (fjellorret) leggermente affumicata, uova di coregone, lompe di patate",
+   "Agnello, zucca con spugnole e crema di cipolla, jus al rosmarino e aglio nero",
+   "Ribes nero, rotolo (rullekake) e gelato al cacao"
+  ],
+  "fonti": [
+   "https://www.dagbladet.no/kjendis/nevnte-ikke-dette/84415298"
+  ],
+  "paese": "Norvegia",
+  "data": "2026-03-24",
+  "ospite": "Re Filippo e regina Matilde (Belgio)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 19,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Nessun menu ne' vino trovato: la pagina del diario della Presidenza irlandese da' 403; Irish Times parla solo dei discorsi. Cena di Stato del 14 febbraio 2018 alle 19.30 ('President hosts a State Dinner').",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://president.ie/en/diary/details/president-hosts-a-state-dinner-in-honour-of-president-of-italy-h.e.-sergio (403)",
+   "https://www.irishtimes.com/news/politics/italian-president-says-cultural-bonds-key-to-common-european-future-1.3392417"
+  ],
+  "paese": "Irlanda",
+  "data": "2018-02-14",
+  "ospite": "Sergio Mattarella (Presidente della Repubblica Italiana)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 21,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Nessun menu ne' vino trovato. Confermata la cena del 19 maggio 2024 offerta dai coniugi Higgins a Mattarella, alla figlia Laura e alla delegazione (pagina 403, dati dal riassunto).",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://president.ie/diary/details/president-hosts-a-dinner-for-h.e-mr-sergio-mattarella-president-of-italy (403)"
+  ],
+  "paese": "Irlanda",
+  "data": "2024-05-19",
+  "ospite": "Sergio Mattarella (Presidente della Repubblica Italiana)"
+ },
+ {
+  "file": "area_sud_uk.json",
+  "indice": 30,
+  "esito": "non verificabile",
+  "affidabilita_nuova": "bassa",
+  "dettaglio": "Hola (aperto) conferma cena di gala con circa 150 invitati al Palazzo dei Duchi di Braganza a Guimaraes, offerta dal presidente Rebelo de Sousa, con il fado di Carminho dopo cena; nessun menu ne' vino. Nessuna fonte portoghese cercata (budget).",
+  "vini_corretti": null,
+  "piatti_corretti": null,
+  "fonti": [
+   "https://www.hola.com/realeza/casa_espanola/2016112890031/reyes-espana-cena-gala-portugal/"
+  ],
+  "paese": "Portogallo",
+  "data": "2016-11-28",
+  "ospite": "Felipe VI e Letizia (Re di Spagna)"
+ }
+]

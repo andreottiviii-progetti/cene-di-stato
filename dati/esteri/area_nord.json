@@ -1,0 +1,664 @@
+[
+  {
+    "paese": "Germania",
+    "data": "2023-03-29",
+    "ospitante": "Frank-Walter Steinmeier (Presidente federale) e Elke Büdenbender",
+    "ospite": "Re Carlo III e regina Camilla (Regno Unito)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Schloss Bellevue, Berlino (circa 130 ospiti)",
+    "piatti": [
+      "Gebeizter Karpfen mit Erfurter Brunnenkresse",
+      "Kraftbrühe vom Heckrind mit Weidehuhn und Baumpilz",
+      "Backpflaume mit Ostfriesischem Schwarztee und Sandgebäck (dessert; il testo dice quattro portate ma ne elenca tre)"
+    ],
+    "vini": [
+      {"vino": "Pinot brut Winzersekt", "cantina": "Weingut Mohr, Lorch", "annata": 2017, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Rheingau"},
+      {"vino": "Geheimrat 'J' Riesling Sekt", "cantina": "Sekthaus Wegeler, Oestrich", "annata": 2015, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Rheingau"},
+      {"vino": "Pinot brut Sekt", "cantina": "Weingut Stigler, Ihringen", "annata": 2015, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Baden"},
+      {"vino": "Hochheimer Kirchenstück Riesling Spätlese trocken", "cantina": "Weingut Domdechant Werner, Hochheim", "annata": 2003, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Rheingau"},
+      {"vino": "Oppenheimer Kreuz Spätburgunder trocken", "cantina": "Weingut Kühling-Gillot, Bodenheim", "annata": 2013, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Rheinhessen"},
+      {"vino": "Ahr 7 Spätburgunder Likörwein (stile porto)", "cantina": "Cuvée comune di 7 aziende VDP dell'Ahr (Nelles, J.J. Adeneuer, Deutzerhof, Kreuzberg, Meyer-Näkel, Burggarten, Stodden)", "annata": 2019, "tipo": "fortificato", "paese_vino": "Germania", "regione_vino": "Ahr"}
+    ],
+    "fonti": [
+      "https://www.winesofgermany.com/news-media/news/news/487/bankett-weinauswahl-f%C3%BCr-k%C3%B6nig-charles-iii-und-k%C3%B6nigin-camilla",
+      "https://schiller-wine.blogspot.com/2023/04/king-charles-and-queen-consort-attended.html",
+      "https://www.berliner-zeitung.de/article/333063",
+      "https://www.hogapage.de/nachrichten/panorama/leute/staatsbankett-f%C3%BCr-charles-iii-wer-kocht-f%C3%BCr-den-k%C3%B6nig"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Elenco dei vini pubblicato dal Deutsches Weininstitut (ente di promozione, comunicato del 30/3/2023) e ripreso dal blog di settore schiller-wine (elenco dei 6 vini completo di aziende). Lo chef di Bellevue Jan-Göran Barth preparò due proposte di menù, scelta dall'ospite con il capo del protocollo. Le fonti non dicono quale spumante fosse la variante analcolica. Già noto a FONTI_ESTERE_2.md, qui con il menù completo."
+  },
+  {
+    "paese": "Germania",
+    "data": "2015-06-24",
+    "ospitante": "Joachim Gauck (Presidente federale) e Daniela Schadt",
+    "ospite": "Regina Elisabetta II e principe Filippo (Regno Unito)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Schloss Bellevue, Berlino",
+    "piatti": [],
+    "vini": [
+      {"vino": "Saulheimer Chardonnay Réserve trocken", "cantina": "Weingut Thörle, Saulheim", "annata": 2014, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Rheinhessen"},
+      {"vino": "Rummel Spätburgunder trocken", "cantina": "Weingut Rummel, Landau-Nussdorf", "annata": 2012, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Pfalz"},
+      {"vino": "Freiburg Schlossberg Spätburgunder Weißherbst Beerenauslese", "cantina": "Weingut Stigler, Ihringen", "annata": 2013, "tipo": "dolce", "paese_vino": "Germania", "regione_vino": "Baden"}
+    ],
+    "fonti": [
+      "https://schiller-wine.blogspot.com/2015/07/the-wines-queen-elizabeth-ii-was-served.html?m=0",
+      "https://www.bundespraesident.de/SharedDocs/Reden/EN/JoachimGauck/Reden/2015/150624-Queen-Staatsbankett.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "I vini vengono dal blog di settore schiller-wine (luglio 2015), che parla di 'State Dinner, Berlin' senza data; la data del 24/6/2015 e il luogo vengono dal discorso di Gauck sul sito della presidenza. Piatti non trovati. Gli stessi produttori (Thörle Chardonnay Réserve, Stigler Beerenauslese) compaiono anche nei menù-tipo del documento ottenuto con accesso agli atti (vedi voci 'esempio non datato'), segno che sono scelte ricorrenti."
+  },
+  {
+    "paese": "Germania",
+    "data": "2015-06-25",
+    "ospitante": "Autorità della città di Francoforte (non precisato nella fonte)",
+    "ospite": "Regina Elisabetta II (Regno Unito)",
+    "occasione": "Pranzo in onore della regina durante la visita di Stato",
+    "luogo": "Römer (municipio storico), Francoforte sul Meno",
+    "piatti": [],
+    "vini": [
+      {"vino": "Riesling Sekt", "cantina": "Weingut der Stadt Frankfurt", "annata": null, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Hessen (Francoforte)"},
+      {"vino": "Assmannshäuser Höllenberg Spätburgunder Natur", "cantina": "Hessische Staatsweingüter Kloster Eberbach", "annata": 1953, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Rheingau (dedotto da Assmannshausen: la fonte non lo scrive)"},
+      {"vino": "Victoriaberg Goldstück Riesling Beerenauslese", "cantina": "Weingut Prinz von Hessen", "annata": 2011, "tipo": "dolce", "paese_vino": "Germania", "regione_vino": "Rheingau (dedotto: la fonte non lo scrive)"}
+    ],
+    "fonti": [
+      "https://schiller-wine.blogspot.com/2015/07/the-wines-queen-elizabeth-ii-was-served.html?m=0"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "La fonte dice solo 'un giovedì' della visita: il 25/6/2015 era giovedì (data dedotta). Un Spätburgunder del 1953 servito a un pranzo ufficiale è l'annata più vecchia trovata in tutta l'area nord. Piatti non trovati."
+  },
+  {
+    "paese": "Germania",
+    "data": "2015-06",
+    "ospitante": "Simon McDonald (ambasciatore britannico a Berlino)",
+    "ospite": "Regina Elisabetta II",
+    "occasione": "Garden party dell'ambasciatore britannico (non è una cena di Stato; messo per completezza)",
+    "luogo": "Berlino",
+    "piatti": [],
+    "vini": [
+      {"vino": "Königin Victoria-Berg Riesling trocken", "cantina": "Weingut Joachim Flick", "annata": 2013, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Rheingau"}
+    ],
+    "fonti": [
+      "https://schiller-wine.blogspot.com/2015/07/the-wines-queen-elizabeth-ii-was-served.html?m=0"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Evento organizzato dall'ambasciata britannica, non dal governo tedesco: usarlo solo come contorno."
+  },
+  {
+    "paese": "Germania",
+    "data": "2013-06-19",
+    "ospitante": "Angela Merkel (Cancelliera)",
+    "ospite": "Barack Obama e Michelle Obama (Stati Uniti)",
+    "occasione": "Cena ufficiale del governo federale durante la visita a Berlino (non banchetto del Presidente federale)",
+    "luogo": "Orangerie di Schloss Charlottenburg, Berlino (circa 250 ospiti)",
+    "piatti": [
+      "Weißer Spargel und Zitronenschaum mit Saiblingskaviar und Sauerampfer",
+      "Kabeljau mit Schmorgurken, Creme von Staudensellerie und Estragon",
+      "Königsberger Klopse vom Kalb, Muskatblütenbrösel, Rote-Bete-Apfel-Salat und Stampfkartoffeln",
+      "Bienenstich mit Aprikosensorbet"
+    ],
+    "vini": [
+      {"vino": "Riesling Sekt trocken", "cantina": "Weingut Dreissigacker, Bechtheim", "annata": 2011, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Rheinhessen"},
+      {"vino": "Weissburgunder trocken", "cantina": "Weingut Markus Schneider, Ellerstadt", "annata": 2012, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Pfalz"},
+      {"vino": "Kaitui Sauvignon Blanc trocken", "cantina": "Weingut Markus Schneider, Ellerstadt", "annata": 2012, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Pfalz"},
+      {"vino": "Wunderwerk Spätburgunder trocken", "cantina": "Weingut Dreissigacker, Bechtheim", "annata": 2009, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Rheinhessen"},
+      {"vino": "Bechtheimer Heiligkreuz Rieslaner Beerenauslese", "cantina": "Weingut Dreissigacker, Bechtheim", "annata": 2011, "tipo": "dolce", "paese_vino": "Germania", "regione_vino": "Rheinhessen"}
+    ],
+    "fonti": [
+      "https://schiller-wine.blogspot.com/2013/06/the-wines-chancelor-merkel-served.html",
+      "https://www.meininger.de/meiningers-weinwelt/news/barack-obama-geniesst-weine-deutscher-weingueter",
+      "https://www.berliner-zeitung.de/article/344409"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Menù e vini scelti dallo chef Tim Raue. Elenco completo dal blog schiller-wine; la rivista Meininger (pagina che dà 403 ai programmi, letta solo nel riassunto del motore) conferma che i vini venivano da Dreissigacker e Markus Schneider. Il blog scrive anche 'Riesling Sekt brut' e 'Kaitui/Katui': nomi non uniformi."
+  },
+  {
+    "paese": "Germania",
+    "data": "2015-06-07",
+    "ospitante": "Angela Merkel (Cancelliera), vertice G7",
+    "ospite": "Capi di Stato e di governo del G7",
+    "occasione": "Cene del vertice G7 (non è un banchetto di Stato; messo per completezza)",
+    "luogo": "Schloss Elmau, Baviera",
+    "piatti": [],
+    "vini": [
+      {"vino": "Ursprung (cuvée di Cabernet Sauvignon, Merlot e Portugieser)", "cantina": "Weingut Markus Schneider, Ellerstadt", "annata": 2013, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Pfalz"}
+    ],
+    "fonti": [
+      "https://www.rheinpfalz.de/lokal/bad-duerkheim_artikel,-kreis-und-quer-schneider-rotwein-beim-g7-gipfel-_arid,328711.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "L'articolo del giornale locale Die Rheinpfalz è scritto prima del vertice: dice che il vino è stato scelto per le cene dei capi (7-8 giugno 2015) e che la quantità non era ancora confermata. Non conferma che sia stato davvero servito. Data: primo giorno del vertice."
+  },
+  {
+    "paese": "Germania",
+    "data": null,
+    "ospitante": "Non indicato nel documento (titolo del file: 'Auswahl Menü Empfänge'); probabilmente la presidenza federale, ma non verificato",
+    "ospite": null,
+    "occasione": "Menù-tipo con vini per ricevimenti ('Beispielveranstaltungen mit Weinbegleitung'), esempio n. 1 di 5, senza data né ospite",
+    "luogo": null,
+    "piatti": [
+      "Spargelsalat",
+      "Aufgeschäumte Erbsenmilch",
+      "Sauerbraten vom Fleckvieh mit Braunschweiger Mumme, Beelitzer Spargel und Spätzle-Rhabarbertörtchen",
+      "Holunderblüte, Zitronenverbene und Erdbeere"
+    ],
+    "vini": [
+      {"vino": "Rüdesheimer Bischofsberg Riesling Auslese trocken", "cantina": "Weingut Wegeler, Oestrich", "annata": 2005, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Rheingau"},
+      {"vino": "Grand Duc Spätburgunder trocken", "cantina": "Weingut Deutzerhof, Mayschoß", "annata": 2011, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Ahr"},
+      {"vino": "Retzstadter Langenberg Silvaner brut", "cantina": "Weingut Rudolf May, Retzstadt", "annata": 2012, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Franken"}
+    ],
+    "fonti": [
+      "https://media.frag-den-staat.de/files/foi/923225/auswahl-men.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "PDF di 4 pagine pubblicato su FragDenStaat (richiesta n. 923225), creato il 25/7/2024 da Word ('Auswahl_Menü_Empfänge.doc'). Non dice data, ospiti né ente; gli stessi vini del 2013-2016 fanno pensare a eventi tra il 2014 e il 2019, ma è una deduzione. Accompagnamento analcolico previsto (Verjus, Kombucha). Dati molto precisi ma da non attribuire a una cena di Stato precisa senza una seconda richiesta di accesso agli atti."
+  },
+  {
+    "paese": "Germania",
+    "data": null,
+    "ospitante": "Non indicato (vedi esempio n. 1)",
+    "ospite": null,
+    "occasione": "Menù-tipo con vini per ricevimenti, esempio n. 2 di 5, senza data né ospite",
+    "luogo": null,
+    "piatti": [
+      "Tomatensalat",
+      "Spinatschaumsüppchen und Wachtelei",
+      "Weidelamm mit geräucherter Paprika, Bohnen und Maisgrießschnitte",
+      "Fürst Pückler"
+    ],
+    "vini": [
+      {"vino": "Saulheimer Chardonnay Réserve trocken", "cantina": "Weingut Thörle, Saulheim", "annata": 2016, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Rheinhessen"},
+      {"vino": "AnnA Rotwein trocken", "cantina": "Weingut Seeger, Leimen bei Heidelberg", "annata": 2015, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Baden"},
+      {"vino": "Freiburg Schloßberg Spätburgunder Weißherbst Beerenauslese", "cantina": "Weingut Stigler, Ihringen", "annata": 2013, "tipo": "dolce", "paese_vino": "Germania", "regione_vino": "Baden"}
+    ],
+    "fonti": [
+      "https://media.frag-den-staat.de/files/foi/923225/auswahl-men.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "Stessa fonte e stessi limiti dell'esempio n. 1. Il dolce 'Fürst Pückler' e lo Stigler 2013 tornano anche in altri esempi del documento."
+  },
+  {
+    "paese": "Germania",
+    "data": null,
+    "ospitante": "Non indicato (vedi esempio n. 1)",
+    "ospite": null,
+    "occasione": "Menù-tipo con vini per ricevimenti, esempio n. 3 di 5, senza data né ospite",
+    "luogo": null,
+    "piatti": [
+      "Gefüllter Maultaschenteig mit jungem Spinat und aufgeschäumter Spargelmilch",
+      "Rinderrücken, grüne Erbsen und Pfifferlinge",
+      "Rhabarber, Rose und Butterstreusel"
+    ],
+    "vini": [
+      {"vino": "Gondorfer Gäns Riesling QbA trocken", "cantina": "Weingut Lubentiushof, Gondorf", "annata": 2015, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Mosel"},
+      {"vino": "'S' Cabernet Sauvignon QbA trocken", "cantina": "Weingut Spiess, Bechtheim", "annata": 2018, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Rheinhessen"}
+    ],
+    "fonti": [
+      "https://media.frag-den-staat.de/files/foi/923225/auswahl-men.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "Stessa fonte e stessi limiti dell'esempio n. 1. Il vino del 2018 data il menù a dopo il 2018."
+  },
+  {
+    "paese": "Germania",
+    "data": null,
+    "ospitante": "Non indicato (vedi esempio n. 1)",
+    "ospite": null,
+    "occasione": "Menù-tipo con vini per ricevimenti, esempio n. 4 di 5 (stagione autunno-inverno), senza data né ospite",
+    "luogo": null,
+    "piatti": [
+      "Gebeizter Rehrücken mit Zuckerrübe, geschmorter Wirsingrippe, Birne und Portulak",
+      "In Rebenholz geräucherter Heilbutt mit Apfel und Schwarzwurzel",
+      "Weidegans 'Brust & Keule' mit Dörrobstreduktion, Blaukraut und kleinem Kartoffelkloß",
+      "Lebkuchen und Rumkirsche mit dunkler Schokolade"
+    ],
+    "vini": [
+      {"vino": "Ihringer Fohrenberg Grauburgunder 'M' trocken", "cantina": "Weingut Stigler, Ihringen", "annata": 2014, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Baden"},
+      {"vino": "Ikarus QbA trocken", "cantina": "Weingut Hensel, Bad Dürkheim", "annata": 2011, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Pfalz"},
+      {"vino": "Ahr 6 Spätburgunder Likörwein", "cantina": "Gemeinschaftscuvée Ahrwinzer", "annata": 2001, "tipo": "fortificato", "paese_vino": "Germania", "regione_vino": "Ahr"}
+    ],
+    "fonti": [
+      "https://media.frag-den-staat.de/files/foi/923225/auswahl-men.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "Stessa fonte e stessi limiti dell'esempio n. 1. Il tipo del vino 'Ikarus' (rosso) è dedotto: il documento scrive solo 'QbA trocken'."
+  },
+  {
+    "paese": "Germania",
+    "data": null,
+    "ospitante": "Non indicato (vedi esempio n. 1)",
+    "ospite": null,
+    "occasione": "Menù-tipo per un ricevimento con finger food ('Empfang'), esempio n. 5 di 5, senza data né ospite",
+    "luogo": null,
+    "piatti": [
+      "Kalter Gurkensud",
+      "Brathering, gelbe Bete und Himbeere",
+      "CornDog 'Veggie'",
+      "Gebackener Sauerbraten",
+      "Küchlein 'Askalonzwiebel und Bergkäse'",
+      "Kleine Rinderboulette mit Honigsenf-Dip",
+      "Rinderbratwurst, Spitzkohlwickel und Senfkornpüree",
+      "Lammhüfte und geschmortes Fruchtgemüse",
+      "Meeräsche und Pfifferlings-Graupen",
+      "Kleiner königlicher Klops",
+      "Ziegenfrischkäse und Früchtebrot",
+      "Pralinen, Fürst Pückler, Kirschkaltschale, weiße Schokolade und Aprikose"
+    ],
+    "vini": [
+      {"vino": "Spätburgunder Crémant", "cantina": "Villa Hochdörffer", "annata": null, "tipo": "bollicine", "paese_vino": "Germania", "regione_vino": "Pfalz"},
+      {"vino": "Merlot trocken", "cantina": "Weingut Zähringer", "annata": null, "tipo": "rosso", "paese_vino": "Germania", "regione_vino": "Baden"},
+      {"vino": "Weißwein-Cuvée", "cantina": "Cambium Compagnie", "annata": null, "tipo": "bianco", "paese_vino": "Germania", "regione_vino": "Sachsen"}
+    ],
+    "fonti": [
+      "https://media.frag-den-staat.de/files/foi/923225/auswahl-men.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "Stessa fonte e stessi limiti dell'esempio n. 1. Qui le annate non ci sono. La voce 'kleiner königlicher Klops' (polpettina 'reale') fa pensare a un ospite reale, ma è solo un indizio."
+  },
+  {
+    "paese": "Paesi Bassi",
+    "data": "2026-06-17",
+    "ospitante": "Re Willem-Alexander e regina Máxima",
+    "ospite": "Imperatore Naruhito e imperatrice Masako (Giappone)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Palazzo Reale, Amsterdam (circa 240 ospiti)",
+    "piatti": [
+      "Koningskrab met preimousse en venkelvinaigrette",
+      "Champignonconsommé met gestoofd kalfsvlees en shiitake-paddenstoelen",
+      "Rundvleesfilet met saliejus, asperges, haricots verts en aardappelsavarin",
+      "Amandelcake met kersenbloesemsaus"
+    ],
+    "vini": [
+      {"vino": "Margaux", "cantina": "Non indicata (la fonte scrive solo 'Margaux 2005')", "annata": 2005, "tipo": "rosso", "paese_vino": "Francia", "regione_vino": "Bordeaux (Margaux)"},
+      {"vino": "La Grande Dame", "cantina": "Veuve Clicquot (dedotto dal nome: la fonte non la scrive)", "annata": 2015, "tipo": "bollicine", "paese_vino": "Francia", "regione_vino": "Champagne"}
+    ],
+    "fonti": [
+      "https://www.hola.com/cocina/20260617907959/la-familia-real-de-holanda-sirve-cena-exclusiva-emperadores-japon-cangrejo-consome-ternera/",
+      "https://nieuws.nl/koningshuis/koningskrab-en-rundvlees-op-menu-tijdens-staatsbanket",
+      "https://blauwbloed.eo.nl/royaltynieuws/inkomend-staatsbanket-japan-nederland"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "I piatti sono confermati da due giornali olandesi; i vini sono in una sola fonte (rivista spagnola Hola, 18/6/2026), senza cantine. Il sito della casa reale olandese non pubblica né menù né vini. La data compare nel programma ufficiale (royal-house.nl)."
+  },
+  {
+    "paese": "Paesi Bassi",
+    "data": "2025-12-11",
+    "ospitante": "Re Willem-Alexander e regina Máxima",
+    "ospite": "Presidente Alexander Stubb e signora (Finlandia)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Palazzo Reale, Amsterdam",
+    "piatti": [
+      "Gebakken coquilles met macadamianoten",
+      "Heldere wildbouillon met fazant",
+      "Kalfsmedaillon met truffelsaus",
+      "IJstaartje van biscuit met chocoladesaus"
+    ],
+    "vini": [
+      {"vino": "Diversi vini bianchi francesi (non precisati)", "cantina": null, "annata": null, "tipo": "bianco", "paese_vino": "Francia", "regione_vino": null},
+      {"vino": "Champagne", "cantina": "Ruinart", "annata": null, "tipo": "bollicine", "paese_vino": "Francia", "regione_vino": "Champagne"}
+    ],
+    "fonti": [
+      "https://nieuws.nl/koningshuis/coquilles-en-fazant-op-het-menu-van-fins-staatsbanket"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Notizia ANP ripresa da nieuws.nl. Nessuna annata. Il motore di ricerca riporta anche una pagina di Linda.nl sullo stesso banchetto (non letta: dà errore)."
+  },
+  {
+    "paese": "Paesi Bassi",
+    "data": "2025-06-24",
+    "ospitante": "Re Willem-Alexander e regina Máxima",
+    "ospite": "Capi di Stato e di governo del vertice NATO",
+    "occasione": "Cena reale per il vertice NATO (non è un banchetto di Stato)",
+    "luogo": "Oranjezaal, Paleis Huis ten Bosch, L'Aia",
+    "piatti": [
+      "Gegrilde tonijn met een mousse van Amsterdamse uitjes, gemarineerde groenten, een crème van bieslook en een uitje",
+      "Kalfsfilet met een saus van cantharellen, asperges, groenten en aardappeltjes",
+      "Chocoladetaartje met tonkabonen, karamel en vanillesaus"
+    ],
+    "vini": [
+      {"vino": "Saint-Émilion Grand Cru classé", "cantina": "Château Pavie", "annata": 2005, "tipo": "rosso", "paese_vino": "Francia", "regione_vino": "Bordeaux (Saint-Émilion)"}
+    ],
+    "fonti": [
+      "https://www.hartvannederland.nl/entertainment/evenementen/artikelen/zuid-holland-menu-diner-paleis-ten-bosch-navo",
+      "https://www.linda.nl/lifestyle/eten-recept/menu-koninklijk-diner-navo-top/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Il menù viene da Hart van Nederland (che dice solo 'è stato servito un ottimo vino'). Il Château Pavie 2005 compare solo nel riassunto del motore di ricerca della pagina di Linda.nl, che io non sono riuscito ad aprire (errore 404): da ricontrollare a mano prima di usarlo."
+  },
+  {
+    "paese": "Paesi Bassi",
+    "data": "2016-11",
+    "ospitante": "Re Willem-Alexander e regina Máxima",
+    "ospite": "Re Filippo e regina Matilde (Belgio)",
+    "occasione": "Banchetto di Stato (visita 28-30 novembre 2016)",
+    "luogo": "Palazzo Reale, Amsterdam",
+    "piatti": [
+      "Gerookte forelmousse en gemarineerde zalm met haringkuit, daikon-kers, mierikswortelsaus en dille",
+      "Runderbouillon met groentechinoise, royale en kruiden",
+      "Gebraden rode patrijs met calvadossaus, gemengde groenten en aardpeerpuree",
+      "Gekarameliseerde peer met ijs met VOC-kruiden, gepofte rijst en melkchocolade",
+      "Mokka"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.vrt.be/vrtnws/nl/2016/11/29/staatsbanket_op_kostenvanwillem-alexanderfotosenweetjes-1-2830963/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Vini non citati dalla fonte (televisione pubblica belga VRT). Giorno esatto non indicato (di solito il banchetto è la prima sera della visita)."
+  },
+  {
+    "paese": "Norvegia",
+    "data": "2014-05-12",
+    "ospitante": "Re Harald V e regina Sonja",
+    "ospite": "Presidente Shimon Peres (Israele)",
+    "occasione": "Cena di gala della visita di Stato",
+    "luogo": "Palazzo Reale (Slottet), Oslo",
+    "piatti": [
+      "Menù kosher per gli ospiti israeliani (piatti non elencati)"
+    ],
+    "vini": [
+      {"vino": "Vino kosher (non precisato)", "cantina": "Golan Heights Winery", "annata": null, "tipo": "non_noto", "paese_vino": "Israele", "regione_vino": "Alture del Golan (territorio occupato)"}
+    ],
+    "fonti": [
+      "https://www.nettavisen.no/nyheter/slottet-serverte-vin-fra-okkuperte-territorier/s/12-95-6810493"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Il vino fece notizia: la casa reale si scusò per aver servito vino prodotto nelle Alture del Golan. L'articolo è del 15/5/2014 e parla di 'lunedì sera': la data del 12/5/2014 è dedotta. Unico vino di una cena di palazzo norvegese trovato in tutta la ricerca."
+  },
+  {
+    "paese": "Norvegia",
+    "data": "2024-10-15",
+    "ospitante": "Re Harald V e regina Sonja",
+    "ospite": "Presidente Alexander Stubb e signora (Finlandia)",
+    "occasione": "Cena di gala della visita di Stato",
+    "luogo": "Palazzo Reale (Slottet), Oslo, Store spisesal (193 coperti)",
+    "piatti": [
+      "Villbjørnebær med rosmarin-is",
+      "Lammesadel med byggotto"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.vg.no/rampelys/i/yEm07A/gallamiddag-paa-slottet"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Menù incompleto (solo due piatti riportati dal giornale). La pagina VG dice 'martedì sera' senza data: il 15/10/2024 viene dalla ricerca precedente (FONTI_ESTERE_2.md). Vini non citati."
+  },
+  {
+    "paese": "Norvegia",
+    "data": "2026-03-24",
+    "ospitante": "Re Harald V e regina Sonja",
+    "ospite": "Re Filippo e regina Matilde (Belgio)",
+    "occasione": "Cena di gala della visita di Stato",
+    "luogo": "Palazzo Reale (Slottet), Oslo, Store spisesal (184 coperti)",
+    "piatti": [
+      "Agnello (dal riassunto: piatto principale)",
+      "Salmerino artico (røye)",
+      "Dessert di bacche"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.dagbladet.no/kjendis/nevnte-ikke-dette/84415298",
+      "https://www.kongehuset.no/presse/pressemeldinger/statsbesok-fra-belgia-meny"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Voce ricavata dal riassunto del motore di ricerca e da FONTI_ESTERE_2.md (che aveva aperto Dagbladet): il testo originale dei piatti non l'ho riletto. Il sito della casa reale pubblica un comunicato 'Meny' per ogni cena, ma mi ha risposto sempre 429 (troppe richieste): riprovare più avanti. Vini non citati dalla stampa."
+  },
+  {
+    "paese": "Norvegia",
+    "data": "2025-10-23",
+    "ospitante": "Re Harald V e regina Sonja",
+    "ospite": "Parlamentari dello Storting",
+    "occasione": "Cena annuale di palazzo per il Parlamento (Stortingsmiddag), tradizione dal 1906",
+    "luogo": "Palazzo Reale (Slottet), Oslo",
+    "piatti": [
+      "Potetlompe med røkt ørret, sikrogn, pepperrotkrem, agurk og syltet rødløk",
+      "Norsk wagyu med estragonmajones og sprø kantarell- og soppchips (antipasto)",
+      "Elg fra Sikkilsdalen med potet, gresskarpuré, spisskål, grillet purre og saus med sennep, morkel og sitron",
+      "Villplommer fra Bygdø Kongsgård med surdeigsis"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.nationen.no/arets-stortingsmiddag-dette-far-de-servert-pa-slottet/s/5-148-809910"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Il giornale Nationen non cita vini né bevande. Occasione interna, non diplomatica: utile come confronto con le cene di palazzo."
+  },
+  {
+    "paese": "Svezia",
+    "data": "2018-11-13",
+    "ospitante": "Re Carlo XVI Gustavo e regina Silvia",
+    "ospite": "Presidente Sergio Mattarella e figlia Laura (Italia)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Palazzo Reale, Stoccolma",
+    "piatti": [
+      "Salmone",
+      "Formaggi",
+      "Mousse al caramello salato"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://royalcentral.co.uk/?p=111765",
+      "https://www.kungahuset.se/arkiv/tal/2018-11-13-h.m.-konungens-tal-vid-statsbankett-i-samband-med-statsbesok-fran-italien"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Unico banchetto con ospite italiano trovato nell'area. Menù riportato solo in parte da un sito di notizie sui reali; la corte svedese pubblica il discorso del Re ma non il menù di quell'anno. Vini non trovati."
+  },
+  {
+    "paese": "Svezia",
+    "data": "2022-04-07",
+    "ospitante": "Re Carlo XVI Gustavo e regina Silvia",
+    "ospite": "Corpo diplomatico, Riksdag, governo, autorità, scienza, sport, imprese e cultura",
+    "occasione": "Cena ufficiale al Palazzo Reale",
+    "luogo": "Palazzo Reale, Stoccolma",
+    "piatti": [
+      "Steamed Norwegian king crab, marinated kohlrabi, grapefruit and aromatic herbs",
+      "Baked Icelandic monkfish, fresh lumpfish roe, butter-baked white asparagus, Sandefjord sauce and chives",
+      "Braised spring lamb from Mälardalen, lamb gravy with wild garlic and glazed celeriac",
+      "Lemon meringue, citrus sorbet, juniper berry oil, last year's elderflower, fennel pollen and French meringue"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.kungahuset.se/english/archive/news/2022-04-07-official-dinner-at-the-royal-palace"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Il sito della corte descrive porcellane, bicchieri e argenteria ma non dice nulla sui vini. Menù pubblicato per intero, quindi la corte svedese pubblica i piatti e non i vini."
+  },
+  {
+    "paese": "Svezia",
+    "data": "2023-09-15",
+    "ospitante": "Re Carlo XVI Gustavo e regina Silvia",
+    "ospite": "Capi di Stato nordici (Danimarca, Norvegia, Finlandia, Islanda) ed eredi al trono",
+    "occasione": "Banchetto per il giubileo dei 50 anni di regno",
+    "luogo": "Sala di Stato (Rikssalen), Palazzo Reale, Stoccolma",
+    "piatti": [
+      "Tartelette with green peas, tenderstem broccoli, broad beans, dill, buttermilk and horseradish",
+      "Pike-perch from Lake Mälaren and langoustines from Bohuslän with heads of dill, fennel and tomato",
+      "Saddle of venison from Södermanland with juniper berries, autumn mushrooms, celeriac and spruce shoot oil",
+      "Arctic raspberry from Norrbotten with vanilla, toasted almonds and browned butter"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.kungahuset.se/english/archive/news/2023-09-15-jubilee-banquet-at-the-royal-palace"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Nessun vino indicato dalla corte. Il Re propose un brindisi."
+  },
+  {
+    "paese": "Svezia",
+    "data": "2026-10-19",
+    "ospitante": "Re Carlo XVI Gustavo e regina Silvia",
+    "ospite": "Presidente Tharman Shanmugaratnam e signora (Singapore)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Palazzo Reale, Stoccolma",
+    "piatti": [
+      "Sedano rapa con tartufo del Gotland (terrina cotta lentamente, vinaigrette di mela e balsamico, burro nocciola, nocciole tostate)",
+      "Rombo ripieno con dragoncello, mais, pomodori e cipolline, salsa al burro con birra e pomodoro",
+      "Sella di renna di Vilhelmina con terrina di funghi, verdure invernali, ginepro, mirtilli rossi, salsa di midollo di renna e Madeira, topinambur arrostiti con formaggio di siero svedese",
+      "Mirtilli marinati con gelato alla panna acida e germogli di abete, timo e torta al burro nocciola"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.stuttgarter-zeitung.de/panorama/rentier-trueffel-fichtensprossen-was-beim-galadinner-in-schweden-auf-der-speisekarte-stand-79589304.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Menù tradotto in italiano da un articolo tedesco. Nessun vino citato (il Madeira è un ingrediente della salsa)."
+  },
+  {
+    "paese": "Svezia",
+    "data": "2025-12-10",
+    "ospitante": "Fondazione Nobel, con il Re e la famiglia reale presenti",
+    "ospite": "Premi Nobel 2025 e circa 1.300 invitati",
+    "occasione": "Banchetto Nobel (NON è una cena di Stato: messo per confronto)",
+    "luogo": "Sala Blu (Blå hallen), Municipio di Stoccolma",
+    "piatti": [
+      "Zuppa di porcini con insalata di funghi svedesi coltivati, formaggio Almnäs Tegel, olio di zenzero e tartufo nero d'inverno",
+      "Rombo ripieno di capesante e kelp zuccherino, sedano rapa glassato al levistico, patate e cipolle bianche alla noce moscata",
+      "Sorbetto di prugnolo (blackthorn)"
+    ],
+    "vini": [
+      {"vino": "Blanc de Noirs Grand Cru", "cantina": "Eric Rodez, Champagne", "annata": null, "tipo": "bollicine", "paese_vino": "Francia", "regione_vino": "Champagne"},
+      {"vino": "Immelen (cuvée di Solaris 87%, Souvignier Gris, Muscaris)", "cantina": "Kullabergs Vingård", "annata": 2022, "tipo": "bianco", "paese_vino": "Svezia", "regione_vino": "Skåne (Kullaberg)"}
+    ],
+    "fonti": [
+      "https://www.kullabergs.se/blog/immelen-2022-served-at-the-nobel-banquet-2025",
+      "https://www.nobelprize.org/uploads/2025/12/banquet-programme-2025.pdf"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Fonte del vino svedese: comunicato dell'azienda Kullabergs (blog della cantina), quindi fonte di parte. Il vino svedese era la prima volta di un vino fermo svedese al banchetto. Lo champagne e i piatti vengono dal riassunto del motore di ricerca del programma ufficiale (il sito del Nobel risponde 403 ai programmi, non aggirato). La lista completa dei vini del banchetto (di solito 4-5) non l'ho potuta leggere: il sito Nobel pubblica ogni anno menù e vini con annate, è la fonte più ricca della Svezia."
+  },
+  {
+    "paese": "Finlandia",
+    "data": "2016-05-10",
+    "ospitante": "Presidente Sauli Niinistö",
+    "ospite": "Granduca Enrico e granduchessa Maria Teresa (Lussemburgo)",
+    "occasione": "Cena della visita di Stato",
+    "luogo": "Palazzo Presidenziale, Helsinki (circa 110 ospiti)",
+    "piatti": [
+      "Consommé de Topinambour aux Shiitakés / Brioche de Topinambour",
+      "Tartare d'Asperges et Saint Jacques Grillée",
+      "Lavaret Gratiné aux Légumes Racines, Croquette de Risotto aux Agrumes / Sauce de Betteraves Rouges",
+      "Parfait aux Mûres des Marais et Tarte aux Myrtilles / Sauce au Chocolat au Lait"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.presidentti.fi/en/news/dinner-in-honour-of-the-state-visit-of-the-grand-duke-of-luxembourg-10-may-2016"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "La presidenza finlandese pubblica il menù ma non i vini."
+  },
+  {
+    "paese": "Finlandia",
+    "data": "2025-03-04",
+    "ospitante": "Presidente Alexander Stubb e Suzanne Innes-Stubb",
+    "ospite": "Re Federico X e regina Maria (Danimarca)",
+    "occasione": "Cena di gala della visita di Stato",
+    "luogo": "Palazzo Presidenziale, Helsinki",
+    "piatti": [
+      "Creamy Sunchoke Soup",
+      "Apple Salad with Sea Buckthorn",
+      "Sliced Reindeer Roast with Marinated Salsify and Pickled Wild Mushrooms",
+      "Char-grilled Lavaret with Fennel Ragout",
+      "Tartlet of Cauliflower and Peas",
+      "Vanilla and Cranberry Mousse with Poppy Seed Cake and Browned Butter Ice Cream",
+      "Coffee"
+    ],
+    "vini": [],
+    "fonti": [
+      "http://www.presidentti.fi/en/gala-dinner-hosted-by-the-president-of-the-republic-of-finland-and-mrs-innes-stubb-in-honour-of-the-state-visit-by-their-majesties-the-king-and-queen-of-denmark-at-the-presidential-palace-on-tuesday-4"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Menù ufficiale senza vini. I nomi dei sovrani danesi li ho ricavati dal titolo della pagina (re e regina di Danimarca)."
+  },
+  {
+    "paese": "Finlandia",
+    "data": "2025-10-07",
+    "ospitante": "Presidente Alexander Stubb e Suzanne Innes-Stubb",
+    "ospite": "Presidente Halla Tómasdóttir e Björn Skúlason (Islanda)",
+    "occasione": "Cena di gala della visita di Stato",
+    "luogo": "Palazzo Presidenziale, Helsinki",
+    "piatti": [
+      "Cream of Ceps with Pickled Ceps and Pear",
+      "Pepper Cured Lavaret with Pickled Cucumber and Herb Salad",
+      "Reindeer Fillet Glazed with Spruce with Roasted Autumn Vegetables, Swede Purée and Gravy",
+      "Apple Oatmeal Pastry with Cream of Sea Buckthorn Berry, Marinated Green Apple and Apple Mousse",
+      "Coffee"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.presidentti.fi/en/gala-dinner-hosted-by-the-president-of-the-republic-of-finland-and-mrs-innes-stubb-in-honour-of-the-state-visit-by-her-excellency-mrs-halla-tomasdottir-president-of-iceland-and-mr-bjorn-skulason-at-t/"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Menù ufficiale senza vini."
+  },
+  {
+    "paese": "Finlandia",
+    "data": "2026-04-28",
+    "ospitante": "Presidente Alexander Stubb e Suzanne Innes-Stubb",
+    "ospite": "Presidente Alar Karis e Sirje Karis (Estonia)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Palazzo Presidenziale, Helsinki",
+    "piatti": [
+      "Jerusalem artichoke soup",
+      "Confit of rainbow trout with asparagus",
+      "Herb-scented chicken with false morels, lemon-thyme sauce and parsnip purée",
+      "Redcurrant mousse with gently stewed rhubarb and strawberry sorbet",
+      "Coffee"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.presidentti.fi/en/state-banquet-hosted-by-the-president-of-the-republic-of-finland-and-mrs-innes-stubb-in-honour-of-the-state-visit-by-president-of-estonia-alar-karis-and-mrs-sirje-karis-at-the-presidential-palace-on-t/"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Menù ufficiale senza vini."
+  },
+  {
+    "paese": "Finlandia",
+    "data": "2026-06-10",
+    "ospitante": "Presidente Alexander Stubb e Suzanne Innes-Stubb",
+    "ospite": "Presidente William Ruto e Rachel Ruto (Kenya)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Palazzo Presidenziale, Helsinki",
+    "piatti": [
+      "Tomato Consommé Seasoned with Fennel and Ginger",
+      "Lightly Smoked Trout Seasoned with Lemon Thyme, Horseradish Cream",
+      "Rillette of Lamb with Grilled Vegetables, Rhubarb Sauce",
+      "Blueberry Tartlet with Raspberry Sorbet and Blueberry Meringue",
+      "Coffee"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.presidentti.fi/en/state-banquet-hosted-by-the-president-of-the-republic-of-finland-and-mrs-innes-stubb-in-honour-of-the-state-visit-by-president-of-kenya-william-ruto-and-mrs-rachel-ruto-at-the-presidential-palace-on-w/"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Menù ufficiale senza vini."
+  }
+]

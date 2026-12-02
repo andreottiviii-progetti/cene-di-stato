@@ -1,0 +1,331 @@
+[
+ {
+  "paese": "Cile",
+  "data": "2016-11-22",
+  "ospitante": "Michelle Bachelet (Presidente del Cile)",
+  "ospite": "Xi Jinping (Presidente della Cina), visita di Stato",
+  "occasione": "Cena di Stato in onore del presidente cinese",
+  "luogo": "Palacio de La Moneda, Santiago",
+  "piatti": [
+   "Camarones marinados al ají verde con salmón marinado (gamberi marinati al peperoncino verde con salmone marinato)",
+   "Filete de congrio dorado a la plancha con salsa de locos (filetto di grongo dorato alla piastra con salsa di locos, mollusco cileno)"
+  ],
+  "vini": [
+   {
+    "vino": "vini non specificati nell'estratto",
+    "cantina": "Akana Wines",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Cile",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://vlex.cl/vid/vino-chino-chileno-xi-653924021"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Articolo a pagamento letto solo in parte: dice che i vini erano della cantina Akana Wines (sino-cilena) ma il testo disponibile non elenca etichette né annate. La data è dedotta dalla data dell'articolo (24/11/2016, 'el martes')."
+ },
+ {
+  "paese": "Nuova Zelanda",
+  "data": "2014-11-20",
+  "ospitante": "Sir Jerry Mateparae (Governatore Generale)",
+  "ospite": "Xi Jinping (Presidente della Cina) e Peng Liyuan, visita di Stato",
+  "occasione": "Banchetto di Stato in onore del presidente cinese",
+  "luogo": "Government House, Wellington",
+  "piatti": [
+   "Waikanae crab entrée (antipasto di granchio di Waikanae, con avocado e aragosta in camicia; altri piatti non letti)"
+  ],
+  "vini": [
+   {
+    "vino": "Wairau Reserve Sauvignon Blanc",
+    "cantina": "Saint Clair Family Estate",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Marlborough"
+   },
+   {
+    "vino": "vino non specificato",
+    "cantina": "Kumeu River",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Auckland"
+   },
+   {
+    "vino": "vino non specificato",
+    "cantina": "GreyStone",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Waipara (Canterbury)"
+   }
+  ],
+  "fonti": [
+   "https://saintclair.co.nz/blogs/saint-clair-family-estate/top-saint-clair-wine-for-china-s-top-boss"
+  ],
+  "tipo_fonte": "cantina",
+  "affidabilita": "media",
+  "note": "[aperta] Blog della cantina Saint Clair: i vini erano di Saint Clair, Kumeu River e GreyStone; solo il Wairau Reserve Sauvignon Blanc è nominato, abbinato al granchio (il blog cita la 2013 come preferita del presidente, ma non dice quale annata sia stata servita). Il menù ufficiale su gg.govt.nz non è stato letto (pagina bloccata, 403)."
+ },
+ {
+  "paese": "Filippine",
+  "data": "2014-04-28",
+  "ospitante": "Benigno Aquino III (Presidente delle Filippine)",
+  "ospite": "Barack Obama (Presidente degli Stati Uniti), visita di Stato",
+  "occasione": "Cena di Stato in onore del presidente americano",
+  "luogo": "Palazzo Malacañang, Manila",
+  "piatti": [
+   "Lobster carpaccio in kilawin style, sprouts, fern greens, calamansi jam (carpaccio di astice alla kilawin con germogli, felci e marmellata di calamansi)",
+   "Seafood stew di gamberi di fiume, capesante e cozze affumicate in salsa dolce di banana e pomodoro-coriandolo",
+   "Red-dotted lapu-lapu (cernia) con crosta di noci pili, purè di zucca e verdure al latte di cocco",
+   "Costata di manzo americano marinata a citronella e annatto (inasal), purè di zucca, verdure di Batangas",
+   "Gelato cocco-litchi con pasta di mango e macapuno",
+   "Caffè o tè"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://philstar.com/headlines/2014/04/28/1317091/obama-get-taste-filipino-food-state-dinner"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Il menù rilasciato da Malacañang non cita vini. L'ospitante è dedotto dal contesto (Aquino era presidente nel 2014); la pagina non lo nomina. La data esatta della cena è dedotta dall'articolo del 28/4/2014."
+ },
+ {
+  "paese": "Indonesia",
+  "data": "2025-05-28",
+  "ospitante": "Prabowo Subianto (Presidente dell'Indonesia)",
+  "ospite": "Emmanuel Macron (Presidente della Francia), visita di Stato",
+  "occasione": "Banchetto di Stato in onore del presidente francese",
+  "luogo": "Istana Negara, Giacarta",
+  "piatti": [
+   "Sari laut Jimbaran: ikan cod hitam, kerang scallop, salad sayuran acar gaya Bali (merluzzo nero e capesante con insalata di verdure in agrodolce alla balinese)",
+   "Sop Banjar: kaldu ayam dari Kalimantan Selatan, kue kentang, soun, daun seledri (zuppa di pollo del Kalimantan meridionale con crocchette di patate, vermicelli e sedano)",
+   "Daging sapi maranggi: wagyu panggang dengan ketumbar dan kecap, nasi bakar berbumbu (manzo wagyu arrosto con coriandolo e salsa di soia dolce, riso arrostito speziato)",
+   "Kopi Mandheling Sumatra e kue cokelat dengan mousse hazelnut, sorbet markisa (caffè Mandheling e torta al cioccolato con mousse alla nocciola, sorbetto di frutto della passione)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://investortrust.id/national/67826/seskab-teddy-tegaskan-tak-ada-minuman-beralkohol-ini-menu-jamuan-prabowo-dan-macron",
+   "https://news.detik.com/berita/d-7940735/istana-pastikan-minuman-di-gala-dinner-prabowo-dan-macron-bukan-alkohol"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperta] Nessun alcol: il brindisi è stato fatto con sidro di mele spumante 100% succo (sull'etichetta 'no alcohol'), più succo d'arancia e di guava. Il Segretario di Gabinetto e la presidenza hanno smentito che fosse vino (il video era diventato virale). Due pagine aperte e concordi sul sidro; il menù dei piatti viene da una sola (investortrust)."
+ },
+ {
+  "paese": "Indonesia",
+  "data": "2025-08-11",
+  "ospitante": "Prabowo Subianto (Presidente dell'Indonesia)",
+  "ospite": "Dina Boluarte (Presidente del Perù), visita ufficiale",
+  "occasione": "Pranzo di lavoro (non banchetto di Stato formale) in onore della presidente peruviana",
+  "luogo": "Istana Merdeka, Giacarta",
+  "piatti": [
+   "Selada ayam Bali (insalata di pollo alla balinese)",
+   "Scallop lodeh (capesante in zuppa di verdure al latte di cocco)",
+   "Gulai barramundi (barramundi al curry giavanese-sumatrano)",
+   "Merah delima (dolce 'rubino', dessert tradizionale di ghiaccio e tapioca rossa)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.merdeka.com/peristiwa/read/8020419/sajian-khas-nusantara-menu-spesial-prabowo-untuk-jamuan-makan-untuk-presiden-peru-di-istana-merdeka"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Solo bevande analcoliche: succo di anguria, succo d'arancia, caffè, tè e sidro di mele spumante analcolico. È un pranzo di lavoro, non un banchetto di Stato: tenerlo a parte se serve solo la categoria 'cena di Stato'."
+ },
+ {
+  "paese": "Vietnam",
+  "data": "2016-09-06",
+  "ospitante": "Tran Dai Quang (Presidente del Vietnam)",
+  "ospite": "Francois Hollande (Presidente della Francia), visita di Stato",
+  "occasione": "Pranzo/banchetto ufficiale in onore del presidente francese",
+  "luogo": "Centro Congressi Internazionale, Hanoi",
+  "piatti": [
+   "Nem e insalata (involtini primavera e insalata)",
+   "Zuppa di abalone",
+   "Polpette di granchio reale (scelte dallo chef come piatto tipicamente vietnamita)",
+   "Filetto di vitello rosolato in padella",
+   "Frutta, caffè e tè"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://baonghean.vn/en/print/10113797.html"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] La pagina parla di 'reception'/banchetto a metà giornata del 6/9/2016 (data dedotta dalla data dell'articolo). Cita solo caffè e tè, nessun vino. Ospitante dedotto dal testo (Tran Dai Quang era con Hollande)."
+ },
+ {
+  "paese": "Vietnam",
+  "data": "2017",
+  "ospitante": "Tran Dai Quang (Presidente del Vietnam)",
+  "ospite": "Imperatore Akihito del Giappone e imperatrice Michiko, visita di Stato",
+  "occasione": "Banchetto di Stato in onore dell'imperatore giapponese",
+  "luogo": "Hanoi",
+  "piatti": [
+   "Nộm bưởi tôm (insalata di pomelo e gamberi)",
+   "Cơm chiên ngũ sắc (riso fritto ai cinque colori)",
+   "altri 8 piatti non elencati nella fonte (in tutto 10 portate)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://baonghean.vn/en/tom-tit-co-trong-thuc-don-quoc-yen-cua-viet-nam-10128674.html"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Articolo del 3/3/2017 che riassume i menù dei banchetti di Stato vietnamiti: del banchetto per l'imperatore giapponese riporta solo due piatti su dieci; per Obama 2016 cita 'grilled mantis shrimp mango salad' (insalata di canocchie alla griglia e mango) e per Hollande la torta Phu The. Nessun vino citato. Il dettaglio sul menù di Obama e di Hollande non basta per una scheda separata."
+ },
+ {
+  "paese": "Vietnam",
+  "data": "2017-11-10",
+  "ospitante": "Tran Dai Quang (Presidente del Vietnam)",
+  "ospite": "21 capi di Stato e di governo del vertice APEC",
+  "occasione": "Banchetto di gala dei leader del vertice APEC (non bilaterale)",
+  "luogo": "Da Nang",
+  "piatti": [
+   "Nem cua bể (involtini fritti di granchio di mare)",
+   "Nem cuốn tươi (involtini freschi)",
+   "Nộm hoa chuối (insalata di fiore di banano)",
+   "Cá vược hấp ngũ vị (branzino al vapore alle cinque spezie)",
+   "Vịt quay da giòn (anatra arrosto a pelle croccante)",
+   "Chè khoai tím (dolce di patata dolce viola)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://znews.vn/thuc-don-yen-tiec-thet-dai-nguyen-thu-quoc-gia-co-gi-dac-biet-post985051.html"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Menù raccontato dalla chef Ánh Tuyết (articolo del 31/8/2019). Esclusi di proposito pinna di squalo, abalone e nido di rondine, per la tutela dei mari. La pagina non dà la data (10/11/2017 è la data del vertice APEC Da Nang, ricavata dal contesto, non dalla pagina) né vini."
+ },
+ {
+  "paese": "Thailandia",
+  "data": "2022-11-17",
+  "ospitante": "Prayut Chan-o-cha (Primo ministro della Thailandia) e governo thailandese",
+  "ospite": "Leader delle economie APEC e coniugi",
+  "occasione": "Cena di gala dei leader APEC 2022 (non bilaterale)",
+  "luogo": "Sala conferenze della Marina Reale (Royal Thai Navy Auditorium), Bangkok",
+  "piatti": [
+   "Krathong thong: cestino dorato con crema e uova di storione del Progetto Reale Doi Inthanon (amuse-bouche)",
+   "Khao soi con vermicelli croccanti del nord (crispy khao soi rice noodle)",
+   "Crocchette di gamberi di fiume al tom yum di Ayutthaya",
+   "Wagyu di Korat alla brace con salsa piccante (jaew)",
+   "Pollo di Betong marinato alla griglia",
+   "Yam yai: insalata thai con 9 verdure biologiche",
+   "Massaman curry di manzo (Pon Yang Kham) di stile di palazzo con vino rosso thailandese nella salsa",
+   "Ratatouille di verdure thai",
+   "Cernia perla biologica di Phuket con salsa tom kha",
+   "Riso al gelsomino di Thung Kula Ronghai e 9 tipi di riso integrale",
+   "Millefoglie Moh Gaeng (dolce di taro e semi di loto), sorbetto al frutto della passione",
+   "Piccola pasticceria: Khanom Dara Tong, budino di pandan, macaron al litchi, Khanom Mali, cioccolato di Chiang Mai con brandy thai e galanga nera",
+   "Frutta thai di stagione; tè Fleur du Nord e caffè di Nan"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nationthailand.com/thailand/general/40022034",
+   "https://www.bangkokbiznews.com/politics/1037625"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperta] Due pagine aperte e concordi sul menù (Nation Thailand in inglese, Bangkok Biz News in thai). Nessun vino elencato: solo tè e caffè; il vino rosso thai è solo ingrediente del massaman. Non è un banchetto di Stato bilaterale ma una cena di gala per i leader APEC. Il nome del primo ministro è indicato dal contesto (Prayut era PM), non dalle pagine."
+ },
+ {
+  "paese": "Filippine",
+  "data": "2026-03-03",
+  "ospitante": "Ferdinand Marcos Jr. (Presidente delle Filippine)",
+  "ospite": "Lee Jae Myung (Presidente della Corea del Sud), visita di Stato",
+  "occasione": "Banchetto di Stato in onore del presidente sudcoreano",
+  "luogo": "Palazzo Malacañang, Manila",
+  "piatti": [
+   "Chicken inasal (pollo affumicato alla brace)",
+   "Adobong baka (costine di manzo brasate all'adobo, dal Luzon)",
+   "Ginataang lapu-lapu (cernia al latte di cocco)",
+   "Asin sa buyo caramel (dolce caramello salato-dolce)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://djournal.kr/news/article.html?no=25123"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Articolo coreano che cita 'una selezione' di 4 piatti, non il menù completo. Nessuna bevanda citata. Per la visita di Luxon (18/4/2024) esiste il banchetto ma nessuna fonte aperta dà menù o vini; per Xi (20/11/2018) servizio di Shangri-La, 4 portate, taho e tè al crisantemo (solo riassunto del motore, pagina non aperta)."
+ },
+ {
+  "paese": "Nuova Zelanda",
+  "data": "2002-02-25",
+  "ospitante": "Governatore Generale della Nuova Zelanda (nome non indicato nelle pagine aperte)",
+  "ospite": "Regina Elisabetta II e Principe Filippo, visita reale per il Giubileo d'oro",
+  "occasione": "Banchetto di Stato per il Giubileo d'oro (270 invitati)",
+  "luogo": "Wellington",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Sauvignon Blanc",
+    "cantina": "Mount Nelson",
+    "annata": 2000,
+    "tipo": "bianco",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Marlborough"
+   },
+   {
+    "vino": "Pinot Noir",
+    "cantina": "Ata Rangi",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Nuova Zelanda",
+    "regione_vino": "Martinborough"
+   }
+  ],
+  "fonti": [
+   "https://nzherald.co.nz/business/a-taste-for-life-at-the-top/BTJRBUCFQ4FJOAENJOUNJPUTDU",
+   "https://www.royal.uk/state-dinner-wellington-new-zealand-25-february-2002"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Articolo NZ Herald del 3/3/2002 sui vini del banchetto (due etichette); il sito royal.uk (aperto) conferma il discorso della regina alla cena di Stato di Wellington del 25/2/2002 ma non elenca menù né vini. Piatti non trovati. L'ospitante non è nominato nelle pagine; la regione di Mount Nelson (Marlborough) è indicata da me e non dalla fonte."
+ },
+ {
+  "paese": "Nuova Zelanda",
+  "data": "2016-11-06",
+  "ospitante": "Dame Patsy Reddy (Governatrice Generale)",
+  "ospite": "Re Guglielmo Alessandro dei Paesi Bassi e regina Maxima, visita di Stato",
+  "occasione": "Cena di Stato in onore dei sovrani olandesi",
+  "luogo": "Sala da ballo di Government House, Wellington",
+  "piatti": [
+   "Heirloom tomato consommé (consommé di pomodori antichi)",
+   "Meyer vintage Gouda twice-baked soufflé (soufflé di Gouda stagionato cotto due volte)",
+   "Brill fillets, smoked eel and horseradish, watercress mayonnaise and spring vegetables (filetti di rombo chiodato con anguilla affumicata, rafano, maionese al crescione e verdure primaverili)",
+   "Buffalo yoghurt panna cotta, elderflower jelly and new season berries (panna cotta di yogurt di bufala, gelatina di fiori di sambuco e frutti di bosco)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://nzherald.co.nz/nz/warm-wellington-welcome-for-visiting-king-and-queen-of-netherlands/UIL3VRK5HOQ3GYX6ZJEIBTBJFQ"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Articolo NZ Herald del 7/11/2016 ('last night'): data dedotta. I vini non sono citati nell'articolo. La pagina ufficiale gg.govt.nz/node/719 (cena di Stato per i sovrani olandesi) è bloccata (403) e potrebbe contenere i vini: da recuperare per altra via."
+ },
+ {
+  "paese": "Perù",
+  "data": "2024-11-15",
+  "ospitante": "Dina Boluarte (Presidente del Perù)",
+  "ospite": "Leader delle economie APEC (tra cui Biden e Xi Jinping)",
+  "occasione": "Cena di gala di chiusura dell'APEC 2024 (non bilaterale)",
+  "luogo": "Palacio de Gobierno (Casa de Pizarro), Lima",
+  "piatti": [
+   "Menù basato su quinua, ceviche e fusione sino-peruviana (cucina chifa); piatti singoli non elencati",
+   "Menù degustazione anche vegetariani e halal"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.larepublica.co/ocio/la-comida-para-biden-y-xi-jinping-en-el-cierre-del-apec-3999393",
+   "https://www.exitosanoticias.pe/politica/cena-gala-apec-2024-asi-fueron-reacciones-lideres-economicos-espectaculo-peru-n139011/amp"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Due pagine aperte e concordi su ospitante, sede (Palacio de Gobierno) e data (venerdì 15/11/2024), ma entrambe senza piatti precisi né vini: l'articolo di La República descrive solo il tipo di cucina e le opzioni dietetiche, l'altro parla di 'piatti tipici peruviani' e 'bevande tipiche' non nominate. Menù e vini restano da trovare presso Cancelleria/Andina."
+ }
+]

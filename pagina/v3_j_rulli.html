@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le cene di Stato · bozza J rulli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--giallo:#ffd400;--nero:#111;--rosso:#e4002b;--bianco:#fff;--H:40px}
+*{box-sizing:border-box}
+html{background:var(--giallo)}
+body{margin:0;background:var(--giallo);color:var(--nero);font:17px/1.4 "Rubik",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,.d{font-family:"Bowlby One","Arial Black",sans-serif;font-weight:400}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rosso);outline-offset:2px}
+.su{display:flex;justify-content:space-between;align-items:baseline;padding:10px 16px 8px}
+.su h1{margin:0;font-size:19px;letter-spacing:.01em}
+.su span{font-weight:700;font-size:16px}
+.su i{font-style:normal;display:none}
+#elenco{display:none}
+/* la macchina */
+#macchina{background:var(--nero);padding:10px 12px 12px;margin:0 8px}
+.rulli{display:grid;grid-template-columns:27fr 45fr 28fr;gap:6px}
+.et{color:var(--giallo);font-weight:700;font-size:13px;letter-spacing:.12em;text-align:center;padding-bottom:4px}
+.fin{height:calc(var(--H)*3);background:#000;color:#fff;overflow:hidden;position:relative;touch-action:none;cursor:ns-resize;user-select:none;-webkit-user-select:none;isolation:isolate}
+.fin::before{content:"";position:absolute;left:0;right:0;top:var(--H);height:var(--H);background:#fff;mix-blend-mode:difference;z-index:2;pointer-events:none}
+.fin::after{content:"";position:absolute;inset:0;background:linear-gradient(#000 0 0) top/100% var(--H) no-repeat,linear-gradient(#000 0 0) bottom/100% var(--H) no-repeat;opacity:.3;z-index:3;pointer-events:none}
+.nastro{will-change:transform}
+.nastro div{height:var(--H);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:16px;line-height:1;padding:0 2px;white-space:nowrap}
+.nastro .vuoto{color:#8a8a8a;text-decoration:line-through}
+.rullo{position:relative}
+.rullo::before,.rullo::after{content:"";position:absolute;top:calc(21px + var(--H) + var(--H)/2 - 7px);border:7px solid transparent;z-index:3;pointer-events:none}
+.rullo::before{left:0;border-left-color:var(--rosso)}
+.rullo::after{right:0;border-right-color:var(--rosso)}
+.comandi{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:8px}
+#gira{background:var(--rosso);color:#fff;border:0;font-family:"Bowlby One","Arial Black",sans-serif;font-size:26px;padding:8px 0 6px;letter-spacing:.04em}
+#gira:active{background:#b80022}
+#azzera{background:none;border:2px solid var(--giallo);color:var(--giallo);font-weight:700;font-size:16px;padding:0 14px}
+#q{width:100%;margin-top:8px;font:inherit;font-size:16px;padding:10px 12px;border:0;background:#2d2d2d;color:#fff;border-radius:0}
+#q::placeholder{color:#c9c9c9}
+/* risultato */
+#esito{margin:14px 16px 10px;font-size:17px;line-height:1.3}
+#esito b{font-family:"Bowlby One","Arial Black",sans-serif;font-weight:400;font-size:24px;display:block;line-height:1.1}
+#tavole{padding:0 8px}
+.tav{background:var(--bianco);margin:0 0 14px;break-inside:avoid}
+.tt{background:var(--nero);color:var(--giallo);display:flex;justify-content:space-between;gap:10px;padding:7px 12px;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+.tt span:last-child{text-align:right;color:#fff}
+.co{padding:12px 12px 14px}
+.tav h2{margin:0 0 4px;font-size:28px;line-height:1.05}
+.oc{margin:0 0 12px;font-size:16px}
+.tav h3{margin:14px 0 4px;font-size:13px;font-weight:700;letter-spacing:.14em;border-top:4px solid var(--nero);padding-top:6px}
+.pi{margin:0;padding:0;list-style:none}
+.pi li{padding:3px 0;border-bottom:1px solid #d6d6d6}
+.vi{margin:0;padding:0;list-style:none}
+.vi li{display:grid;grid-template-columns:66px 1fr;gap:6px;padding:6px 6px 6px 0;align-items:start}
+.vi li.colpo{background:var(--giallo);padding-left:6px;margin-left:-6px}
+.vi .an{font-family:"Bowlby One","Arial Black",sans-serif;font-size:22px;color:var(--rosso);line-height:1.15}
+.vi .an.sa{font-family:inherit;font-size:14px;color:#555;padding-top:5px}
+.vi b{font-weight:700}
+.vi button{background:none;border:0;padding:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-align:left}
+.vi .sotto{font-size:16px}
+.fo{margin:12px 0 0;font-size:16px;line-height:1.35}
+.fo .nota{display:block;margin-top:4px}
+.cal{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:16px}
+.cal button{background:none;border:0;padding:4px 0;font-weight:700;text-align:left}
+.cal button:last-child{text-align:right}
+.niente{background:var(--nero);color:#fff;padding:18px 14px;font-size:18px}
+.niente b{color:var(--giallo)}
+footer{padding:8px 16px 28px;font-size:16px;line-height:1.4}
+@media (min-width:1000px){
+  :root{--H:52px}
+  body{display:grid;grid-template-columns:420px 1fr;gap:0 28px;padding:24px 32px;max-width:1500px;margin:0 auto;align-items:start}
+  #lato{position:sticky;top:24px}
+  .su{padding:0 0 14px;display:block}
+  .su h1{font-size:40px;line-height:1}
+  .su span{display:block;margin-top:6px;font-size:17px}
+  .su i{display:inline}
+  #elenco{display:block;margin-top:16px}
+  #elenco a{display:grid;grid-template-columns:112px 1fr;gap:8px;padding:5px 0;border-bottom:2px solid var(--nero);text-decoration:none;font-weight:500}
+  #elenco a span{font-weight:700;white-space:nowrap}
+  #elenco h2{font-family:inherit;font-weight:700;font-size:14px;letter-spacing:.14em;margin:0 0 4px}
+  #macchina{margin:0;padding:16px}
+  .nastro div{font-size:19px}
+  .et{font-size:14px}
+  .rullo::before,.rullo::after{top:calc(23px + var(--H) + var(--H)/2 - 7px)}
+  #gira{font-size:36px;padding:12px 0 10px}
+  #q{font-size:17px}
+  #esito{margin:0 0 14px}
+  #esito b{font-size:36px}
+  #tavole{padding:0;columns:2;column-gap:18px}
+  footer{grid-column:1/-1;padding:18px 0 0}
+  #lato footer{padding:16px 0 0}
+}
+@media (min-width:1700px){#tavole{columns:3}}
+</style>
+</head>
+<body>
+<div id="lato">
+  <header class="su"><h1>Le cene di Stato</h1><span id="quante"></span></header>
+  <section id="macchina" aria-label="Scegli con i rulli">
+    <div class="rulli" id="rulli"></div>
+    <div class="comandi"><button id="gira" type="button">GIRA</button><button id="azzera" type="button">Azzera</button></div>
+    <input id="q" type="search" placeholder="oppure cerca: ospite, piatto, cantina" autocomplete="off" aria-label="Cerca nei menù">
+  </section>
+  <nav id="elenco" aria-label="Le tavole trovate"></nav>
+</div>
+<main>
+  <p id="esito" aria-live="polite"></p>
+  <div id="tavole"></div>
+</main>
+<footer id="piede"></footer>
+<script>
+const MENU=/*DATI*/;
+/*COMUNE*/
+const $=id=>document.getElementById(id);
+const fermo=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const CORTE={"Friuli Venezia Giulia":"Friuli V. Giulia","Trentino-Alto Adige":"Trentino-A. Adige"};
+const NOMI_TIPO={bollicine:"bollicine",bianco:"bianchi",rosato:"rosati",rosso:"rossi",dolce:"dolci",marsala:"Marsala"};
+const regioni=[...new Set(MENU.flatMap(m=>m.vini.map(v=>v.regione)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"it"));
+const anni=[...new Set(MENU.map(aa))].sort((a,b)=>b-a);
+const DEF={
+  tipo:{et:"VINO",val:[["","tutti"]].concat(Object.keys(NOMI_TIPO).map(k=>[k,NOMI_TIPO[k]]))},
+  regione:{et:"REGIONE",val:[["","tutta Italia"]].concat(regioni.map(r=>[r,CORTE[r]||r]))},
+  anno:{et:"ANNO",val:[["","sempre"]].concat(anni.map(a=>[String(a),String(a)]))}
+};
+const F={tipo:"",regione:"",anno:"",q:""};
+function passa(m,f){
+  if(f.anno&&String(aa(m))!==f.anno)return false;
+  if(f.q&&!testoMenu(m).includes(senzaAccenti(f.q)))return false;
+  if(f.tipo||f.regione)return m.vini.some(v=>(!f.tipo||v.tipo===f.tipo)&&(!f.regione||v.regione===f.regione));
+  return true;
+}
+/* --- rulli --- */
+const R={};
+function creaRullo(k){
+  const d=DEF[k],L=d.val.length,el=document.createElement("div");
+  el.className="rullo";
+  el.innerHTML=`<div class="et">${d.et}</div><div class="fin" tabindex="0" role="spinbutton" aria-label="${d.et.toLowerCase()}"><div class="nastro">${[0,1,2].map(()=>d.val.map(v=>`<div data-v="${esc(v[0])}">${esc(v[1])}</div>`).join("")).join("")}</div></div>`;
+  $("rulli").appendChild(el);
+  const fin=el.querySelector(".fin"),nastro=el.querySelector(".nastro");
+  const r={k,L,i:0,fin,nastro,occupato:false};
+  const H=()=>fin.clientHeight/3;
+  const metti=(pos,ms)=>{nastro.style.transition=ms?`transform ${ms}ms cubic-bezier(.15,.85,.25,1)`:"none";nastro.style.transform=`translateY(${(1-pos)*H()}px)`};
+  r.fissa=()=>{metti(L+r.i,0);fin.setAttribute("aria-valuetext",d.val[r.i][1])};
+  // porta il rullo all'indice j; giri = quanti giri completi fa prima di fermarsi
+  r.vai=(j,ms,poi)=>{
+    j=((j%L)+L)%L;
+    if(fermo||!ms){r.i=j;r.fissa();poi&&poi();return}
+    let da=L+r.i,a=L+j;
+    if(ms>500){metti(r.i,0);nastro.getBoundingClientRect();a=j>=r.i?L+j:2*L+j}  // giro lungo: parte dalla prima copia e fa almeno un giro
+    else if(Math.abs(a-da)>L/2){a+=a<da?L:-L}                              // passo corto: sceglie il verso più breve
+    r.occupato=true;
+    requestAnimationFrame(()=>{metti(a,ms);setTimeout(()=>{r.i=j;r.fissa();r.occupato=false;poi&&poi()},ms+30)});
+  };
+  r.passo=n=>{if(r.occupato)return;r.vai(r.i+n,180,()=>{F[k]=d.val[r.i][0];aggiorna()})};
+  fin.addEventListener("wheel",e=>{e.preventDefault();r.passo(e.deltaY>0?1:-1)},{passive:false});
+  fin.addEventListener("keydown",e=>{if(e.key==="ArrowDown"){e.preventDefault();r.passo(1)}if(e.key==="ArrowUp"){e.preventDefault();r.passo(-1)}});
+  let y0=null,mosso=false;
+  fin.addEventListener("pointerdown",e=>{y0=e.clientY;mosso=false;fin.setPointerCapture(e.pointerId)});
+  fin.addEventListener("pointermove",e=>{if(y0===null)return;const dy=e.clientY-y0;if(Math.abs(dy)>=H()*.6){r.passo(dy<0?1:-1);y0=e.clientY;mosso=true}});
+  fin.addEventListener("pointerup",e=>{if(y0===null)return;if(!mosso){const y=e.clientY-fin.getBoundingClientRect().top;if(y<H())r.passo(-1);else if(y>2*H())r.passo(1)}y0=null});
+  fin.addEventListener("pointercancel",()=>{y0=null});
+  r.indiceDi=v=>Math.max(0,d.val.findIndex(x=>x[0]===v));
+  R[k]=r;r.fissa();
+}
+["tipo","regione","anno"].forEach(creaRullo);
+window.addEventListener("resize",()=>Object.values(R).forEach(r=>r.fissa()));
+/* --- tavole --- */
+function vinoHtml(v){
+  const colpo=(F.tipo||F.regione)&&(!F.tipo||v.tipo===F.tipo)&&(!F.regione||v.regione===F.regione);
+  const t=tipoVino(v),rg=regioneVino(v),s=[];
+  s.push(v.cantina?`<button type="button" data-q="${esc(v.cb)}">${esc(v.cantina)}</button>`:"cantina non indicata");
+  if(t)s.push(`<button type="button" data-tipo="${v.tipo}">${esc(t)}</button>`);
+  if(rg)s.push(`<button type="button" data-regione="${esc(v.regione)}">${esc(rg)}</button>`);
+  return `<li${colpo?' class="colpo"':""}><span class="an${v.annata?"":" sa"}">${v.annata||"senza annata"}</span><span><b>${esc(v.vino)}</b><br><span class="sotto">${s.join(" · ")}</span></span></li>`;
+}
+function tavolaHtml(i){
+  const m=MENU[i],pr=MENU[i+1],do_=MENU[i-1];
+  const quando=x=>gg(x)+" "+MESI[mm(x)-1].slice(0,3)+" "+aa(x);
+  return `<article class="tav" id="t${i}"><div class="tt"><span>${quando(m)}</span><span>${esc(m.luogo)}</span></div><div class="co">
+<h2>${esc(m.breve)}</h2><p class="oc">${esc(m.occasione)}. Presidente ${esc(m.presidente)}${m.tipo==="quirinale"?"":", "+TIPO_EV[m.tipo].toLowerCase()}.</p>
+<h3>IN TAVOLA</h3><ul class="pi">${m.piatti.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>
+<h3>NEL BICCHIERE</h3>${m.vini.length?`<ul class="vi">${m.vini.map(vinoHtml).join("")}</ul>`:`<p class="oc">Vini non trovati.</p>`}
+<p class="fo">${fontiHtml(m)}${m.note?`<span class="nota">Nota: ${esc(m.note)}</span>`:""}</p>
+<div class="cal">${pr?`<button type="button" data-vai="${i+1}">← ${quando(pr)}<br>${esc(pr.breve)}</button>`:"<span></span>"}${do_?`<button type="button" data-vai="${i-1}">${quando(do_)} →<br>${esc(do_.breve)}</button>`:"<span></span>"}</div>
+</div></article>`;
+}
+function aggiorna(){
+  const ris=MENU.map((m,i)=>i).filter(i=>passa(MENU[i],F));
+  const pezzi=[F.tipo&&NOMI_TIPO[F.tipo],F.regione,F.anno,F.q&&"«"+F.q+"»"].filter(Boolean);
+  $("esito").innerHTML=pezzi.length?`<b>${ris.length} ${ris.length===1?"tavola":"tavole"}</b>${esc(pezzi.join(" · "))}`:`<b>Tutte le ${MENU.length} tavole</b>dalla più recente alla più vecchia`;
+  $("tavole").innerHTML=ris.length?ris.map(tavolaHtml).join(""):`<div class="niente"><b>Nessuna tavola.</b> Con questa combinazione il Presidente non ha brindato: cambia un rullo (le voci barrate non portano a niente) oppure premi GIRA.</div>`;
+  $("elenco").innerHTML=ris.length>1?"<h2>SALTA A UNA TAVOLA</h2>"+ris.map(i=>`<a href="#t${i}" data-t="${i}"><span>${gg(MENU[i])} ${MESI[mm(MENU[i])-1].slice(0,3)} ${aa(MENU[i])}</span>${esc(MENU[i].breve)}</a>`).join(""):"";
+  // voci dei rulli che, con gli altri due fermi, non darebbero nessuna tavola
+  Object.values(R).forEach(r=>r.nastro.querySelectorAll("div").forEach(d=>{const f=Object.assign({},F);f[r.k]=d.dataset.v;d.classList.toggle("vuoto",!MENU.some(m=>passa(m,f)))}));
+  const h=["tipo","regione","anno","q"].filter(k=>F[k]).map(k=>k+"="+encodeURIComponent(F[k])).join("&");
+  history.replaceState(null,"",h?"#"+h:location.pathname+location.search);
+}
+function imposta(f,anima){
+  Object.assign(F,f);
+  $("q").value=F.q;
+  if(!anima){["tipo","regione","anno"].forEach(k=>R[k].vai(R[k].indiceDi(F[k]),0));aggiorna();return}
+  let fatti=0;
+  ["tipo","regione","anno"].forEach((k,n)=>R[k].vai(R[k].indiceDi(F[k]),700+n*350,()=>{if(++fatti===3)aggiorna()}));
+}
+function gira(){
+  // pesca un vino vero (tipo e regione noti) e porta i rulli lì: esce sempre almeno una tavola
+  const buoni=[];MENU.forEach(m=>m.vini.forEach(v=>{if(v.tipo&&v.tipo!=="non_noto"&&v.regione&&v.certezza!=="bassa")buoni.push([m,v])}));
+  const [m,v]=buoni[aCaso(buoni.length)];
+  imposta({tipo:v.tipo,regione:v.regione,anno:String(aa(m)),q:""},true);
+}
+$("gira").addEventListener("click",gira);
+$("azzera").addEventListener("click",()=>imposta({tipo:"",regione:"",anno:"",q:""},false));
+$("q").addEventListener("input",()=>{F.q=$("q").value.trim();aggiorna()});
+$("tavole").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.q)imposta({tipo:"",regione:"",anno:"",q:b.dataset.q},false);
+  else if(b.dataset.tipo)imposta({tipo:b.dataset.tipo,regione:"",anno:"",q:""},false);
+  else if(b.dataset.regione)imposta({tipo:"",regione:b.dataset.regione,anno:"",q:""},false);
+  else if(b.dataset.vai){imposta({tipo:"",regione:"",anno:"",q:""},false);const t=$("t"+b.dataset.vai);t&&t.scrollIntoView({block:"start"});return}
+  window.scrollTo(0,0);
+});
+$("elenco").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();const t=$("t"+a.dataset.t);t&&t.scrollIntoView({block:"start",behavior:fermo?"auto":"smooth"})});
+$("quante").innerHTML=MENU.length+" tavole<i> del Presidente, 2008-2026</i>";
+$("piede").innerHTML=PIEDE;
+const s=stato();
+if(s.tipo||s.regione||s.anno||s.q)imposta({tipo:s.tipo||"",regione:s.regione||"",anno:s.anno||"",q:s.q||""},false);
+else if(document.fonts&&document.fonts.ready)document.fonts.ready.then(gira);else gira();
+</script>
+</body>
+</html>

@@ -1,0 +1,1283 @@
+[
+  {
+    "paese": "Regno Unito",
+    "data": "2005-03-15",
+    "ospitante": "Elisabetta II",
+    "ospite": "Carlo Azeglio Ciampi (Presidente della Repubblica Italiana)",
+    "occasione": "Banchetto di Stato, visita di Stato 15-18 marzo 2005",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Chicken and tomato soup",
+      "Poached sea bass fillet",
+      "Saddle of lamb with new potatoes, carrots, broad beans, green and yellow baby squash",
+      "Salad",
+      "Vanilla and chocolate terrine, fresh fruit"
+    ],
+    "vini": [
+      {
+        "vino": "Bollinger Grande Année",
+        "cantina": "Bollinger",
+        "annata": "1996",
+        "tipo": "bollicine",
+        "paese_vino": "Francia",
+        "regione_vino": "Champagne"
+      },
+      {
+        "vino": "La Ina Fino",
+        "cantina": null,
+        "annata": null,
+        "tipo": "fortificato",
+        "paese_vino": "Spagna",
+        "regione_vino": "Jerez"
+      },
+      {
+        "vino": "Puligny-Montrachet 1er Cru Le Clavaillon",
+        "cantina": "Domaine Leflaive",
+        "annata": "1998",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "La Poja",
+        "cantina": "Allegrini",
+        "annata": "1999",
+        "tipo": "rosso",
+        "paese_vino": "Italia",
+        "regione_vino": "Veneto (Valpolicella)"
+      },
+      {
+        "vino": "Fonseca (Porto)",
+        "cantina": "Fonseca",
+        "annata": "1970",
+        "tipo": "fortificato",
+        "paese_vino": "Portogallo",
+        "regione_vino": "Douro"
+      }
+    ],
+    "fonti": [
+      "https://firth.com/pe/p_eye023",
+      "https://en.wikipedia.org/wiki/List_of_state_visits_received_by_Elizabeth_II"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "CASO ITALIANO: un vino italiano (Allegrini La Poja 1999). Fonte: pagina dell'archivio di un sito di fan che trascrive il menu dai resoconti dell'epoca (Press Association); aperta e letta. Lo champagne Bollinger e' per il brindisi agli ospiti italiani. Menu ufficiale in francese, qui in inglese come riportato."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2011-05-24",
+    "ospitante": "Elisabetta II",
+    "ospite": "Barack Obama (Presidente degli Stati Uniti)",
+    "occasione": "Banchetto di Stato, visita di Stato 24-26 maggio 2011",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Fillet of sole with watercress and Nantua sauce",
+      "New Season Windsor lamb with basil, zucchini, radishes, green beans, boulangère potatoes",
+      "Vanilla charlotte with sour cherries",
+      "Dessert fruits"
+    ],
+    "vini": [
+      {
+        "vino": "Cuvée Merret Fitzrovia Rosé",
+        "cantina": "Ridgeview",
+        "annata": "2004",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Sussex"
+      },
+      {
+        "vino": "Chablis Grand Cru Les Clos",
+        "cantina": "Domaine William Fèvre",
+        "annata": "2004",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna (Chablis)"
+      },
+      {
+        "vino": "Échezeaux Grand Cru",
+        "cantina": "Domaine de la Romanée-Conti",
+        "annata": "1990",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "Vintage Rich",
+        "cantina": "Veuve Clicquot Ponsardin",
+        "annata": "2002",
+        "tipo": "bollicine",
+        "paese_vino": "Francia",
+        "regione_vino": "Champagne"
+      },
+      {
+        "vino": "Royal Vintage Port",
+        "cantina": null,
+        "annata": "1963",
+        "tipo": "fortificato",
+        "paese_vino": "Portogallo",
+        "regione_vino": "Douro"
+      }
+    ],
+    "fonti": [
+      "https://westgarthwines.com/blogs/news/fit-for-a-president-state-dinner-pairings",
+      "https://www.drvino.com/?p=9006",
+      "https://www.decanter.com/wine-news/barack-obama-drinks-english-wine-on-buckingham-palace-visit-38588"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Due blog di vino concordano sui vini e sulle annate (pagine aperte); il titolo di Decanter conferma il Ridgeview. Nome del porto come scritto dalla prima fonte: 'Royal Vintage Port 1963'."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2011-05-25",
+    "ospitante": "Barack Obama",
+    "ospite": "Elisabetta II",
+    "occasione": "Cena di ricambio degli Obama per la Regina (non e' un banchetto di Stato)",
+    "luogo": "Winfield House, Londra (residenza dell'ambasciatore USA)",
+    "piatti": [
+      "Dessert: pecan pie con gelato al brandy"
+    ],
+    "vini": [
+      {
+        "vino": "Hudson Vineyard Chardonnay",
+        "cantina": "Kistler",
+        "annata": "2006",
+        "tipo": "bianco",
+        "paese_vino": "Stati Uniti",
+        "regione_vino": "California (Sonoma)"
+      },
+      {
+        "vino": "Fay Vineyard Cabernet Sauvignon",
+        "cantina": "Stag's Leap Wine Cellars",
+        "annata": "2007",
+        "tipo": "rosso",
+        "paese_vino": "Stati Uniti",
+        "regione_vino": "California (Napa)"
+      },
+      {
+        "vino": "Russian River Cuvée",
+        "cantina": "Iron Horse",
+        "annata": "2005",
+        "tipo": "bollicine",
+        "paese_vino": "Stati Uniti",
+        "regione_vino": "California (Sonoma)"
+      }
+    ],
+    "fonti": [
+      "https://www.drvino.com/?p=9006"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Fonte unica (blog). Il blog scrive 'Stags Leap Fay Vineyard Cabernet Sauvignon 2007' (stampato '20007')."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2014-04-08",
+    "ospitante": "Elisabetta II",
+    "ospite": "Michael D. Higgins (Presidente d'Irlanda)",
+    "occasione": "Banchetto di Stato, visita di Stato 8-11 aprile 2014",
+    "luogo": "St George's Hall, Castello di Windsor",
+    "piatti": [
+      "Fillet of Isle of Gigha halibut with young leeks and fine herb sauce",
+      "Tournedos of Windsor estate beef with wild mushrooms and watercress purée",
+      "Purple sprouting broccoli with hollandaise sauce; baked onions stuffed with parmesan; bulgur wheat",
+      "Vanilla ice cream bombe with a Balmoral redcurrant centre"
+    ],
+    "vini": [
+      {
+        "vino": "Cuvée Merret (nome scritto in modo errato dalla fonte)",
+        "cantina": "Ridgeview",
+        "annata": "2009",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Sussex"
+      },
+      {
+        "vino": "Meursault 1er Cru Perrières",
+        "cantina": "Chanson Père et Fils",
+        "annata": "2005",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "Château Léoville-Barton (2ème Cru Classé)",
+        "cantina": "Château Léoville-Barton",
+        "annata": "1990",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Saint-Julien)"
+      },
+      {
+        "vino": "Carte Blanche",
+        "cantina": "Louis Roederer",
+        "annata": null,
+        "tipo": "bollicine",
+        "paese_vino": "Francia",
+        "regione_vino": "Champagne"
+      },
+      {
+        "vino": "Vintage Port",
+        "cantina": "Quinta do Noval",
+        "annata": "1996",
+        "tipo": "fortificato",
+        "paese_vino": "Portogallo",
+        "regione_vino": "Douro"
+      }
+    ],
+    "fonti": [
+      "https://www.thejournal.ie/state-visit-menu-1405531-Apr2014/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Pagina aperta (The Journal, quotidiano online irlandese): il testo ha diversi refusi (corretti qui con i nomi noti). Il Louis Roederer Carte Blanche non ha annata. Ospite irlandese, banchetto nel Regno Unito."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2015-03-03",
+    "ospitante": "Elisabetta II",
+    "ospite": "Enrique Peña Nieto (Presidente del Messico)",
+    "occasione": "Banchetto di Stato, visita di Stato 3-5 marzo 2015",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Poached fillets of Dover sole (con funghi e salsa di crostacei, secondo una fonte)",
+      "Noisettes of Windsor Estate lamb",
+      "Spiced chocolate torte"
+    ],
+    "vini": [
+      {
+        "vino": "Pinot Noir Brut",
+        "cantina": "Camel Valley",
+        "annata": "2008",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Cornovaglia"
+      }
+    ],
+    "fonti": [
+      "https://glassofbubbly.com/?p=28623",
+      "https://www.hellomagazine.com/royalty/2015030323781/queen-welcomes-mexico-president-state-tour/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "DA SINTESI del motore di ricerca: la pagina di glassofbubbly.com rifiuta l'accesso (403), la pagina Hello! aperta non ha il menu. Due fonti discordano un poco sui piatti. Altri vini non trovati."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2015-10-20",
+    "ospitante": "Elisabetta II",
+    "ospite": "Xi Jinping (Presidente della Cina)",
+    "occasione": "Banchetto di Stato, visita di Stato 20-23 ottobre 2015",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "West coast turbot with lobster mousse",
+      "Roasted loin of Balmoral venison with Madeira and truffle sauce, braised red cabbage, cocotte potatoes, timbale of celeriac and butternut squash",
+      "Dark chocolate, mango and lime délice"
+    ],
+    "vini": [
+      {
+        "vino": "Château Haut-Brion",
+        "cantina": "Château Haut-Brion",
+        "annata": "1989",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Pessac-Léognan)"
+      },
+      {
+        "vino": "Spumante inglese (West Sussex)",
+        "cantina": "Ridgeview (secondo il titolo di The Drinks Business)",
+        "annata": "2009",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Sussex"
+      },
+      {
+        "vino": "Meursault 1er Cru Santenots",
+        "cantina": "Domaine Marquis d'Angerville",
+        "annata": "2007",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "Vin de Constance",
+        "cantina": "Klein Constantia",
+        "annata": "2008",
+        "tipo": "dolce",
+        "paese_vino": "Sudafrica",
+        "regione_vino": "Constantia"
+      },
+      {
+        "vino": "Vintage Port",
+        "cantina": "Warre's",
+        "annata": "1977",
+        "tipo": "fortificato",
+        "paese_vino": "Portogallo",
+        "regione_vino": "Douro"
+      }
+    ],
+    "fonti": [
+      "https://www.decanter.com/wine-news/xi-jinping-dinner-haut-brion-1989-english-sparkling-wine-uncorked-279324",
+      "https://www.thedrinksbusiness.com/2015/10/queen-serves-ridgeview-to-chinese-premier/",
+      "https://www.scmp.com/news/china/diplomacy-defence/article/1870219/queens-banquet-xi-jinping-balmoral-venison-and-james"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "DA SINTESI: Decanter, The Drinks Business e SCMP rifiutano l'accesso o tagliano il testo. Haut-Brion 1989 e spumante inglese 2009 sono nel titolo/riassunto di Decanter. Meursault Santenots 2007, Vin de Constance 2008 e Warre's 1977 vengono da un riassunto di un'altra fonte non identificata: da ricontrollare. Piatti dal menu diffuso dal Palazzo (riassunti di stampa)."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2016-11-01",
+    "ospitante": "Elisabetta II",
+    "ospite": "Juan Manuel Santos (Presidente della Colombia)",
+    "occasione": "Banchetto di Stato, visita di Stato 1-3 novembre 2016",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Dessert: entremets leggero al mango e frutto della passione (altri piatti non letti)"
+    ],
+    "vini": [
+      {
+        "vino": "Blanc de Blancs",
+        "cantina": "Gusbourne",
+        "annata": "2007",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Kent/Sussex"
+      },
+      {
+        "vino": "Chardonnay (Marlborough)",
+        "cantina": "Dog Point",
+        "annata": "2011",
+        "tipo": "bianco",
+        "paese_vino": "Nuova Zelanda",
+        "regione_vino": "Marlborough"
+      }
+    ],
+    "fonti": [
+      "https://www.decanter.com/wine-news/english-sparkling-wine-served-columbian-royal-banquet-341410",
+      "https://glassofbubbly.com/?p=32479"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "DA SINTESI: pagine Decanter/glassofbubbly non leggibili (403). Le fonti discordano sul giorno (31 ottobre o 1 novembre). Il menu completo e' una immagine nella pagina di Decanter, non letta."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2017-07-12",
+    "ospitante": "Elisabetta II",
+    "ospite": "Felipe VI (Re di Spagna)",
+    "occasione": "Banchetto di Stato, visita di Stato 12-14 luglio 2017",
+    "luogo": "Ballroom, Buckingham Palace",
+    "piatti": [
+      "Trucha asalmonada al hinojo (trota salmonata al finocchio)",
+      "Medallón de buey grand duc",
+      "Judías españolas y rábanos; calabacines salteados; patatas fondantes",
+      "Tarta de chocolate amargo y frambuesas",
+      "Petits fours: garofani di zucchero (fiore simbolo della Spagna)"
+    ],
+    "vini": [
+      {
+        "vino": "Alión",
+        "cantina": "Bodegas Alión (gruppo Vega Sicilia)",
+        "annata": "2000",
+        "tipo": "rosso",
+        "paese_vino": "Spagna",
+        "regione_vino": "Ribera del Duero"
+      },
+      {
+        "vino": "Pinot Noir Rosé Brut (aperitivo)",
+        "cantina": "Camel Valley",
+        "annata": "2013",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Cornovaglia"
+      },
+      {
+        "vino": "Corton-Charlemagne (secondo un riassunto di ricerca, fonte non identificata)",
+        "cantina": null,
+        "annata": "2008",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      }
+    ],
+    "fonti": [
+      "https://www.hola.com/cocina/noticiaslibros/2017071297062/menu-banquete-estado-viaje-reino-unido-reyes-espana/",
+      "https://camelvalley.com/news/camel-valley-sparkling-at-buckingham-palace-and-clarence-house",
+      "https://www.hola.com/realeza/casa_espanola/2017071297003/banquete-reyes-reino-unido/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "CASO SPAGNOLO. Menu e Alión 2000 da Hola (pagina aperta). Camel Valley 2013 per l'aperitivo e' dichiarato dalla stessa cantina (pagina non aperta: errore di certificato; dato da riassunto). Corton-Charlemagne 2008 solo da riassunto: da verificare. Il Daily Mail (non aperto) scrive che non c'era sherry in menu, Decanter titola 'bond over sherry': discordanza non risolta."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2018-10-23",
+    "ospitante": "Elisabetta II",
+    "ospite": "Guglielmo Alessandro (Re dei Paesi Bassi)",
+    "occasione": "Banchetto di Stato, visita di Stato 23-24 ottobre 2018",
+    "luogo": "Ballroom, Buckingham Palace",
+    "piatti": [
+      "Poached sole with champagne sauce",
+      "Beef tenderloin with spinach, green beans, braised red cabbage",
+      "Dolce al cioccolato (secondo la TV olandese NOS)"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.dutchnews.nl/news/2018/10/diamonds-brexit-and-poached-sole-a-right-royal-banquet-in-london/",
+      "https://nos.nl/artikel/2256146-staatsbanket-in-buckingham-palace-alsof-je-in-the-crown-zat"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Pagina DutchNews aperta (cita RTL Nieuws): sei vini serviti, cinque bicchieri a posto, ma nessuna etichetta. Vini non trovati."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2019-06-03",
+    "ospitante": "Elisabetta II",
+    "ospite": "Donald Trump (Presidente degli Stati Uniti)",
+    "occasione": "Banchetto di Stato, visita di Stato 3-5 giugno 2019",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Steamed halibut fillet with watercress mousse, asparagus spears and chervil sauce",
+      "Saddle of new season Windsor lamb with herb stuffing, spring vegetables and port sauce",
+      "Strawberry sablé with lemon verbena cream",
+      "Fresh fruit",
+      "Coffee and petits fours"
+    ],
+    "vini": [
+      {
+        "vino": "Château Lafite-Rothschild",
+        "cantina": "Château Lafite-Rothschild",
+        "annata": "1990",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Pauillac)"
+      },
+      {
+        "vino": "Spumante inglese Windsor Great Park",
+        "cantina": "Windsor Great Park Vineyard (gestito da Laithwaite's)",
+        "annata": "2014",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Berkshire"
+      },
+      {
+        "vino": "Classic Cuvée Rosé",
+        "cantina": "Hambledon",
+        "annata": null,
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Hampshire"
+      },
+      {
+        "vino": "Chassagne-Montrachet 1er Cru Morgeot",
+        "cantina": "Louis Jadot",
+        "annata": "2014",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      }
+    ],
+    "fonti": [
+      "https://www.hellomagazine.com/cuisine/344238/donald-trump-state-banquet-menu",
+      "https://nzherald.co.nz/lifestyle/donald-trumps-buckingham-palace-sumptuous-state-banquet-behind-the-scenes-of-queens-hospitality/JED5R27YXYIVLH53PCNQ2HMIRI",
+      "https://www.thedrinksbusiness.com/2019/06/english-fizz-and-lafite-served-at-state-banquet/",
+      "https://www.decanter.com/wine-news/served-trump-state-dinner-wines-417614/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Piatti: Hello! e NZ Herald aperti, concordi. Lafite 1990 e Windsor Great Park 2014: Hello! (e titolo Decanter/Drinks Business). Hambledon e Jadot: solo NZ Herald, che scrive anche 'Lafite 1900' in un punto (refuso); l'elenco NZ Herald potrebbe essere una lista di acquisto, non il menu: bassa certezza su quei due. Il porto, il dolce e lo champagne non sono nominati. Trump e' astemio."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2022-11-22",
+    "ospitante": "Carlo III",
+    "ospite": "Cyril Ramaphosa (Presidente del Sudafrica)",
+    "occasione": "Banchetto di Stato, visita di Stato 22-23 novembre 2022 (primo banchetto del regno)",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Grilled brill with wild mushrooms, truffles and sorrel sauce (alternativa: ballotine of Windsor pheasant with artichokes, quince compote and port sauce)",
+      "Assorted Chantenay carrots; kale and roasted butternut squash; braised fondant potatoes; salad",
+      "Iced vanilla parfait with caramelised apples",
+      "Coffee and petits fours"
+    ],
+    "vini": [
+      {
+        "vino": "Blanc de Blancs",
+        "cantina": "Ridgeview",
+        "annata": "2016",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Sussex"
+      },
+      {
+        "vino": "Chassagne-Montrachet 1er Cru Morgeot Clos de la Chapelle",
+        "cantina": null,
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "Château Feytit-Clinet",
+        "cantina": "Château Feytit-Clinet",
+        "annata": "2000",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Pomerol)"
+      },
+      {
+        "vino": "Château Rieussec 1er Cru Classé",
+        "cantina": "Château Rieussec",
+        "annata": "2007",
+        "tipo": "dolce",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Sauternes)"
+      },
+      {
+        "vino": "Vintage Port",
+        "cantina": "Taylor's",
+        "annata": "1983",
+        "tipo": "fortificato",
+        "paese_vino": "Portogallo",
+        "regione_vino": "Douro"
+      }
+    ],
+    "fonti": [
+      "https://www.thedrinksbusiness.com/2022/11/all-the-wines-served-at-king-charles-first-state-banquet/",
+      "https://www.sundaytimes.timeslive.co.za/sunday-times/lifestyle/food/2022-11-23-decoding-ramaphosas-meal-at-buckingham-palace/",
+      "https://www.geo.tv/amp/454158-king-charles-first-state-banquet-menu-revealed"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Piatti: Sunday Times (Sudafrica), pagina aperta. Vini: riassunto di The Drinks Business (pagina 403, non aperta); il Sunday Times dice solo 'selezione di vini francesi' e 'porto 1983' (lo chiama per errore inglese). Annata del Pomerol (2000) da un secondo riassunto."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2023-11-21",
+    "ospitante": "Carlo III",
+    "ospite": "Yoon Suk Yeol (Presidente della Corea del Sud)",
+    "occasione": "Banchetto di Stato, visita di Stato 21-23 novembre 2023",
+    "luogo": "Buckingham Palace",
+    "piatti": [
+      "Poached-egg tartlet with spinach purée",
+      "Pheasant with celeriac croquettes and Calvados sauce",
+      "Salad",
+      "Mango ice cream bombe"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://itv.com/news/2023-11-21/king-dines-with-blackpink-at-banquet-for-south-korean-president",
+      "https://www.theglobeandmail.com/business/article-king-charles-welcomes-south-koreas-president-with-state-banquet/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "DA SINTESI del motore di ricerca (pagina ITV non aperta: timeout). Vini non trovati."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2024-06-25",
+    "ospitante": "Carlo III",
+    "ospite": "Naruhito (Imperatore del Giappone)",
+    "occasione": "Banchetto di Stato, visita di Stato 25-27 giugno 2024",
+    "luogo": "Ballroom, Buckingham Palace",
+    "piatti": [
+      "Poached Scottish langoustines",
+      "Cornish turbot",
+      "Gelato con sorbetto di pesca su pesche compresse"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://uk.news.yahoo.com/emperor-japan-joins-king-queen-153516832.html",
+      "https://royal.uk/Japan"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "DA SINTESI: piatti da riassunti di stampa (Majesty Magazine, Yahoo). Vini non trovati."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2024-12-03",
+    "ospitante": "Carlo III",
+    "ospite": "Tamim bin Hamad Al Thani (Emiro del Qatar)",
+    "occasione": "Banchetto di Stato, visita di Stato 3-4 dicembre 2024",
+    "luogo": "Ballroom, Buckingham Palace",
+    "piatti": [
+      "Tartlet of Cornish lobster and quail eggs",
+      "Pheasant wrapped in Savoy cabbage, roasted celeriac purée, potato gratin, truffle sauce, winter vegetables (menu halal)"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.aol.com/lifestyle/inside-royals-glittering-state-banquet-224828266.html",
+      "https://www.lbc.co.uk/article/david-and-victoria-beckham-join-royals-at-glitzy-palace-banquet-for-qatari-state-5HjcwK9_2/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "DA SINTESI: cinque vini per chi beve alcol piu' un mocktail analcolico creato per l'occasione, ma i nomi dei vini non sono stati trovati."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2025-07-08",
+    "ospitante": "Carlo III",
+    "ospite": "Emmanuel Macron (Presidente della Francia)",
+    "occasione": "Banchetto di Stato, visita di Stato 8-10 luglio 2025",
+    "luogo": "St George's Hall, Castello di Windsor",
+    "piatti": [
+      "(piatti non trovati; chef consulente Raymond Blanc)"
+    ],
+    "vini": [
+      {
+        "vino": "Spumante inglese (debutto)",
+        "cantina": "Taittinger",
+        "annata": null,
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Kent"
+      },
+      {
+        "vino": "Château Haut-Brion",
+        "cantina": "Château Haut-Brion",
+        "annata": "1996",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Pessac-Léognan)"
+      },
+      {
+        "vino": "Corton-Charlemagne",
+        "cantina": "Étienne Sauzet",
+        "annata": "2022",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "Carte Blanche",
+        "cantina": "Louis Roederer",
+        "annata": null,
+        "tipo": "bollicine",
+        "paese_vino": "Francia",
+        "regione_vino": "Champagne"
+      }
+    ],
+    "fonti": [
+      "https://www.decanter.com/wine-news/macron-and-king-charles-toast-state-banquet-with-english-sparkling-wine-560888/",
+      "https://www.purepeople.com/article/diner-detat-a-windsor-kate-middleton-william-charles-iii-et-camilla-ont-regale-leurs-invites-avec-un-menu-quatre-etoiles_a540229/1"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "DA SINTESI: Decanter non leggibile. Haut-Brion 1996 e Sauzet 2022 vengono da un riassunto che li attribuisce a ITV News; l'annata 2022 del Corton-Charlemagne e' insolita: DA VERIFICARE. Il Roederer Carte Blanche compare in un altro riassunto di Decanter e potrebbe appartenere a un altro evento. Il vecchio FONTI_ESTERE.md dava Haut-Brion 1996: coerente."
+  },
+  {
+    "paese": "Regno Unito",
+    "data": "2025-09-17",
+    "ospitante": "Carlo III",
+    "ospite": "Donald Trump (Presidente degli Stati Uniti)",
+    "occasione": "Banchetto di Stato, visita di Stato 16-18 settembre 2025",
+    "luogo": "St George's Hall, Castello di Windsor",
+    "piatti": [
+      "Hampshire watercress panna cotta with Parmesan shortbread and quail egg salad",
+      "Organic Norfolk chicken ballotine wrapped in courgettes, thyme-infused jus",
+      "Vanilla ice cream bombe with Kentish raspberry sorbet and lightly poached Victoria plums"
+    ],
+    "vini": [
+      {
+        "vino": "Cuvée",
+        "cantina": "Wiston Estate",
+        "annata": "2016",
+        "tipo": "bollicine",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Sussex"
+      },
+      {
+        "vino": "Corton-Charlemagne Grand Cru",
+        "cantina": "Domaine Bonneau du Martray",
+        "annata": "2018",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      },
+      {
+        "vino": "Monte Bello",
+        "cantina": "Ridge Vineyards",
+        "annata": "2000",
+        "tipo": "rosso",
+        "paese_vino": "Stati Uniti",
+        "regione_vino": "California (Santa Cruz Mountains)"
+      },
+      {
+        "vino": "Extra Cuvée de Réserve",
+        "cantina": "Pol Roger",
+        "annata": "1998",
+        "tipo": "bollicine",
+        "paese_vino": "Francia",
+        "regione_vino": "Champagne"
+      },
+      {
+        "vino": "Vintage Port",
+        "cantina": "Warre's",
+        "annata": "1945",
+        "tipo": "fortificato",
+        "paese_vino": "Portogallo",
+        "regione_vino": "Douro"
+      },
+      {
+        "vino": "Cognac Grande Champagne (distillato)",
+        "cantina": "Hennessy",
+        "annata": "1912",
+        "tipo": "non_noto",
+        "paese_vino": "Francia",
+        "regione_vino": "Cognac"
+      },
+      {
+        "vino": "Queen's Cask whisky (distillato)",
+        "cantina": "Bowmore",
+        "annata": "1980",
+        "tipo": "non_noto",
+        "paese_vino": "Regno Unito",
+        "regione_vino": "Islay"
+      }
+    ],
+    "fonti": [
+      "https://www.countryandtownhouse.com/?p=380312",
+      "https://westgarthwines.com/blogs/news/fit-for-a-president-state-dinner-pairings",
+      "https://www.decanter.com/wine-news/trump-state-banquet-menu-california-wine-and-rare-whisky-served-565331"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Due pagine aperte (Country & Town House, blog Westgarth) concordi su vini e annate; titolo Decanter coerente. Aperitivo: cocktail Transatlantic Whisky Sour (Johnnie Walker). Il Warre's 1945 e' il porto dopo cena (nome produttore dal solo blog)."
+  },
+  {
+    "paese": "Irlanda",
+    "data": "1963-06-27",
+    "ospitante": "Seán Lemass (Taoiseach)",
+    "ospite": "John F. Kennedy (Presidente degli Stati Uniti)",
+    "occasione": "Pranzo/cena di Stato per la visita del presidente USA",
+    "luogo": "Iveagh House, Dublino",
+    "piatti": [
+      "Irish smoked salmon",
+      "Clear turtle soup with parmesan chips",
+      "Tournedos with mushroom sauce, parsley new potatoes, fresh peas",
+      "Chilled strawberries with fresh cream"
+    ],
+    "vini": [
+      {
+        "vino": "Château Le Tuquet",
+        "cantina": "Château Le Tuquet",
+        "annata": "1959",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Graves)"
+      },
+      {
+        "vino": "Le Corton",
+        "cantina": "Bouchard Père et Fils (secondo il link della fonte)",
+        "annata": "1959",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna"
+      }
+    ],
+    "fonti": [
+      "https://rte.ie/brainstorm/2024/1014/1475292-john-f-kennedy-jfk-state-dinner-dublin-iveagh-house-june-1963"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Pagina RTE Brainstorm aperta (articolo con la scansione del menu dagli archivi nazionali). Fuori dal periodo 2000-2025 ma utile per la storia. Il produttore del Corton e' dedotto dal link."
+  },
+  {
+    "paese": "Irlanda",
+    "data": "1984-06-03",
+    "ospitante": "Garret FitzGerald (Taoiseach)",
+    "ospite": "Ronald Reagan (Presidente degli Stati Uniti)",
+    "occasione": "Cena di Stato per la visita del presidente USA",
+    "luogo": "Dublin Castle, State Apartments",
+    "piatti": [
+      "Dublin Bay prawns",
+      "Turtle soup",
+      "Fillet of prime Irish beef with carrots and Parisian potatoes",
+      "Cheese",
+      "Fresh strawberries"
+    ],
+    "vini": [
+      {
+        "vino": "Chablis Grand Cru Les Vaudésirs (tavolo d'onore)",
+        "cantina": null,
+        "annata": "1981",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna (Chablis)"
+      },
+      {
+        "vino": "Château Lynch-Bages (tavolo d'onore)",
+        "cantina": "Château Lynch-Bages",
+        "annata": "1978",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Pauillac)"
+      },
+      {
+        "vino": "Petit Chablis (altri tavoli)",
+        "cantina": null,
+        "annata": "1982",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Borgogna (Chablis)"
+      },
+      {
+        "vino": "Château Cantenac-Brown (altri tavoli)",
+        "cantina": "Château Cantenac-Brown",
+        "annata": "1980",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Margaux)"
+      }
+    ],
+    "fonti": [
+      "https://www.irishtimes.com/news/politics/finest-wine-reserved-for-top-table-at-ronald-reagan-s-state-dinner-1.2041373",
+      "https://westgarthwines.com/blogs/news/fit-for-a-president-state-dinner-pairings"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Irish Times (aperta) dai fascicoli del Dipartimento del Taoiseach all'Archivio nazionale; il blog conferma. Solo il tavolo d'onore ebbe i vini migliori."
+  },
+  {
+    "paese": "Irlanda",
+    "data": "2011-05-18",
+    "ospitante": "Mary McAleese (Presidente d'Irlanda)",
+    "ospite": "Elisabetta II",
+    "occasione": "Cena di Stato per la visita di Stato della Regina (172 ospiti)",
+    "luogo": "Dublin Castle",
+    "piatti": [
+      "Cured salmon with Burren smoked salmon cream, lemon balm jelly, horseradish, wild watercress, Kilkenny rapeseed oil",
+      "Slaney Valley beef rib, ox cheek and tongue, smoked champ potatoes, spring cabbage, broad beans, carrots",
+      "West Cork cream set with carrageen moss, Meath strawberries, yoghurt mousse, soda bread biscuits, apple balsamic meringue",
+      "Cheeses: Glebe Brethan, Milleens, Knockdrinna, Cashel Blue"
+    ],
+    "vini": [
+      {
+        "vino": "Château de Fieuzal (Pessac-Léognan, bianco)",
+        "cantina": "Château de Fieuzal",
+        "annata": "2005",
+        "tipo": "bianco",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Graves)"
+      },
+      {
+        "vino": "Château Lynch-Bages",
+        "cantina": "Château Lynch-Bages",
+        "annata": "1998",
+        "tipo": "rosso",
+        "paese_vino": "Francia",
+        "regione_vino": "Bordeaux (Pauillac)"
+      }
+    ],
+    "fonti": [
+      "https://www.irishtimes.com/news/fit-for-a-queen-irish-cuisine-gets-the-banquet-treatment-1.575150",
+      "https://www.irishexaminer.com/ireland/fine-wine-on-the-menu-for-the-officials-who-dine-for-their-country-469240.html",
+      "https://www.irishtimes.com/news/irish-produce-to-fore-for-state-dinner-1.876773"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Irish Times (aperta) per piatti e vini; l'Irish Examiner del 2018 conferma Fieuzal 2005 e Lynch-Bages 1998 e dice che il Fieuzal e' il vino di Lochlann Quinn. Chef: Ross Lewis (Chapter One)."
+  },
+  {
+    "paese": "Irlanda",
+    "data": "2018-02-14",
+    "ospitante": "Michael D. Higgins",
+    "ospite": "Sergio Mattarella (Presidente della Repubblica Italiana)",
+    "occasione": "Cena di Stato, visita di Stato in Irlanda 14-15 febbraio 2018",
+    "luogo": "Áras an Uachtaráin, Dublino",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://president.ie/en/diary/details/president-hosts-a-state-dinner-in-honour-of-president-of-italy-h.e.-sergio",
+      "https://www.irishtimes.com/news/politics/italian-president-says-cultural-bonds-key-to-common-european-future-1.3392417"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "bassa",
+    "note": "CASO ITALIANO SENZA MENU: la pagina ufficiale del diario presidenziale (403 ai programmi) e l'Irish Times non riportano menu ne' vini nei riassunti letti. Da cercare a mano (RTE, Irish Independent, Sunday Times)."
+  },
+  {
+    "paese": "Irlanda",
+    "data": "2023-04-13",
+    "ospitante": "Leo Varadkar (Taoiseach)",
+    "ospite": "Joe Biden (Presidente degli Stati Uniti)",
+    "occasione": "Cena ufficiale per la visita del presidente USA",
+    "luogo": "Dublin Castle, State Apartments",
+    "piatti": [
+      "Lambay Island crab cake, asparagus, chervil, pickled cucumber, wasabi sesame",
+      "Roast saddle of lamb, confit lamb shoulder, duck fat fondant potato, rainbow carrots, pea and mint purée, sherry vinegar jus",
+      "Tonka bean, pear and maple syrup mousse tart, matcha tea crumb, ginger caramel",
+      "Guinness and treacle bread; Cuinneog butter"
+    ],
+    "vini": [
+      {
+        "vino": "Vino (non nominato)",
+        "cantina": null,
+        "annata": null,
+        "tipo": "non_noto",
+        "paese_vino": null,
+        "regione_vino": null
+      },
+      {
+        "vino": "Perry irlandese frizzante",
+        "cantina": null,
+        "annata": null,
+        "tipo": "bollicine",
+        "paese_vino": "Irlanda",
+        "regione_vino": null
+      },
+      {
+        "vino": "Kinsale Irish Mead (idromele)",
+        "cantina": "Kinsale Mead",
+        "annata": null,
+        "tipo": "dolce",
+        "paese_vino": "Irlanda",
+        "regione_vino": "Cork"
+      }
+    ],
+    "fonti": [
+      "https://www.irishtimes.com/food/2023/04/14/behind-the-scenes-at-the-biden-banquet-a-weeks-notice-security-checks-no-phones-and-coca-cola-for-the-us-president",
+      "https://www.irishtimes.com/food/2023/04/13/dinner-with-the-us-president-in-dublin-castle-whats-on-the-menu"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Irish Times (due pagine aperte). Cena offerta dal governo, non dal Presidente. Nessuna cantina o annata. Biden bevve Coca-Cola."
+  },
+  {
+    "paese": "Irlanda",
+    "data": "2024-05-19",
+    "ospitante": "Michael D. Higgins",
+    "ospite": "Sergio Mattarella (Presidente della Repubblica Italiana)",
+    "occasione": "Cena con il Presidente italiano (visita di tre giorni prima delle europee)",
+    "luogo": "Áras an Uachtaráin, Dublino",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://president.ie/diary/details/president-hosts-a-dinner-for-h.e-mr-sergio-mattarella-president-of-italy",
+      "https://www.agi.it/politica/news/2024-05-19/mattarella-a-dublino-al-centro-ue-e-donazione-parco-italia-26446470/"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "bassa",
+    "note": "CASO ITALIANO SENZA MENU: trovati solo il programma e i discorsi; nessun menu."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2004-05-21",
+    "ospitante": "Casa Reale di Spagna",
+    "ospite": "Invitati alle nozze di Felipe e Letizia",
+    "occasione": "Cena della vigilia delle nozze (non e' un pranzo di Stato)",
+    "luogo": "Palazzo El Pardo, Madrid",
+    "piatti": [
+      "Aperitivi nel Patio de los Austrias",
+      "Asparagi bianchi di Tudela con tartufo estivo e il suo brodo",
+      "Rana pescatrice con fave alla menta, ravioli di pomodoro iberico, aceto di Jerez",
+      "Petto d'anatra in escabeche leggero di vino rosso, purea di limone",
+      "Cioccolato, cocco e frutti rossi con sorbetto di agrumi"
+    ],
+    "vini": [
+      {
+        "vino": "Clarión",
+        "cantina": "Viñas del Vero",
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Spagna",
+        "regione_vino": "Somontano"
+      },
+      {
+        "vino": "Milmanda",
+        "cantina": "Torres",
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Spagna",
+        "regione_vino": "Conca de Barberà"
+      },
+      {
+        "vino": "Colección 125",
+        "cantina": "Chivite",
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Spagna",
+        "regione_vino": "Navarra"
+      },
+      {
+        "vino": "Reserva (magnum)",
+        "cantina": "Matarromera",
+        "annata": null,
+        "tipo": "rosso",
+        "paese_vino": "Spagna",
+        "regione_vino": "Ribera del Duero"
+      },
+      {
+        "vino": "Moscatel MR",
+        "cantina": "Telmo Rodríguez",
+        "annata": null,
+        "tipo": "dolce",
+        "paese_vino": "Spagna",
+        "regione_vino": "Málaga"
+      }
+    ],
+    "fonti": [
+      "https://www.casareal.es/ES/Documents/boda/cena/cena.html",
+      "https://www.vinetur.com/20260605102161/que-se-bebe-en-la-casa-real-mapa-del-vino-espanol.html"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "alta",
+    "note": "Menu pubblicato dalla Casa Reale (aperto). Annate non indicate. Il produttore del moscatel (Telmo Rodriguez) viene da Vinetur. Per il banchetto del giorno delle nozze Vinetur indica un Imperial Gran Reserva 1994 di CVNE, albarino Terras Gaudas e cava rosado Perelada (pagina aperta)."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2004-05-22",
+    "ospitante": "Casa Reale di Spagna",
+    "ospite": "Invitati alle nozze di Felipe e Letizia",
+    "occasione": "Banchetto di nozze (non e' un pranzo di Stato)",
+    "luogo": "Palazzo Reale, Madrid",
+    "piatti": [],
+    "vini": [
+      {
+        "vino": "Cava rosado (aperitivo)",
+        "cantina": "Perelada",
+        "annata": null,
+        "tipo": "bollicine",
+        "paese_vino": "Spagna",
+        "regione_vino": "Penedès"
+      },
+      {
+        "vino": "Albariño",
+        "cantina": "Terras Gaudas",
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Spagna",
+        "regione_vino": "Rías Baixas"
+      },
+      {
+        "vino": "Imperial Gran Reserva",
+        "cantina": "CVNE",
+        "annata": "1994",
+        "tipo": "rosso",
+        "paese_vino": "Spagna",
+        "regione_vino": "Rioja"
+      },
+      {
+        "vino": "Casta Diva",
+        "cantina": "Gutiérrez de la Vega",
+        "annata": null,
+        "tipo": "dolce",
+        "paese_vino": "Spagna",
+        "regione_vino": "Alicante"
+      }
+    ],
+    "fonti": [
+      "https://www.vinetur.com/20260605102161/que-se-bebe-en-la-casa-real-mapa-del-vino-espanol.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Vinetur dice che i dettagli variano da un mezzo all'altro; l'autore non conferma chi scelse i vini."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2018-04-16",
+    "ospitante": "Felipe VI e Letizia",
+    "ospite": "Marcelo Rebelo de Sousa (Presidente del Portogallo)",
+    "occasione": "Cena di gala, visita di Stato in Spagna",
+    "luogo": "Palazzo Reale, Madrid",
+    "piatti": [
+      "Menu a base di cozze e rana pescatrice (chef Ramón Freixa)"
+    ],
+    "vini": [
+      {
+        "vino": "Vino bianco, vino rosso, cava, porto (solo tipi, nessuna etichetta)",
+        "cantina": null,
+        "annata": null,
+        "tipo": "non_noto",
+        "paese_vino": null,
+        "regione_vino": null
+      }
+    ],
+    "fonti": [
+      "https://www.hola.com/realeza/casa_espanola/20180416122942/cena-gala-marcelo-rebelo-sousa-portugal/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Hola (pagina aperta). Caso con ospite portoghese; vini senza etichette."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2018-11-28",
+    "ospitante": "Felipe VI e Letizia",
+    "ospite": "Xi Jinping (Presidente della Cina)",
+    "occasione": "Cena di gala, visita di Stato 27-29 novembre 2018 (data della cena da verificare)",
+    "luogo": "Palazzo Reale, Madrid",
+    "piatti": [],
+    "vini": [
+      {
+        "vino": "Reserva Selección Especial",
+        "cantina": "Muga",
+        "annata": "2014",
+        "tipo": "rosso",
+        "paese_vino": "Spagna",
+        "regione_vino": "Rioja"
+      },
+      {
+        "vino": "Legardeta Chardonnay",
+        "cantina": "Chivite",
+        "annata": "2017",
+        "tipo": "bianco",
+        "paese_vino": "Spagna",
+        "regione_vino": "Navarra"
+      }
+    ],
+    "fonti": [
+      "https://nuevecuatrouno.com/2018/12/08/reyes-espana-felipe-vino-rioja-cena-gala-presidente-china/",
+      "https://www.vinetur.com/20260605102161/que-se-bebe-en-la-casa-real-mapa-del-vino-espanol.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Nueve Cuatro Uno (403, non aperta; dato dal riassunto di ricerca) e Vinetur (aperta) ricordano la cena a Xi senza darne i piatti. Piatti non trovati."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2021-11-16",
+    "ospitante": "Felipe VI e Letizia",
+    "ospite": "Sergio Mattarella (Presidente della Repubblica Italiana)",
+    "occasione": "Cena di gala, visita di Stato in Spagna (prima cena di gala al Palazzo Reale dopo la pandemia, circa 90 ospiti)",
+    "luogo": "Palazzo Reale, Madrid (salone da pranzo di gala)",
+    "piatti": [
+      "Txangurro (granchio) con tuorli di riccio di mare e spuma di cavolfiore",
+      "Nasello su pil-pil di sottaceti",
+      "Castagna con vaniglia e meringa"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.quien.com/realeza/2021/11/17/reina-letizia-deslumbra-primera-cena-gala-en-dos-anos",
+      "https://www.hola.com/realeza/casa_espanola/20211116199686/reyes-felipe-letizia-reciben-presidente-italia/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "CASO ITALIANO. Menu da Quién (aperta); i vini non compaiono in nessuna pagina letta. Da cercare: comunicato Casa Reale del 16/11/2021 e Vinetur/Sobremesa."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2022-06-28",
+    "ospitante": "Felipe VI e Letizia",
+    "ospite": "Capi di Stato e di governo del vertice NATO",
+    "occasione": "Cena di gala per il vertice NATO",
+    "luogo": "Palazzo Reale, Madrid",
+    "piatti": [
+      "Tredici aperitivi (buñuelo de bacalao, tortilla de camarón, brioche di tonno rosso, ceviche di corvina, gazpacho ecc.)",
+      "Nasello con salsa meunière, tapioca e uova di trota",
+      "Spuma di cocco con granita di menta e frutto della passione"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.elindependiente.com/tendencias/2022/06/28/detalles-menu-cena-palacio-real-cumbre-otan-letizia-traje-repetido/",
+      "https://nuevecuatrouno.com/2022/06/30/vinos-rioja-protagonistas-cumbre-otan-museo-prado-cena/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "El Independiente (aperta): vini non noti. Il titolo di Nueve Cuatro Uno (non aperta, 403) dice che vini di Rioja furono protagonisti alla cena al Museo del Prado: da leggere a mano."
+  },
+  {
+    "paese": "Spagna",
+    "data": "2026-06-08",
+    "ospitante": "Chiesa di Madrid (palazzo arcivescovile; ospitante non indicato nella fonte)",
+    "ospite": "Papa Leone XIV",
+    "occasione": "Cena arcivescovile durante la visita del Papa a Madrid",
+    "luogo": "Palazzo arcivescovile di Madrid",
+    "piatti": [
+      "Croquetas de cocido, jamón ibérico, salmone affumicato",
+      "Gazpacho con txangurro; insalata russa con gamberi di Motril",
+      "Cernia al forno",
+      "Soufflé di Lhardy (menu di Lhardy scelto dalla Real Academia de Gastronomía)"
+    ],
+    "vini": [
+      {
+        "vino": "Trapera (rosado)",
+        "cantina": "Bodegas Margón",
+        "annata": "2024",
+        "tipo": "rosato",
+        "paese_vino": "Spagna",
+        "regione_vino": "DO León"
+      },
+      {
+        "vino": "Ultreia Villegas (tinto)",
+        "cantina": "Raúl Pérez",
+        "annata": "2023",
+        "tipo": "rosso",
+        "paese_vino": "Spagna",
+        "regione_vino": "DO Bierzo"
+      },
+      {
+        "vino": "Blanco godello (cuvée per Lhardy)",
+        "cantina": "Raúl Pérez",
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Spagna",
+        "regione_vino": "DO Bierzo"
+      }
+    ],
+    "fonti": [
+      "https://www.directoalpaladar.com/enologia/ribera-rioja-tres-vinos-que-se-sirvieron-cena-arzobispal-al-papa-leon-xiv-eran-leon",
+      "https://www.eldebate.com/espana/castilla-y-leon/20260608/tres-vinos-leoneses-le-han-servido-papa-cena-palacio-episcopal-madrid_426498_amp.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "CASO VATICANO (Papa come ospite). Direct al Paladar aperta; El Debate e Diario de Leon concordano sui tre vini della provincia di Leon."
+  },
+  {
+    "paese": "Grecia",
+    "data": "2021-03-24",
+    "ospitante": "Katerina Sakellaropoulou (Presidente della Repubblica Ellenica)",
+    "ospite": "Capi di Stato e dignitari per il bicentenario della Rivoluzione del 1821",
+    "occasione": "Cena al Palazzo Presidenziale (menu di Quaresima, solo pesce; chef Lefteris Lazarou)",
+    "luogo": "Palazzo Presidenziale, Atene",
+    "piatti": [
+      "Biscotto al nero di seppia con crema di tarama bianca e uova di pesce",
+      "Kakavia (zuppa di pesce) con peskandritsa dell'Eubea e olio di Kalamata",
+      "Tritato di gamberi in brodo con foglia di cavolo e zafferano di Kozani",
+      "Filetto di christopsaro con purea di radici invernali e pomodorini cretesi",
+      "Cioccolato bianco e mastice di Chio, pistacchi di Egina"
+    ],
+    "vini": [
+      {
+        "vino": "Vini bianchi greci (non nominati)",
+        "cantina": null,
+        "annata": null,
+        "tipo": "bianco",
+        "paese_vino": "Grecia",
+        "regione_vino": null
+      },
+      {
+        "vino": "Apospiriti (rosso dolce)",
+        "cantina": "Oinopoiitiki Lipsoi (cantina di Lipsi)",
+        "annata": null,
+        "tipo": "dolce",
+        "paese_vino": "Grecia",
+        "regione_vino": "Lipsi (Dodecaneso)"
+      }
+    ],
+    "fonti": [
+      "https://www.athensvoice.gr/politics/707206_proedriko-megaro-menoy-toy-leyteri-lazaroy-stoys-igetes"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Athens Voice (pagina aperta). Senza annate ne' etichette dei bianchi."
+  },
+  {
+    "paese": "Portogallo",
+    "data": "2016-11-28",
+    "ospitante": "Marcelo Rebelo de Sousa (Presidente del Portogallo)",
+    "ospite": "Felipe VI e Letizia (Re di Spagna)",
+    "occasione": "Cena di gala della visita di Stato in Portogallo",
+    "luogo": "Palazzo dei Duchi di Braganza, Guimarães",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://www.hola.com/realeza/casa_espanola/2016112890031/reyes-espana-cena-gala-portugal/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "SENZA MENU: l'articolo di Hola (aperto) descrive la cena (circa 150 ospiti) ma non menu ne' vini. Nessuna fonte portoghese trovata (budget di ricerche finito)."
+  }
+]

@@ -1,0 +1,2879 @@
+[
+ {
+  "paese": "Danimarca",
+  "data": "2011-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel (ricevimento e cena di Capodanno) della regina, ore 19.30",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Crème vichyssoise (vellutata di porri e patate)",
+   "Terrin af vildtlever, salat af rødbede og æble (terrina di fegato di selvaggina, insalata di barbabietola e mela)",
+   "Farseret svinebryst, pommes archiduchesse, ærter (petto di maiale ripieno, patate, piselli)",
+   "Marcel chokoladekage (torta al cioccolato)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Château de Caïx 1985, Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1985,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moët & Chandon Cuvée Speciale M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-til-nytaarskur-og-taffel-2011"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2011-05-11",
+  "ospite": "Lee Myung-bak, presidente della Corea del Sud, e la moglie Kim Yoon-ok (visita di Stato, maggio 2011)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dalla Corea del Sud",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Fisketerrine med dampede muslinger, peberfrugtmousse (terrina di pesce con cozze al vapore, mousse di peperoni)",
+   "Farseret andebryst, ærter og stegte kartofler, sauce Rouennaise (petto d'anatra ripieno, piselli, patate, salsa alla rouennaise)",
+   "Ostetærte (torta al formaggio)",
+   "Vandbakkelseskrans med rabarber (corona di pasta choux al rabarbaro)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2008",
+    "cantina": null,
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "La pagina non scrive 'Cahors' su questa riga"
+   },
+   {
+    "vino": "Chateau de Cayx 1999, Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moët & Chandon M&H Cuvée Speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/indgaende-statsbesog-fra-sydkorea-maj-2011",
+   "https://www.kongehuset.dk/en/menu/news/state-visit-from-the-republic-of-korea-may-2011"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il menu è dentro la pagina della visita di Stato (pubblicata il 4 maggio 2011); la data della cena (11 maggio) è scritta nel testo. I nomi del presidente e della moglie non sono sulla pagina."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2011-10-12",
+  "ospite": "Ospiti del concerto di Fredensborg",
+  "occasione": "Cena a buffet dopo il Fredensborg Slotskoncert (concerto degli allievi del conservatorio ritmico)",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "concerto",
+  "piatti": [
+   "Græskarflan med rimet torsk (sformato di zucca con merluzzo marinato)",
+   "Tigerrejer, muslinger og krydderurtesalat (gamberoni, cozze, insalata di erbe)",
+   "Rissalat med muslinger (insalata di riso con cozze)",
+   "Semulje med kylling (semolino con pollo)",
+   "Æg mimosa, salat med bønner og kartofler, filopakker med rillette, frikadeller (uova mimosa, insalata di fagioli, pasta fillo, polpette)",
+   "Venaison bourguignon, puré af porre og kartoffel (stufato di cacciagione alla borgognona)",
+   "Æblefromage, tiramisu, små tærter med solbær i rom, frugtfade (dolci e frutta)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2008",
+    "cantina": null,
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 1999",
+    "cantina": "Château de Cayx",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-fredensborg-slotskoncert-den-12-oktober-2011"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "La pagina non indica champagne."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Kartoffelsuppe med persille (zuppa di patate al prezzemolo)",
+   "Fasan à la Bourguignonne, puré di sedano e porro (fagiano alla borgognona)",
+   "Profiteroles med blå ost (profiteroles al formaggio erborinato)",
+   "Marcelkage med pomerans (torta con arancia amara)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Chateau de Cayx 1995 Magnum",
+    "cantina": "Château de Cayx",
+    "annata": 1995,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moët & Chandon Cuvee Special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-nytarstaffel-1-januar-2012"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-01-14",
+  "ospite": "Pubblico della serata di gala",
+  "occasione": "Spuntino 'souper' nell'intervallo della festforestilling (serata di gala) alla DR Koncerthus per i 40 anni di regno",
+  "luogo": "DR Koncerthuset (Copenaghen)",
+  "categoria": "ricevimento",
+  "piatti": [
+   "Rimmed laks, radise, rygeost, peberrod og karse (salmone, ravanello, ricotta affumicata, rafano)",
+   "Kalveterrin, brændt hø, trøffelcreme, tyttebær og urter (terrina di vitello, fieno bruciato, crema di tartufo, mirtilli rossi)",
+   "Dehydreret rødbede, solbær og pulveriseret gran (barbabietola disidratata, ribes nero, polvere di abete)",
+   "Agurk, stenbiderrogn og creme fraiche (cetriolo, uova di lompo, panna acida)",
+   "Sprød croquette af 'klipfisk' (crocchetta di baccalà)",
+   "Karamelliseret løg, ostestøv og timian (cipolla caramellata, polvere di formaggio, timo)",
+   "72% chokolade, kaffe og tørret frugt (cioccolato 72%, caffè, frutta secca)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle du Prince, Cahors 2008",
+    "cantina": null,
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx, Cahors 2008",
+    "cantina": "Château de Cayx",
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-ved-festforestilling-i-drs-koncerthus-den-14-januar"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-01-15",
+  "ospite": "Corte e invitati",
+  "occasione": "Gallataffel (cena di gala) per i 40 anni di regno della regina Margrethe II",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Fisketerrin (terrina di pesce)",
+   "Æg mimosa og julesalat (uova mimosa, insalata)",
+   "Oksemørbrad, pommes Anna, grønne ærter, sauce bordelaise (filetto di manzo, patate Anna, piselli, salsa bordolese)",
+   "Ostetærte (torta al formaggio)",
+   "Jubilæumskage (torta del giubileo)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2009 Cahors",
+    "cantina": null,
+    "annata": 2009,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2007",
+    "cantina": "Château de Cayx",
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnata dalla dicitura 'en l'honneur du 40ème anniversaire du règne'"
+   },
+   {
+    "vino": "Champagne Mercier Cuvée Speciale M&H",
+    "cantina": "Mercier",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-soendag-den-15-januar-2012"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-02-01",
+  "ospite": "Corpo diplomatico",
+  "occasione": "Cena della coppia reale per il corpo diplomatico (40 anni di regno)",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Terrine med vildt og gås (terrina di selvaggina e oca)",
+   "Rosenkål og humus (cavolini e hummus)",
+   "Dådyrfilet, sauterede kartofler, rosmarinbagte æbler, pebersauce (filetto di daino, patate, mele al rosmarino, salsa al pepe)",
+   "Ostefromage (mousse di formaggio)",
+   "Dadelkage (torta ai datteri)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2008 Cahors",
+    "cantina": null,
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx Cuvée Royale Prestige 1998",
+    "cantina": "Château de Cayx",
+    "annata": 1998,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Mercier Cuvée Speciale M&H",
+    "cantina": "Mercier",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-middag-for-det-diplomatiske-korps"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-03-26",
+  "ospite": "Carlo, Principe di Galles, e Camilla, Duchessa di Cornovaglia (visita ufficiale)",
+  "occasione": "Cena della coppia reale per il Principe di Galles e la Duchessa di Cornovaglia",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Hummerbisque med ravioli (bisque di astice con ravioli)",
+   "Farseret andebryst, kartoffelsoufflé, rosenkål (petto d'anatra ripieno, soufflé di patate, cavolini)",
+   "Champignontærte (torta di funghi)",
+   "Dadelkage (torta ai datteri)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2008 Cahors",
+    "cantina": null,
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2008",
+    "cantina": "Château de Cayx",
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnato da 'En l'honneur du 40ème anniversaire du règne (Jubilæumsvin)'"
+   },
+   {
+    "vino": "Moët et Chandon (Champagne) Cuvée spéciale M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-middag-for-prinsen-af-wales-og-hertuginden-af-cornwall"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-06-14",
+  "ospite": "Organizzazioni imprenditoriali europee (BusinessEurope)",
+  "occasione": "Cena della regina e del principe consorte per le organizzazioni europee di imprese (riunione del Council of Presidents)",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Bagt laks med rygeost, stenbiderrogn og saltet agurk (salmone al forno, ricotta affumicata, uova di lompo, cetriolo)",
+   "Himmerlands okseryg, gratinerede kartofler, gulerødder, portvinssky (manzo, patate gratinate, carote, salsa al porto)",
+   "Roquefort tourte (torta al Roquefort)",
+   "Mandelbund med citroncreme, rabarberkompot (base di mandorle, crema al limone, rabarbaro)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2007 Cahors",
+    "cantina": null,
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1986 Cahors, magnum",
+    "cantina": "Château de Cayx",
+    "annata": 1986,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Mercier Cuvée Special M&H",
+    "cantina": "Mercier",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-middag-paa-christiansborg-slot-kl-2000",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-hm-the-queen-and-hrh-the-prince-consorts-dinner-at-christiansborg-palac"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-06-15",
+  "ospite": "Hu Jintao, presidente della Cina, e la moglie (visita di Stato 14-16 giugno 2012)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato della Cina",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Dampet sandartfilet, risret med Rømørejer, sauce pistou (filetto di lucioperca, riso con gamberi, salsa al pesto)",
+   "Kyllingfrikassé (fricassea di pollo)",
+   "Langtidsstegt svinekam med ingefær (arrosto di maiale con zenzero)",
+   "Ærteparisienne, pommes archiduchesse (piselli, patate)",
+   "Dansk ostetærte (torta di formaggio danese)",
+   "Fragilité med friske danske jordbær (dolce alle fragole danesi)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2007 Cahors",
+    "cantina": null,
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2007",
+    "cantina": "Château de Cayx",
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnato da 'En L'honneur du 40e Anniversaire du Règne'"
+   },
+   {
+    "vino": "Champagne Mercier Cuvée special M&H",
+    "cantina": "Mercier",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-christiansborg-slot-kl-2000",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-the-state-banquet-on-the-occasion-of-the-state-visit-from-china-at-chris"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina ('il presidente della Cina e la moglie')."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-06-19",
+  "ospite": "Volontari ('Det Frivillige Danmark')",
+  "occasione": "Garden party della coppia reale per i volontari, ore 15.30",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "ricevimento",
+  "piatti": [
+   "Sandwich con formaggio fresco e cetriolo",
+   "Blinis con crème fraîche, senape, erba cipollina, crescione e uova di trota",
+   "Knækbrød med laks affumicato a freddo, rafano, ravanelli, aneto",
+   "Nøddebund med jordbærmousse (dolce alle nocciole e fragole)",
+   "Browniebund med mousse og sommerbær (brownie e frutti di bosco)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle du Prince Cahors 2008",
+    "cantina": null,
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx Cahors 2008",
+    "cantina": "Château de Cayx",
+    "annata": 2008,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-regentparrets-haveselskab-den-19-juni-2012"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-10-23",
+  "ospite": "Ivan Gašparovič, presidente della Slovacchia (visita di Stato)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dalla Slovacchia",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Farserede artiskokker (carciofi ripieni)",
+   "Fyldt fjerkræ, stegte kartofler, ærteparisienne, sauce bordelaise (pollame ripieno, patate, piselli, salsa bordolese)",
+   "Salat mimosa",
+   "Roulade med pomerans (rotolo all'arancia amara)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2007 Cahors",
+    "cantina": null,
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1989 Cahors Magnum Cuvee des Noces d'Argent",
+    "cantina": "Château de Cayx",
+    "annata": 1989,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Magnum, 'Cuvée des Noces d'Argent' (nozze d'argento)"
+   },
+   {
+    "vino": "Champagne Moet & Chandon Cuvée special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-fredensborg-slot-den-23-oktober-2012",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-for-the-gala-dinner-at-fredensborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2012-11-06",
+  "ospite": "Ospiti del concerto di Fredensborg",
+  "occasione": "Cena dopo il concerto di Fredensborg (giovani musicisti dell'Accademia Reale di Musica di Aarhus/Aalborg)",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "concerto",
+  "piatti": [
+   "Fish tureen with mild chilli custard (terrina di pesce)",
+   "Salmon with crispy herbs and rice salad with shrimps (salmone, insalata di riso e gamberi)",
+   "Gullasch of fallow deer with potato/scallion purée au gratin (gulasch di daino)",
+   "Quiche Lorraine, flan al crescione e ai funghi, tart al formaggio",
+   "Pumpkin pie, apple soufflé, roulade with pomerans (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle Du Prince 2007 Cahors",
+    "cantina": null,
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1989 Cahors Magnum Cuvee des Noces d'Argent",
+    "cantina": "Château de Cayx",
+    "annata": 1989,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Magnum, 'Cuvée des Noces d'Argent'"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/musik-og-menu-pa-fredensborg-slot-den-6-november-2012",
+   "https://www.kongehuset.dk/en/menu/news/music-and-menu-for-fredensborg-palace-tuesday-6-november-2012"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il menu è presente solo nella pagina inglese (quella danese ha solo la musica)."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2013-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Fasan consommé (consommé di fagiano)",
+   "Glaseret benskinke, glaserede løg, gulerodsflan, stegte kartofler (prosciutto glassato, cipolle, sformato di carote, patate)",
+   "Ost i butterdej (formaggio in pasta sfoglia)",
+   "Risrand (corona di riso)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Chateau de Cayx 1999 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moët & Chandon Cuvée special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-nytarstaffel-1-januar-2013"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2013-04-04",
+  "ospite": "Sauli Niinistö, presidente della Finlandia, e la moglie (visita di Stato 4-5 aprile 2013)",
+  "occasione": "Cena di gala (Gallataffel) per la visita di Stato dalla Finlandia",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Klipfiskmousse med jomfruhummer (mousse di baccalà con scampi)",
+   "Spydstegt muflon, selleripuré, stegte kartofler, sauce bordelaise (muflone allo spiedo, purè di sedano, patate)",
+   "Ostetærte (torta al formaggio)",
+   "Æblekage med vaniljecreme (torta di mele con crema alla vaniglia)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2009 Cahors",
+    "cantina": null,
+    "annata": 2009,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1999 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moet & Chandon Cuvee Speciale M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-fredensborg-slot-kl-2000",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-the-gala-banquet-fredensborg-palace-4-april-2013-8-pm"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina ('il presidente della Finlandia e la moglie'). La pagina danese ha un refuso: 'den 4. april 2012'."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2013-06-25",
+  "ospite": "Re Willem-Alexander e regina Máxima dei Paesi Bassi (visita ufficiale, un giorno)",
+  "occasione": "Pranzo per la visita ufficiale dei Paesi Bassi",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "pranzo",
+  "piatti": [
+   "Indbagt laks med beurre blanc (salmone in crosta, burro bianco)",
+   "Spydstegt dyrekølle, soufflerede kartofler og kålroe (cosciotto di cervo allo spiedo, patate soufflé e rape)",
+   "Salade mimosa",
+   "Vandbakkelseskrans med pomerans (corona di pasta choux all'arancia amara)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle du Prince 2011 Cahors",
+    "cantina": null,
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1986 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1986,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Domaine Chaupe Jurancon 2009",
+    "cantina": "Domaine Chaupe",
+    "annata": 2009,
+    "tipo": "bianco",
+    "paese_vino": "Francia",
+    "regione_vino": "Jurançon",
+    "nota": "La pagina non dice se secco o dolce"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-ved-frokost-paa-fredensborg-slot-kl-1230",
+   "https://www.kongehuset.dk/en/menu/news/menu-for-luncheon-at-fredensborg-palace-at-1230"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2013-09-18",
+  "ospite": "Trương Tấn Sang, presidente del Vietnam, e la moglie Mai Thi Hanh (visita di Stato 18-20 settembre 2013)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dal Vietnam",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Klipfiskemousse med lakserogn (mousse di baccalà con uova di salmone)",
+   "Kylling i citron med carotter og majs (pollo al limone, carote, mais)",
+   "Svinenakke med bladbeder, selleri, ærter og ingefærsauce (collo di maiale, bietole, sedano, piselli, salsa di zenzero)",
+   "Rissalat med rejer (insalata di riso con gamberi)",
+   "Vandbakkelseskrans med pomerans (corona di pasta choux all'arancia amara)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2011 Cahors",
+    "cantina": null,
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1989, MG Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1989,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "MG = magnum"
+   },
+   {
+    "vino": "Champagne Charles Heidsieck Brut",
+    "cantina": "Charles Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-fredensborg-slot-kl-2000-2",
+   "https://www.kongehuset.dk/en/menu/news/the-menu-and-music-at-the-state-banquet-fredensborg-palace-18-september-2013-2000-hrs"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina (solo 'First Lady Mai Thi Hanh')."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2014-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Fasan consommé (consommé di fagiano)",
+   "Skaldyr ballotine, hummerbisque, endivie in vinaigrette (ballottina di crostacei, bisque di astice, indivia)",
+   "Ovnstegt vildt, haricots verts, pommes Anna (selvaggina al forno, fagiolini, patate Anna)",
+   "Chokoladekage med crème anglaise (torta al cioccolato)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "La Cigaralle 2011",
+    "cantina": null,
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1989 Magnum",
+    "cantina": "Château de Cayx",
+    "annata": 1989,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Rogomme de Cayx 2012",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rogomme: liquore/vino liquoroso della tenuta; la pagina non lo classifica"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2014"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2014-03-12",
+  "ospite": "Governo, Folketing e deputati europei danesi",
+  "occasione": "Aftenselskab (serata con cena) della coppia reale per governo, Folketing e europarlamentari danesi, ore 19.30",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "serata",
+  "piatti": [
+   "Grillet tun, fisketerrine, æg mimosa, fennikel (tonno alla griglia, terrina di pesce)",
+   "Oksemørbrad, pommes Anna, græskarpuré, peber sauce (filetto di manzo, patate, purè di zucca, salsa al pepe)",
+   "Æblefromage (mousse di mele)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2011 Cahors",
+    "cantina": null,
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Les Marches de Cayx 1991 Cahors",
+    "cantina": null,
+    "annata": 1991,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Cuvée della tenuta; la pagina non scrive la cantina"
+   },
+   {
+    "vino": "Caprice 2005 Sauternes",
+    "cantina": null,
+    "annata": 2005,
+    "tipo": "dolce",
+    "paese_vino": "Francia",
+    "regione_vino": "Sauternes",
+    "nota": "Cantina non indicata"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-regentparrets-aftenselskab-pa-christiansborg-slot-kl-1930"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2014-03-17",
+  "ospite": "Abdullah Gül, presidente della Turchia, e la moglie (visita di Stato 17-19 marzo 2014)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dalla Turchia, ore 20.00",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Terrine af Vesterhavsfisk med græskar- og fennikelflan (terrina di pesci del Mare del Nord, sformato di zucca e finocchio)",
+   "Oksefilet med gulerod- og kartoffelkage, champignons à la crème (filetto di manzo, torta di carote e patate, funghi)",
+   "Indbagt Reblochon-ost (Reblochon in crosta)",
+   "Pavlova med pære og granatæble (pavlova con pera e melograno)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2011",
+    "cantina": null,
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "La Royale Cuvee Prestige Chateau de Cayx 1997 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1997,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "La pagina scrive 'La Royale Cuvée Prestige Château de Cayx 1997'"
+   },
+   {
+    "vino": "Champagne Möet & Chandon Cuvee Speciale M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-amalienborg-kl-2000",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-the-state-banquet-at-amalienborg"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina ('Repubblica di Turchia')."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2015-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Fiskecreme (crema di pesce)",
+   "Indbagt oksemørbrad, glaserede skorzonerrødder, kartoffelkage, sauce bordelaise (filetto di manzo in crosta, scorzonera glassata)",
+   "Svampetærte (torta di funghi)",
+   "Paris-Brest med pomerans (Paris-Brest all'arancia amara)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Chateau de Cayx 1998",
+    "cantina": "Château de Cayx",
+    "annata": 1998,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "La Royale Prestige, Cahors",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Senza annata né cantina sulla pagina"
+   },
+   {
+    "vino": "Champagne Moet et Chandon, Cuvee Speciale M/H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2015"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2015-03-17",
+  "ospite": "Re Willem-Alexander e regina Máxima dei Paesi Bassi (visita di Stato 17-19 marzo 2015)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dai Paesi Bassi, ore 20.00",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Feuilleté med kammusling og jomfruhummer (sfoglia con capesante e scampi)",
+   "Fennikel crudité",
+   "Dyreryg med pommes sautées og vildtsauce (sella di selvaggina, patate, salsa)",
+   "Roquefort-tærte, radiser og selleri (torta al Roquefort)",
+   "Stikkelsbærkage med crème anglaise (torta all'uva spina)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2012 Cahors",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1999 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moët & Chandon Cuvee Special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-christiansborg-slot-kl-2000-2",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-the-state-banquet-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2015-04-15",
+  "ospite": "Famiglia reale e invitati",
+  "occasione": "Cena di gala (Gallataffel) per i 75 anni della regina Margrethe II, ore 20.00",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Helleflynder, urtesalat, kammuslinger og stenbiderrogn (halibut, insalata di erbe, capesante, uova di lompo)",
+   "Oksemørbrad, pommes rösti, hvide asparges, perleløg, sauce af morkler (filetto di manzo, rösti, asparagi bianchi, spugnole)",
+   "Friskost flan, vårsalater, pærer og trøffelvinaigrette (flan di formaggio fresco, pere, tartufo)",
+   "Fødselsdagskage (torta di compleanno)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2012",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx Cuvée Majesté 2012 en l'honneur de la Reine",
+    "cantina": "Château de Cayx",
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Cuvée speciale 'in onore della Regina' (la pagina non scrive 'Cahors' su questa riga)"
+   },
+   {
+    "vino": "Môet et Chandon Cuvée Special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-gallataffel-pa-christiansborg-slot",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-the-gala-dinner-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2015-04-16",
+  "ospite": "Famiglia reale e invitati",
+  "occasione": "Cena a Fredensborg per i 75 anni della regina Margrethe II, ore 20.00",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "gala",
+  "piatti": [
+   "Taskekrabbe timbale, krabbe bisque (timballo di granchio, bisque)",
+   "Farseret kalkunbryst, pommes sautées, bagte løg, hvidvinssauce (petto di tacchino ripieno)",
+   "Feuilleté au camembert",
+   "Succés kage (torta succès)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2012 Cahors",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx Cuvée de Majesté 2012 en l'honneur de la Reine",
+    "cantina": "Château de Cayx",
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Cuvée speciale 'in onore della Regina'"
+   },
+   {
+    "vino": "Laurent-Perrier Champagne",
+    "cantina": "Laurent-Perrier",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-middag-pa-fredensborg-slot",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-at-the-dinner-at-fredensborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2015-11-10",
+  "ospite": "Settore del turismo",
+  "occasione": "Cena a buffet dopo il concerto di Fredensborg per il settore turistico",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "concerto",
+  "piatti": [
+   "Fisketerrin på helleflynder fra Grønland (terrina di halibut della Groenlandia)",
+   "Rissalat med chorizo og rejer, grønne bønner og kartofler, majssalat, æg mimosa (insalate)",
+   "Terrin af indmad, grønkålsflan, græskartærte, udvalg af oste (terrina di frattaglie, flan di cavolo nero, torta di zucca, formaggi)",
+   "Vildt ragout med selleripuré (ragù di selvaggina)",
+   "Dadelkage, æblefromage, roulade med pomerans (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2012 Cahors",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2000 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2000,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-fredensborgkoncert-0"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2016-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Fisketerrin med gele af grønne tomater, fennikel og selleri (terrina di pesce, gelatina di pomodori verdi)",
+   "Dyreryg med vildtsauce, sauteret majs og pommes Anna (sella di selvaggina, mais, patate Anna)",
+   "Grøn salat med rødbede og vinaigrette (insalata verde con barbabietola)",
+   "Roulade med pomerans (rotolo all'arancia amara)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Chateau de Cayx 1999 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1999,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Moet et Chandon, Cuvée speciale M/H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/menu/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2016",
+   "https://www.kongehuset.dk/en/menu/news/menu-and-music-for-new-years-banquet-1-january-2016"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2016-03-15",
+  "ospite": "Mondo dell'arte e della cultura",
+  "occasione": "Aftenselskab for kunst og kultur (serata della regina per arte e cultura), ore 19.30",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "serata",
+  "piatti": [
+   "Brandade af saltet torsk, marinerede rejer, krydderurtesalat (brandade di baccalà, gamberi marinati)",
+   "Oksemørbrad, pommes Macaire, ærter à la parisienne, sauce bordelaise (filetto di manzo, patate, piselli)",
+   "Pomeransfromage på biscuitbund (mousse all'arancia amara su base di biscotto)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2013 Cahors",
+    "cantina": null,
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2011 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée Special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-aftenselskab-for-kunst-og-kultur",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-arts-and-culture-ball"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2016-04-13",
+  "ospite": "Enrique Peña Nieto, presidente del Messico, e la moglie (visita di Stato 13-14 aprile 2016)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dal Messico, ore 20.00",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Gedde soufflé, grønne asparges, ramsløg, ørrederogn (soufflé di luccio, asparagi verdi, aglio orsino, uova di trota)",
+   "Glaceret frilandsgris, jordskokker, majroe, morkler (maiale glassato, topinambur, rape, spugnole)",
+   "Roquefort-tærte (torta al Roquefort)",
+   "Baba au rhum, syltet kumquat (babà al rum, kumquat sciroppati)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2013 Cahors",
+    "cantina": null,
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 1989 Cahors - Jeroboam",
+    "cantina": "Château de Cayx",
+    "annata": 1989,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Formato Jéroboam (3 litri)"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée Special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-fredensborg-slot",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-the-state-banquet-at-fredensborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina ('Stati Uniti Messicani')."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2016-10-14",
+  "ospite": "Atleti danesi dei Giochi Olimpici e Paralimpici di Rio",
+  "occasione": "Ricevimento della regina per gli atleti danesi di Rio 2016, ore 12.30 (menu brasiliano)",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "ricevimento",
+  "piatti": [
+   "Salgado (stuzzichini brasiliani in pasta), pirogger",
+   "Ristet hvedebrød med brandade (crostino con brandade)",
+   "Ceviche af tun med lime, mynte, chili (ceviche di tonno)",
+   "Kyllingespyd med chipotlemayo (spiedino di pollo)",
+   "Wrap med laks, koriander og avocado",
+   "Sliders med pulled beef og mangosalsa",
+   "Hjertesalat med fermenteret hvidløgscreme",
+   "Passionsfrugtmousse med chokolade, pærekage med kokos (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "LA CIGARELLE DU PRINCE 2013 CAHORS",
+    "cantina": null,
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "CHÂTEAU DE CAYX 2010 CAHORS",
+    "cantina": "Château de Cayx",
+    "annata": 2010,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-ved-reception-for-de-danske-atleter-ved-de-olympiske-lege-og-de-paralympiske-lege-i-rio-de"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Anche succo di frutta fresco di Gråsten Slot (analcolico)."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2017-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Fasan consommé, kød- og melboller (consommé di fagiano, polpettine)",
+   "Lammeryg, pommes noisette, spinatflan, rosmarin sky (schiena d'agnello, patate, sformato di spinaci)",
+   "Ostetærte (torta al formaggio)",
+   "Kumquatkage med marengs (torta di kumquat con meringa)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Château de Cayx 2010 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2010,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée M&H Special",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2017"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2017-01-24",
+  "ospite": "Guðni Th. Jóhannesson, presidente dell'Islanda, e la moglie Eliza Reid (visita di Stato 24-26 gennaio 2017)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dall'Islanda, ore 20.00",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Terrine de turbot et langoustine, crudités de fenouil, raifort à la crème, huile d'aneth (menu in francese: terrina di rombo e scampi, finocchio, rafano, olio d'aneto)",
+   "Cuissot et selle de chevreuil, pommes Macaire, chou frisé, jus de venaison (cosciotto e sella di capriolo, patate, cavolo riccio)",
+   "Tourte aux champignons (torta di funghi)",
+   "Dur-Mou"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2012 Cahors",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2010 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2010,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Champagne Möet et Chandon Cuvée Special M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-amalienborg"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente non è scritto sulla pagina del menu (compare solo nel titolo del calendario ufficiale: 'presidente dell'Islanda e Eliza Jean Reid')."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2017-03-28",
+  "ospite": "Re Filippo e regina Mathilde del Belgio (visita di Stato 28-30 marzo 2017)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dal Belgio, ore 20.00",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Rokkevinge roulade med ramsløg (rotolo di razza all'aglio orsino)",
+   "Oksemørbrad en croute, pommes soufflé, saltbagt selleri, sauce bordelaise (filetto di manzo in crosta, sedano al sale)",
+   "Svampetærte (torta di funghi)",
+   "Kumquat fromage (mousse di kumquat)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2013 Cahors",
+    "cantina": null,
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 1993 Magnum Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 1993,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Magnum"
+   },
+   {
+    "vino": "Champagne Moët & Chandon Cuvée Spéciale des Souverains",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "Cuvée dedicata ai sovrani (dicitura della pagina)"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-the-state-banquet-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2017-10-24",
+  "ospite": "Settore ambiente e alimentazione",
+  "occasione": "Cena a buffet dopo il concerto di Fredensborg per il settore ambiente e alimentazione",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "concerto",
+  "piatti": [
+   "Friteret svampe duxelle med svampemayonnaise (funghi fritti, maionese ai funghi)",
+   "Marselisborg skinke med bagte jordskokker (prosciutto, topinambur al forno)",
+   "Havtaske og syltede grønne tomater (coda di rospo, pomodori verdi)",
+   "Farseret gråand, græskar og sauce på sure kirsebær (anatra ripiena, zucca, salsa di amarene)",
+   "Kåldolmer med tunge, ris og tørret frugt (involtini di cavolo)",
+   "Kaninterrin med sort dansk hummer (terrina di coniglio)",
+   "Udvalg af danske oste med hyben- og æblekompot (formaggi danesi)",
+   "Blommekage, tærte med kumquats og marengs, æblefromage (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "LA CIGARALLE DU PRINCE 2013 CAHORS",
+    "cantina": null,
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "CHATEAU DE CAYX 2011 CAHORS",
+    "cantina": "Château de Cayx",
+    "annata": 2011,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-fredensborgkoncert"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2018-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Kammuslingterrine, glaserede jordskokker (terrina di capesante)",
+   "Farseret vagtel, bagt selleri, ærter française, trøffelsauce (quaglia ripiena, sedano, piselli, salsa al tartufo)",
+   "Reblochon-tærte (torta al Reblochon)",
+   "Rubinsteinkage (torta Rubinstein)"
+  ],
+  "vini": [
+   {
+    "vino": "ROSENBORGVIN",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "CUVEE MAJESTE 2012 CAHORS",
+    "cantina": null,
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Cantina non indicata sulla pagina"
+   },
+   {
+    "vino": "MOËT ET CHANDON CUVEE M & H SPECIAL",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2018"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2018-05-26",
+  "ospite": "Famiglia reale e invitati",
+  "occasione": "Cena di gala (Gallataffel) per i 50 anni del principe ereditario Frederik",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Aspargesflan med vild brøndkarse og fjordrejer (flan di asparagi, crescione, gamberetti di fiordo)",
+   "Ryg af dansk sommerbuk, spidskål, nye kartofler, morkelsauce (capriolo, cavolo a punta, patate novelle, spugnole)",
+   "Roqueforttærte (torta al Roquefort)",
+   "Rabarber- og citronmousse (mousse di rabarbaro e limone)"
+  ],
+  "vini": [
+   {
+    "vino": "LA CIGARALLE DU PRINCE 2014 CAHORS",
+    "cantina": null,
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "CHÂTEAU DE CAYX 2015 CAHORS",
+    "cantina": "Château de Cayx",
+    "annata": 2015,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Con etichetta 'S.A.R. Le Prince Héritier Frederik 50 ans - 26.05.2018'"
+   },
+   {
+    "vino": "MOËT ET CHANDON CUVÉE M&H SPECIAL",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-0",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-gala-banquet-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2018-08-28",
+  "ospite": "Emmanuel Macron, presidente della Francia, e Brigitte Macron (visita di Stato 28-29 agosto 2018)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dalla Francia, nella Sala dei Cavalieri",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Fisketerrine med sort hummer (terrina di pesce con astice nero)",
+   "Krogmodnet kalvekam, skorzonerrødder, græskarpuré, stegt majs, kalvesauce med æble (lombata di vitello frollata, scorzonera, purè di zucca, mais)",
+   "Roqueforttærte med crudité (torta al Roquefort)",
+   "Brombærfromage på bisquitbund (mousse di more)"
+  ],
+  "vini": [
+   {
+    "vino": "LA CIGARALLE DU PRINCE 2014 CAHORS",
+    "cantina": null,
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "CHÂTEAU DE CAYX 2015 CAHORS",
+    "cantina": "Château de Cayx",
+    "annata": 2015,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Con etichetta 'S.A.R. Le Prince Héritier Frederik 50 ans - 26.05.2018'"
+   },
+   {
+    "vino": "MOËT ET CHANDON CUVÉE M&H SPECIAL",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-1",
+   "https://www.kongehuset.dk/en/news/menu-and-music-for-state-dinner-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2018-10-19",
+  "ospite": "Partecipanti al vertice P4G (Partnering for Green Growth) di Copenaghen",
+  "occasione": "Banchetto per il vertice P4G 2018 (taffel)",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Pestobagt helleflynderfilet (filetto di halibut al pesto)",
+   "Pighvarterrine, salat af Limfjordshummer og rejer (terrina di rombo, insalata di astice e gamberi)",
+   "Dansk kalvemørbrad, kartoffelrösti, svampe, kastanjer, sauce Madeira (filetto di vitello, rösti, funghi, castagne)",
+   "Bagt æblekage med vaniljecrème fraîche (torta di mele)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle du Prince 2014 Cahors",
+    "cantina": null,
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2014 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-taffel-paa-christiansborg-slot",
+   "https://www.kongehuset.dk/en/news/menu-and-music-for-banquet-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "La pagina non indica champagne."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2018-10-24",
+  "ospite": "Governo, Folketing e europarlamentari danesi",
+  "occasione": "Aftenselskab (serata con cena) della regina",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "serata",
+  "piatti": [
+   "Klipfisk timbale med jomfruhummer (timballo di baccalà e scampi)",
+   "Farseret gråand, pommes fondant, selleri, sauce bigarade (anatra ripiena, patate, sedano, salsa all'arancia)",
+   "Svampetærte (torta di funghi)",
+   "Succeskage (torta succès)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2014 Cahors",
+    "cantina": null,
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2015 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2015,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Con etichetta 'S.A.R. Le Prince Héritier Frederik 50 ans - 26.05.2018'"
+   },
+   {
+    "vino": "MOËT et CHANDON CUVÉE M&H SPECIALE",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-aftenselskab-for-regering-folketing-og-danske-medlemmer-af-europa-parlamentet-mfl"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2019-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina, ore 19.30",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Hummersoufflé (soufflé di astice)",
+   "Savoykål og skorzonerødder (verza e scorzonera)",
+   "Lammekrone, saltbagt selleri og porrer, madeirasauce (corona d'agnello, sedano al sale, porri)",
+   "Svampeflan (flan di funghi)",
+   "Dur Mou med syltede kumquats (dolce con kumquat sciroppati)"
+  ],
+  "vini": [
+   {
+    "vino": "ROSENBORGVIN",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "CHATEAU DE CAYX 2015 LES AQUARELLES DE SA MAJESTE LA REINE DE DANEMARK, MAGNUM",
+    "cantina": "Château de Cayx",
+    "annata": 2015,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Magnum con etichetta 'Les aquarelles de Sa Majesté la Reine de Danemark' (acquerelli della regina)"
+   },
+   {
+    "vino": "MOËT ET CHANDON CUVEE M & H SPECIAL",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2019"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2019-04-29",
+  "ospite": "Famiglia reale e invitati",
+  "occasione": "Cena della regina per i 75 anni della principessa Benedikte",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Kongekrabbemosaik, crudité og krabbebisque (mosaico di granchio reale, bisque)",
+   "Hvide danske asparges, ramsløgsmousseline (asparagi bianchi danesi)",
+   "Duebrystkrebinet, blomkål vadouvan, sauce mystère (petto di piccione, cavolfiore al vadouvan)",
+   "Gâteau Benedikte (torta Benedikte)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2014 Cahors",
+    "cantina": null,
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2016 Cahors Les aquarelles de Sa Majeste la reine de Danemark",
+    "cantina": "Château de Cayx",
+    "annata": 2016,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "L'etichetta 'Les aquarelles...' (acquerelli della regina) segue il Cayx: la pagina non chiarisce se riguardi il Cayx o lo champagne"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée M&H Speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-hm-dronningens-middag-i-anledning-af-hkh-prinsesse-benediktes-75-aars-foedselsdag"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2019-06-07",
+  "ospite": "Famiglia reale e invitati",
+  "occasione": "Cena della regina per i 50 anni del principe Joachim",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Hvide og grønne danske asparges, fjordrejer og sauce mousseline (asparagi, gamberetti di fiordo)",
+   "Ryg af forårsbuk, nye løg, spidskål og morkelsauce (capriolo, cipolline, cavolo a punta, spugnole)",
+   "Tærte med Beaufort d'Alpage Réserve, radisecrudité (torta al Beaufort)",
+   "Dur Mou med jordbærkompot og chokoladeglaze (dolce, fragole, cioccolato)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2014 Cahors",
+    "cantina": null,
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2014 Cahors Les aquarelles de Sa Majesté la Reine de Danemark",
+    "cantina": "Château de Cayx",
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "L'etichetta 'Les aquarelles...' (acquerelli della regina) segue il Cayx: la pagina non chiarisce se riguardi il Cayx o lo champagne"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée M&H speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-hm-dronningens-middag-i-anledning-af-hkh-prins-joachims-50-aars-foedselsdag"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2019-10-10",
+  "ospite": "Partecipanti al C40 World Mayors Summit",
+  "occasione": "Cena dei principi ereditari per il C40 World Mayors Summit",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Saumon gravlax à la betterave, herbes du potager de Fredensborg, sauce raifort (salmone marinato alla barbabietola)",
+   "Lapin farci aux champignons de la forêt de Gribskov, flan à la citrouille, scorsonères (coniglio farcito ai funghi)",
+   "Mousse de cerises du château de Gråsten confites au miel, sauce au Cherry Heering (mousse di ciliegie)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-ved-kronprinsparrets-middag-i-anledning-af-c40-world-mayors-summit"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "La pagina del menu (in francese) non elenca i vini."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2019-10-29",
+  "ospite": "Rappresentanti del Regno (Groenlandia, Isole Fær Øer)",
+  "occasione": "Cena a buffet dopo il concerto di Fredensborg per i rappresentanti del Rigsfællesskab",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "concerto",
+  "piatti": [
+   "Selleriflan med jomfruhummer (flan di sedano e scampi)",
+   "Krogmodnet kalvekam, skorzonerødder, græskarpuré, kalvesauce med æble (lombata di vitello, scorzonera, zucca)",
+   "Chokoladekage med brombærcrème, citronmousse (dolci)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle du Prince Cahors 2015",
+    "cantina": null,
+    "annata": 2015,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx Cahors 2016 Les aquarelles de Sa Majeste la Reine de Danemark",
+    "cantina": "Château de Cayx",
+    "annata": 2016,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Con etichetta 'Les aquarelles de Sa Majesté la Reine de Danemark'"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-fredensborgkoncert-1"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "La pagina non indica champagne."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2020-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina, ore 20.15",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Fasanterrin, æble og syltede svampe (terrina di fagiano)",
+   "Rådyrfilet 'Crépine', kål, pommes presse, pebersauce (filetto di capriolo in rete)",
+   "Indbagt Brillat-Savarin, trøffel og frisée (formaggio in crosta, tartufo)",
+   "Charlotte à la russe med solbær fra Marselisborg (charlotte, ribes nero)"
+  ],
+  "vini": [
+   {
+    "vino": "ROSENBORGVIN",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "CHATEAU DE CAYX 2014 CAHORS",
+    "cantina": "Château de Cayx",
+    "annata": 2014,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "MOËT ET CHANDON CUVÉE M & H SPECIAL",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarstaffel-1-januar-2020"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2021-10-26",
+  "ospite": "Settore cinematografico danese",
+  "occasione": "Cena a buffet dopo il concerto di Fredensborg per il cinema danese",
+  "luogo": "Fredensborg Slot (Fredensborg)",
+  "categoria": "concerto",
+  "piatti": [
+   "Terrin af grønt fra den kgl. køkkenhave, jomfruhummer (terrina di verdure del giardino reale, scampi)",
+   "Dyrefilet grand veneur, Quercy kartoffel (filetto di selvaggina)",
+   "Gâteau succès, mini appelsiner fra Orangeriet (torta succès, mini arance)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2017 Cahors",
+    "cantina": null,
+    "annata": 2017,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx cuvée 80 ans de la reine 2017, Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2017,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Cuvée per gli 80 anni della regina (dicitura della pagina)"
+   },
+   {
+    "vino": "Moët & Chandon Cuvée m&h special",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-fredensborgkoncert-den-26-oktober-2021"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2022-05-03",
+  "ospite": "Ospiti non indicati",
+  "occasione": "Cena ufficiale (menu con alternativa vegana e bevande analcoliche), occasione non indicata",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Hvide danske asparges, morkler i morkelessens, mille-feuille og sauce mousseline (asparagi bianchi, spugnole)",
+   "Letsprængt poussin 'ballotine', peberrod, kompot af nye kartofler, sauce suprême (galletto, rafano, patate novelle)",
+   "Rabarber bavarois (bavarese al rabarbaro)",
+   "Alternativa vegana: timbale di cavolo grigliato, sedano, cavolfiore"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle Du Prince 2019 Cahors",
+    "cantina": null,
+    "annata": 2019,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2016 Cahors Malbec",
+    "cantina": "Château de Cayx",
+    "annata": 2016,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-officiel-middag-den-3-maj-2022",
+   "https://www.kongehuset.dk/en/news/menu-and-entertainment-at-the-official-dinner-3-may-2022"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Bevande analcoliche: succo d'arancia, tè frizzante ('sparkling tea')."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2022-09-10",
+  "ospite": "Pubblico della serata di gala al Teatro Reale",
+  "occasione": "Spuntini durante la 'command performance' al Teatro Reale per i 50 anni di regno",
+  "luogo": "Det Kongelige Teater (Copenaghen)",
+  "categoria": "ricevimento",
+  "piatti": [
+   "Sandwich canapés: tartare di manzo con funghi sott'aceto; salmone islandese affumicato; torta di cipolle con Lihmskovost; éclairs con gamberetti; formaggio Knøs con cotogne",
+   "Dolci per l'intervallo: bignè al moka"
+  ],
+  "vini": [
+   {
+    "vino": "Le Rosé Malbec du Prince 2021",
+    "cantina": null,
+    "annata": 2021,
+    "tipo": "rosato",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Regione dedotta: la pagina scrive solo 'Malbec du Prince'"
+   },
+   {
+    "vino": "Moscato d'Asti 'Sourgal', Elio Perrone",
+    "cantina": "Elio Perrone",
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Italia",
+    "regione_vino": "Piemonte",
+    "nota": "Moscato d'Asti 'Sourgal'; la regione non è scritta sulla pagina (è quella della denominazione)"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/en/news/menu-at-the-command-performance-at-the-royal-theatre-on-10-september-2022"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Unico vino italiano trovato nei menù reali danesi di questa raccolta."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2022-09-11",
+  "ospite": "Capi di Stato e famiglie reali nordiche e invitati",
+  "occasione": "Cena di gala (Gallataffel) per i 50 anni di regno della regina Margrethe II",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Timbale af færøske kammuslinger, dansk jomfruhummer, græskarsauce med ingefær (timballo di capesante delle Fær Øer, astice danese)",
+   "Moskusokse fra Grønland, tartelet med grøntsager, sauce med kvan og saltede ramsløgsknopper (bue muschiato della Groenlandia)",
+   "Regentkage (torta del giubileo)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2019 Cahors",
+    "cantina": null,
+    "annata": 2019,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnato da 'Cuvée spéciale en l'honneur des 50 ans de règne de S.M. la Reine'"
+   },
+   {
+    "vino": "MOËT et CHANDON CUVÉE M&H SPECIALE",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "Cuvée speciale per i 50 anni di regno (dicitura della pagina)"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-den-11-september-2022",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-the-gala-dinner-at-christiansborg-palace-on-11-september-2022"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2022-09-23",
+  "ospite": "Governo, Folketing e europarlamentari danesi",
+  "occasione": "Aftenselskab (serata con cena) per i 50 anni di regno della regina",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "serata",
+  "piatti": [
+   "Ballotine af rødtunge, courgetter, sauce hollandaise (ballottina di sogliola limanda)",
+   "Hanekylling, stuvede svampe, jordskokker og urtesalat (galletto, funghi, topinambur)",
+   "Tarte aux pommes, kanel- og vaniljecreme (torta di mele)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince 2019 Cahors",
+    "cantina": null,
+    "annata": 2019,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnato da 'Cuvée spéciale en l'honneur des 50 ans de règne de S.M. la Reine'"
+   },
+   {
+    "vino": "Moët et Chandon CuvÉe M&H speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-aftenselskab-paa-christiansborg-slot-den-23-september-2022"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2023-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Nytårstorsk, spinat, rødbeder, ventrèche, dijon blanquette (merluzzo di Capodanno, spinaci, barbabietole)",
+   "Kronhjort kotelet, stegt pære, morkelmousse, pebersauce (costoletta di cervo, pera, spugnole)",
+   "Indbagt Brillat-Savarin (formaggio in crosta)",
+   "Citruskage med frugter fra Orangeriet (torta agli agrumi)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Chateau de Cayx 2018",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnato da 'Cuvée spéciale en l'honneur des 50 ans de règne de S.M. la Reine'"
+   },
+   {
+    "vino": "Moët et Chandon Cuvee speciale M&H",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarskur--og-taffel-i-christian-vii-s-palae-paa-amalienborg-den-1-januar-2023"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2023-06-15",
+  "ospite": "Re Harald V e regina Sonja di Norvegia (visita ufficiale)",
+  "occasione": "Cena di gala (festmiddag) per la visita ufficiale dalla Norvegia",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Jomfruhummer i vingelé (scampi in gelatina di vino)",
+   "Sommerbuk med friske grøntsager fra Fredensborg (capriolo estivo con verdure del giardino)",
+   "Sommerkage med danske jordbær (torta estiva con fragole danesi)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince, 2019, Cahors",
+    "cantina": null,
+    "annata": 2019,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx, 2018, Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors",
+    "nota": "Accompagnato da 'Cuvée spéciale en l'honneur des 50 ans de règne de S.M. la Reine'"
+   },
+   {
+    "vino": "Moët et Chandon Cuvee M&H speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-festmiddag-i-christian-vii%E2%80%99s-palae-paa-amalienborg-i-anledning-af-officielt-besoeg-fra-norge-2025"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "La pagina danese ha nell'indirizzo 'norge-2025' ma la data è il 15 giugno 2023."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2023-08-21",
+  "ospite": "Volodymyr Zelensky, presidente dell'Ucraina, e Olena Zelenska (visita ufficiale)",
+  "occasione": "Pranzo per la visita ufficiale del presidente ucraino",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "pranzo",
+  "piatti": [
+   "Roasted halibut, lobster, chanterelles, beurre blanc (halibut arrosto, astice, gallinacci)",
+   "Coffee & cream buns, passion fruit - mocca (bignè al caffè, frutto della passione)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosé du Prince, Chateau de Cayx - Cahors",
+    "cantina": "Château de Cayx",
+    "annata": null,
+    "tipo": "rosato",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-ved-frokost-paa-christiansborg-slot-i-anledning-af-det-officielle-besoeg-af-h-e-ukraines-praesident-volodymyr-zelenskyy-og-foerstedame-olena-volodymyrivna-zelenska"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2023-10-15",
+  "ospite": "Famiglia reale e invitati",
+  "occasione": "Cena di gala (Gallataffel) per i 18 anni del principe Christian",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "gala",
+  "piatti": [
+   "Pighvar, fennikel, jordskokker og danske trøfler (rombo, finocchio, topinambur, tartufo danese)",
+   "Farseret Gråsten unghane, grøntsager fra Fredensborg, Karl Johan-sauce (galletto ripieno, salsa ai porcini)",
+   "Fødselsdagskage 'Prins Christian 18 år', ferskner fra Fredensborg (torta di compleanno, pesche)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince, 2021, Cahors",
+    "cantina": null,
+    "annata": 2021,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx, 2018, Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée M&H speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-i-anledning-af-h-k-h-prins-christians-18-aars-foedselsdag-paa-christiansborg-slot",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-gala-dinner-for-hrh-prince-christian%E2%80%99s-18th-birthday-at-christiansborg-palace"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2023-11-06",
+  "ospite": "Re Felipe VI e regina Letizia di Spagna (visita di Stato 6-8 novembre 2023)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dalla Spagna",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Søtunge soufflé, grøntsager à la barigoule (soufflé di sogliola, carciofi alla barigoule)",
+   "Dådyrkølle fra Trend, kåltimbale, kirsebær fra Gråsten, sauce grand veneur (cosciotto di daino, cavolo, ciliegie)",
+   "Svampetærte, brøndkarse fra Esrum Sø (torta di funghi, crescione)",
+   "Concorde-kage (torta Concorde)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle du Prince, 2021, Cahors",
+    "cantina": null,
+    "annata": 2021,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx, 2018, Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée M&H speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-i-anledning-af-statsbesoeg-fra-spanien-paa-christiansborg-slot"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2024-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel della regina",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Vildt consommé Célestine, trøffelfarseret crêpes (consommé di selvaggina, crêpe al tartufo)",
+   "Dansk kalv, sauce calvados (vitello danese)",
+   "Blåskimmel flan (flan di erborinato)",
+   "Saint-Honoré (torta Saint-Honoré)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "Château de Cayx, 2019, Cahors Malbec",
+    "cantina": "Château de Cayx",
+    "annata": 2019,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Moët et Chandon Cuvée M&H speciale",
+    "cantina": "Moët & Chandon",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarskur--og-taffel-den-1-januar-2024"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2024-10-08",
+  "ospite": "Halla Tómasdóttir, presidente dell'Islanda (visita di Stato 8-9 ottobre 2024)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dall'Islanda",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Vesterhavstorsk med Isefjordtang, syltede beder, kålmayonnaise, rygeost-blanquette (merluzzo del Mare del Nord, alghe, barbabietole sott'aceto)",
+   "Ballotine af Gråstenkylling med kantareller, croquettes af selleri og kartoffel, hønsesauce (ballottina di pollo, gallinacci, crocchette)",
+   "Bavarois af yoghurt med frangipane og syltede abrikoser (bavarese di yogurt, albicocche)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle 2022 Cahors",
+    "cantina": null,
+    "annata": 2022,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-den-8-oktober-2024",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-the-state-banquet-at-christiansborg-palace-on-8-october-2024"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2024-12-06",
+  "ospite": "Abdel Fattah al-Sisi, presidente dell'Egitto (visita di Stato)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dall'Egitto",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Porre terrin på bund af sorte trompetsvampe, sennepsemulsion (terrina di porri, trombette nere)",
+   "Stegt marsklam med urter, rødbedeflan, presset kål, lammesky med havtorn (agnello di marea, barbabietola, olivello spinoso)",
+   "Kage med kompot af mandarin fra Orangeriet, rugbrødscrumble, kardemommesauce (torta con mandarino, pane di segale, cardamomo)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigarelle 2022 Cahors",
+    "cantina": null,
+    "annata": 2022,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-den-6-december-2024"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Bevande analcoliche: 'sparkling tea' e tè all'ibisco (paese a maggioranza musulmana)."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2025-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel del re",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Hønseconsommé danoise, friske grøntsager og hønsekødsboller (consommé di pollo)",
+   "Bagt selleri med spinatpuré, citrongelé, jordskokkechips, fumé af Vesterhavsost (sedano al forno, formaggio affumicato)",
+   "Kronkalv fra Trend Skov som Wellington med danske trøfler, portvinssauce med svesker (vitello Wellington, tartufo, salsa al porto e prugne)",
+   "Champagnemousse på bund af pistacie, vaniljefromage, syltede bær (mousse allo champagne, pistacchio)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "La Cigaralle 2022 Cahors",
+    "cantina": null,
+    "annata": 2022,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarskur-og--taffel-den-1-januar-2025"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2025-02-28",
+  "ospite": "Mondo dell'arte e della cultura",
+  "occasione": "Aftenselskab for kunst og kultur (serata del re per arte e cultura)",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "serata",
+  "piatti": [
+   "Bagt blomkål på bund af vinterkål, kapersemulsion (cavolfiore al forno)",
+   "Timbale af kejserhat, ratatouille og confit af tomat; perlehøne farseret med krydderurter og danske trøfler, svampesky (faraona ripiena, tartufo danese)",
+   "Vanilje panna cotta på chokoladebund med karamelmousse og syltede bær (panna cotta alla vaniglia)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle 2022 Cahors",
+    "cantina": null,
+    "annata": 2022,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-aftenselskab-for-kunst-og-kultur-den-28-februar-2025"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2025-05-07",
+  "ospite": "Partecipanti alla riunione del Chief Executives Board dell'ONU",
+  "occasione": "Cena al castello di Kronborg per la riunione del Chief Executives Board delle Nazioni Unite",
+  "luogo": "Kronborg Slot (Helsingør)",
+  "categoria": "cena",
+  "piatti": [
+   "Grønne asparges fra Fredensborg Slotshave med grønlandsk snekrabbe og vagtelæg, urtecreme (asparagi, granchio delle nevi della Groenlandia, uova di quaglia)",
+   "Frilandskalv med variation af løg, selleripuré, gulerødder og svampesauce (vitello, cipolle, sedano, carote)",
+   "Minitærte med rabarber, macarons med lakrids, choux au craquelin med syltede kirsebær (dolcetti)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle 2022 Cahors",
+    "cantina": null,
+    "annata": 2022,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2018 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2018,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-ved-middag-paa-kronborg-slot-den-7-maj-2025"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "La pagina non indica champagne."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2025-10-01",
+  "ospite": "Capi di Stato e di governo della Comunità politica europea (vertice EPC di Copenaghen)",
+  "occasione": "Cena in occasione della riunione della Comunità politica europea (EPC)",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "cena",
+  "piatti": [
+   "Mosaik af grønlandsk torsk, tang fra Kattegat, hummeremulsion og kyllingeskind; syltede beder; lime- og kærnemælkssauce (merluzzo della Groenlandia, alghe, astice)",
+   "Marsklam fra vestkysten og kantareller, croquette af braiseret lammebov, puré af græskar, selleri og palmekål, urtesky (agnello di marea, gallinacci)",
+   "Chokoladenøddebund med yoghurtganache, æble- og havtornkompot, karamel (dolce al cioccolato e nocciole)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle 2023 Cahors",
+    "cantina": null,
+    "annata": 2023,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Chateau de Cayx 2020 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2020,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-middag-i-anledning-af-moede-i-det-europaeiske-politiske-faellesskab-epc",
+   "https://www.kongehuset.dk/en/news/menu-and-music-at-dinner-on-the-occasion-of-a-meeting-of-the-european-political-community-epc"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": ""
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2026-01-01",
+  "ospite": "Governo, Folketing e rappresentanti del Danimarca ufficiale",
+  "occasione": "Nytårskur e -taffel del re",
+  "luogo": "Christian VII's Palæ, Amalienborg (Copenaghen)",
+  "categoria": "capodanno",
+  "piatti": [
+   "Cremet blomkålssuppe med parisienne-urter og jyske trøfler (crema di cavolfiore, tartufo dello Jutland)",
+   "Suppli af grønlandsk snekrabbe med tomatchutney på plukket salat, muslingecreme (supplì di granchio della Groenlandia)",
+   "Vildandebryst og confiterede lår, rødbede, skorzonerrødder, brændt porre, sennep- og peberrodssauce (anatra selvatica, barbabietola)",
+   "Nøddekage med syltede citroner, skyrfromage og mandarin, Grand Marnier-sauce (torta di noci, limoni, skyr)"
+  ],
+  "vini": [
+   {
+    "vino": "Rosenborgvin",
+    "cantina": null,
+    "annata": null,
+    "tipo": "non_noto",
+    "paese_vino": null,
+    "regione_vino": null,
+    "nota": "Rosenborgvin: nome del vino di casa; la pagina non scrive cantina, annata né regione"
+   },
+   {
+    "vino": "La Cigaralle 2023 Cahors",
+    "cantina": null,
+    "annata": 2023,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2020 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2020,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarskur-og--taffel-den-1-januar-2026"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il menu è scritto anche in francese (tradizione della casa reale)."
+ },
+ {
+  "paese": "Danimarca",
+  "data": "2026-10-19",
+  "ospite": "Tô Lâm, presidente del Vietnam, e la moglie Ngô Phương Ly (visita di Stato 19-21 ottobre 2026)",
+  "occasione": "Banchetto di Stato (Gallataffel) per la visita di Stato dal Vietnam",
+  "luogo": "Christiansborg Slot (Copenaghen)",
+  "categoria": "visita_di_stato",
+  "piatti": [
+   "Grønlandsk torsk rullet med tang fra Kattegat, rødbedemousse, peberrodscreme, vagtelæg og friterede kapers (merluzzo della Groenlandia, alghe, barbabietola)",
+   "Braiseret og stegt frilandskalv med artiskokker, puré af hokkaido og svampe fra Gribskov, pebersauce (vitello brasato e arrosto, carciofi, zucca)",
+   "Makronkage med æble, kvæder og ribs fra Fredensborg Slotshave, portvinssauce (torta di macaron, mela, cotogna, ribes)"
+  ],
+  "vini": [
+   {
+    "vino": "La Cigaralle 2023 Cahors",
+    "cantina": null,
+    "annata": 2023,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Château de Cayx 2020 Cahors",
+    "cantina": "Château de Cayx",
+    "annata": 2020,
+    "tipo": "rosso",
+    "paese_vino": "Francia",
+    "regione_vino": "Cahors"
+   },
+   {
+    "vino": "Piper-Heidsieck Demi-Sec Champagne",
+    "cantina": "Piper-Heidsieck",
+    "annata": null,
+    "tipo": "bollicine",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne",
+    "nota": "demi-sec = semisecco"
+   }
+  ],
+  "fonti": [
+   "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-gallataffel-paa-christiansborg-slot-den-19-oktober-2026"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "Il nome del presidente viene dalla stampa (la pagina del menu dice solo 'statsbesøg fra Vietnam'). Il menu è scritto anche in francese."
+ }
+]

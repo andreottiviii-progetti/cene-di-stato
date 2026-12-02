@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le cene di Stato · bozza K2 schedario mondo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blu:#1f3cff;--verde:#12d36b;--aranc:#ff7a00;--rosa:#ff2d8a;--giallo:#ffe600;--nero:#0b0b0b}
+*{box-sizing:border-box}
+html{background:#fff}
+body{margin:0;background:#fff;color:var(--nero);font:17px/1.4 "Red Hat Text",system-ui,sans-serif;padding-bottom:64px;-webkit-text-size-adjust:100%}
+h1,h2,h3,h4,.d{font-family:"Red Hat Display",system-ui,sans-serif}
+button,select{font:inherit;color:inherit;cursor:pointer;border-radius:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.t-quirinale{background:var(--blu);color:#fff}
+.t-viaggio{background:var(--verde);color:var(--nero)}
+.t-altri{background:var(--aranc);color:var(--nero)}
+.t-estero{background:var(--nero);color:#fff}
+.su{display:flex;justify-content:space-between;align-items:center;padding:10px 16px}
+.su h1{margin:0;font-size:20px;font-weight:900;letter-spacing:-.01em}
+.su span{font-weight:700;font-size:16px}
+/* tricolore: segna ciò che è italiano fuori dall'Italia */
+.ita{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;letter-spacing:.1em;white-space:nowrap;vertical-align:2px}
+.ita::before{content:"";width:21px;height:12px;background:linear-gradient(90deg,#009246 0 33.3%,#fff 33.3% 66.6%,#ce2b37 66.6%);outline:1.5px solid var(--nero)}
+/* la scheda sul tavolo */
+#scheda{padding:0 8px}
+.ling{display:inline-block;font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:20px;padding:4px 16px 2px;margin-left:16px;text-transform:uppercase}
+.capo{padding:12px 16px 16px}
+.r1{display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.r1 span:last-child{white-space:nowrap}
+.capo h2{margin:10px 0 8px;font-size:38px;font-weight:900;line-height:1;letter-spacing:-.02em;overflow-wrap:break-word}
+.capo h2.lungo{font-size:28px;line-height:1.05}
+.capo p{margin:0;font-weight:500;font-size:17px;line-height:1.3}
+.corpo{padding:14px 8px 8px}
+.segni{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 10px;align-items:center}
+.segno{font-weight:700;font-size:13px;letter-spacing:.1em;padding:4px 8px;background:var(--giallo)}
+.segno.sp{background:var(--aranc)}
+.segni small{font-size:15px}
+.occ{margin:0 0 4px;font-size:18px;font-weight:500}
+.chi{margin:6px 0 0;font-size:16px}
+.corpo h3{margin:20px 0 6px;font-size:15px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;border-bottom:3px solid var(--nero);padding-bottom:4px}
+.pi{margin:0;padding:0;list-style:none;counter-reset:p}
+.pi li{counter-increment:p;display:grid;grid-template-columns:36px 1fr;padding:5px 0;align-items:start}
+.pi li::before{content:counter(p);font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:15px;width:26px;height:26px;display:grid;place-items:center;background:var(--nero);color:#fff}
+.pi.t-quirinale li::before{background:var(--blu);color:#fff}.pi.t-viaggio li::before{background:var(--verde);color:var(--nero)}.pi.t-altri li::before{background:var(--aranc);color:var(--nero)}
+.pi.t-quirinale,.pi.t-viaggio,.pi.t-altri,.pi.t-estero{background:none;color:inherit}
+.vi{margin:0;padding:0;list-style:none}
+.vi li{display:grid;grid-template-columns:36px 1fr auto;gap:0 8px;padding:8px 0;border-bottom:1px solid #cfcfcf}
+.vi li:last-child{border-bottom:0}
+.q{width:26px;height:26px;border:2px solid var(--nero)}
+.q.bollicine{background:#fff7ae}.q.bianco{background:#ffd60a}.q.rosato{background:#ff8fb3}.q.rosso{background:#c40d1e}.q.dolce{background:#ff9500}.q.marsala{background:#7a3f10}.q.fortificato{background:#5b2a86}.q.non_noto{background:#fff;border-style:dashed}
+.vi b{font-weight:700;font-size:18px;line-height:1.25;display:block}
+.vi .an{font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:24px;line-height:1.1}
+.vi .an.sa{font-family:inherit;font-weight:500;font-size:14px;color:#333;padding-top:4px;text-align:right;line-height:1.2}
+.vi button,.altre button{background:none;border:0;padding:0;text-align:left;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:500}
+.vi .sotto{font-size:16px}
+.vi .nv{display:block;font-size:15px;color:#333}
+.casa{margin:8px 0 0;font-size:16px;font-weight:500;border-top:3px solid var(--nero);padding-top:6px}
+.altre{margin:10px 0 0;font-size:16px;line-height:1.7}
+.altre button{margin-right:10px;font-weight:700}
+.manca{font-weight:500;padding:6px 0}
+.fonte{margin:18px 0 0;font-size:16px;line-height:1.4}
+.fonte span{display:block;margin-top:4px}
+/* il cassetto con tutte le schede */
+#cassetto{margin-top:26px;padding:0 8px 8px;border-top:6px solid var(--nero)}
+.ct{display:flex;justify-content:space-between;align-items:baseline;padding:12px 8px 8px}
+.ct h2{margin:0;font-size:26px;font-weight:900;letter-spacing:-.01em}
+.ct span{font-weight:700}
+#q,#paese{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:3px solid var(--nero);background:#fff;color:var(--nero);border-radius:0}
+#paese{font-weight:700;margin:0}
+#q::placeholder{color:#555}
+.f3,.f2{display:grid;gap:6px;margin:6px 0 0}
+.f3{grid-template-columns:repeat(3,1fr)}.f2{grid-template-columns:1fr 1fr}
+.f3 button,.f2 button{border:3px solid var(--nero);background:#fff;padding:8px 4px;font-weight:700;font-size:15px;line-height:1.15}
+.f3 button[aria-pressed="true"],.f2 button[aria-pressed="true"]{background:var(--nero);color:#fff}
+#ambito button{font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:17px;padding:10px 4px}
+#ambito button[aria-pressed="true"]{background:var(--rosa);color:var(--nero)}
+.f3 button i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.attivo{margin:8px 0 0;display:block;width:100%;border:0;background:var(--giallo);padding:9px 12px;font-weight:700;text-align:left}
+/* il confronto */
+#conf{margin:14px 0 0;border:3px solid var(--nero);padding:10px 12px 12px}
+#conf h3{margin:0 0 2px;font-size:20px;font-weight:900}
+#conf h4{margin:12px 0 4px;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.br{display:grid;grid-template-columns:92px 1fr auto;gap:8px;align-items:center;font-size:15px;font-weight:700;margin:3px 0}
+.br .tr{height:16px;border:2px solid var(--nero);background:#fff}
+.br .tr i{display:block;height:100%;background:var(--nero)}
+.br.it .tr i{background:var(--blu)}
+#conf p{margin:4px 0 0;font-size:15px;line-height:1.35}
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.ig b{display:block;font-size:15px;margin-bottom:2px}
+.ig button{display:flex;justify-content:space-between;gap:6px;width:100%;background:none;border:0;border-bottom:1px solid #bbb;padding:5px 0;text-align:left;font-size:15px;font-weight:500}
+.ig button span{font-weight:700}
+/* strisce */
+.gruppo{padding-top:14px}
+.anno{display:flex}
+.anno.p1{padding-left:22%}.anno.p2{padding-left:44%}.anno.p3{padding-left:66%}
+.anno.paese{padding-left:0}
+.anno span{white-space:nowrap;background:var(--nero);color:#fff;font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:18px;padding:3px 14px 1px;text-transform:uppercase}
+.anno.paese.it span{background:var(--blu)}
+.anno em{font-style:normal;font-weight:700;font-size:15px;padding:5px 0 0 8px;white-space:nowrap}
+.sch{display:grid;grid-template-columns:74px 1fr auto;gap:8px;align-items:center;width:100%;border:0;margin:0 0 2px;padding:11px 12px;text-align:left;min-height:48px;line-height:1.2}
+.perpaese .sch{grid-template-columns:96px 1fr auto}
+.sch .dt{font-weight:700;font-size:15px;letter-spacing:.02em}
+.sch .nm{font-family:"Red Hat Display",sans-serif;font-weight:700;font-size:18px}
+.sch .nm small{font-family:"Red Hat Text",sans-serif;font-weight:500;font-size:14px;display:block}
+.sch .st{font-size:13px;font-weight:700;letter-spacing:.08em;display:flex;gap:6px;align-items:center}
+.sch .st .ita{font-size:0;gap:0}
+.sch .spm{display:table;background:var(--aranc);color:var(--nero);padding:2px 6px;margin-top:4px;font-family:"Red Hat Text",sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em}
+.sch .dub{background:var(--giallo);color:var(--nero);width:20px;height:20px;display:grid;place-items:center;font-size:14px;letter-spacing:0}
+.sch.qui{background:var(--rosa);color:var(--nero)}
+.vuoto{padding:20px 12px;font-weight:500;font-size:18px}
+#ancora{display:block;width:100%;margin-top:10px;border:3px solid var(--nero);background:#fff;padding:12px;font-weight:700}
+footer{padding:16px 16px 20px;font-size:16px;line-height:1.4}
+/* comandi in basso */
+#giu{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1.3fr 1fr 1fr;background:#fff;border-top:4px solid var(--nero);z-index:5}
+#giu button{border:0;background:#fff;padding:8px 2px;font-weight:700;font-size:15px;line-height:1.15;min-height:56px;border-left:2px solid var(--nero)}
+#giu button:first-child{border-left:0}
+#giu #pesca{background:var(--rosa);font-family:"Red Hat Display",sans-serif;font-weight:900;font-size:20px;letter-spacing:.02em}
+#giu button:disabled{color:#888}
+@media (prefers-reduced-motion:no-preference){.entra{animation:entra .28s cubic-bezier(.2,.8,.2,1)}@keyframes entra{from{transform:translateY(40px)}to{transform:none}}}
+@media (min-width:1000px){
+  body{padding:0 32px 32px;max-width:1500px;margin:0 auto;display:grid;grid-template-columns:560px 1fr;gap:0 40px;align-items:start}
+  .su{grid-column:1/-1;padding:20px 0 14px}
+  .su h1{font-size:30px}
+  #cassetto{grid-column:1;grid-row:2;margin:0;padding:0;border-top:6px solid var(--nero)}
+  .ct{padding:10px 0 8px}
+  #lista{columns:2;column-gap:10px}
+  .gruppo{break-inside:avoid}
+  .perpaese .gruppo{break-inside:auto}
+  .sch{grid-template-columns:58px 1fr auto;padding:10px;break-inside:avoid}
+  .perpaese .sch{grid-template-columns:88px 1fr auto}
+  .sch .nm{font-size:17px}
+  #destra{grid-column:2;grid-row:2;position:sticky;top:16px}
+  #scheda{padding:0}
+  .ling{font-size:24px}
+  .capo{padding:18px 28px 24px;display:grid;grid-template-columns:1fr auto;gap:0 32px;align-items:end}
+  .r1{grid-column:1/-1}
+  .capo h2{font-size:72px;margin:14px 0 0}
+  .capo h2.lungo{font-size:44px}
+  .capo p{font-size:20px;text-align:right;max-width:340px}
+  .corpo{padding:18px 28px 0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;font-size:20px}
+  .occ,.fonte,.segni,.chi,.altre{grid-column:1/-1}
+  .occ{font-size:24px}
+  .chi{font-size:18px}
+  .vi b{font-size:21px}.vi .sotto{font-size:18px}.vi .an{font-size:30px}
+  .corpo h3{font-size:16px}
+  .fonte,.altre{font-size:17px}
+  #giu{position:static;grid-template-columns:1fr 1.3fr 1fr;margin-bottom:12px;border:4px solid var(--nero)}
+  #giu #vaiCassetto{display:none}
+  #giu button{font-size:17px}
+  footer{grid-column:1/-1;padding:28px 0 0}
+}
+</style>
+</head>
+<body>
+<header class="su"><h1>Le cene di Stato</h1><span id="quante"></span></header>
+<div id="destra">
+  <nav id="giu" aria-label="Sfoglia le schede">
+    <button type="button" id="prima" aria-label="Scheda precedente">← prima</button>
+    <button type="button" id="pesca">PESCA</button>
+    <button type="button" id="dopo" aria-label="Scheda successiva">dopo →</button>
+    <button type="button" id="vaiCassetto">Tutte le schede ↓</button>
+  </nav>
+  <main id="scheda" aria-live="polite"></main>
+</div>
+<section id="cassetto" aria-label="Lo schedario">
+  <div class="ct"><h2>Lo schedario</h2><span id="conto"></span></div>
+  <input id="q" type="search" placeholder="Cerca: piatto, ingrediente, vino, ospite" autocomplete="off" aria-label="Cerca nelle schede">
+  <div class="f3" id="ambito"></div>
+  <div id="filtri"></div>
+  <div id="confronto"></div>
+  <div id="lista"></div>
+</section>
+<footer id="piede"></footer>
+<script>
+const MENU=/*DATI*/;
+const LINGUA=/*LINGUA*/;
+/*COMUNE*/
+const $=id=>document.getElementById(id), N=MENU.length;
+const largo=()=>matchMedia("(min-width:1000px)").matches;
+const NOME_EV={quirinale:"Al Quirinale",viaggio:"In viaggio",altri:"Da altri"};
+const NOME_TIPO=Object.assign({fortificato:"fortificato"},TIPO_VINO);
+const SPECIALE={tipo:["MENÙ TIPO · SENZA DATA","MENÙ TIPO","esempio di menù, senza data né ospite"],nocena:["NON È UNA CENA DI STATO","NON È CENA DI STATO",""],fuori:["CENA ALL’ESTERO","ALL’ESTERO","offerta fuori dal paese, durante una visita"]};
+const NOME_FONTE={ufficiale:"Fonte ufficiale",archivio:"Archivio",stampa:"Dalla stampa","asta-collezione":"Da asta o collezione",diario:"Fonte"};
+const IT=m=>m.paese==="Italia", cls=m=>IT(m)?"t-"+m.ev:"t-estero";
+const annoDi=m=>m.data?m.data.slice(0,4):"senza data";
+MENU.forEach(m=>{m.piatti=m.piatti||[];m.vini=m.vini||[];m.ing=m.ing||[];m.pit=m.pit||[];m.fonti=m.fonti||[]});
+// numero d'ordine dentro il proprio paese (1 = la più vecchia)
+const PER={};MENU.forEach((m,i)=>(PER[m.paese]=PER[m.paese]||[]).push(i));
+Object.values(PER).forEach(l=>l.forEach((i,k)=>{MENU[i]._n=l.length-k;MENU[i]._N=l.length}));
+const PAESI=Object.keys(PER).filter(p=>p!=="Italia").sort((a,b)=>a.localeCompare(b,"it"));
+const ESTERE=MENU.filter(m=>!IT(m));
+function quando(m){
+  if(!m.data)return "senza data";
+  const p=m.data.split("-");
+  if(p.length===3)return GIORNI[new Date(m.data+"T12:00:00").getDay()]+" "+(+p[2])+" "+MESI[+p[1]-1]+" "+p[0];
+  return p.length===2?MESI[+p[1]-1]+" "+p[0]:p[0];
+}
+function corta(m,conAnno){
+  if(!m.data)return "s.d.";
+  const p=m.data.split("-");
+  let s=p.length===3?(+p[2])+" "+MESI[+p[1]-1].slice(0,3):p.length===2?MESI[+p[1]-1].slice(0,3):"";
+  if(conAnno)s=(s?s+" ":"")+p[0];
+  return s||"—";
+}
+function testo(m){
+  if(!m._t)m._t=senzaAccenti([m.breve,m.ospite,m.ospitante,m.occasione,m.luogo,m.paese,annoDi(m),m.piatti.join(" "),m.ing.join(" "),m.vini.map(v=>[v.vino,v.cantina,v.annata,v.regione_vino,v.paese_vino,NOME_TIPO[v.tipo]].join(" ")).join(" ")].join(" "));
+  return m._t;
+}
+const vinoItalianoFuori=m=>!IT(m)&&m.vini.some(v=>v.paese_vino==="Italia");
+/* ---- filtri ---- */
+const F={amb:"italia",paese:"",ev:"",pres:"",caso:"",ing:"",q:""};
+let cor=0, mostrate=120;
+function filtrati(){
+  const q=senzaAccenti(F.q);
+  return MENU.map((m,i)=>i).filter(i=>{const m=MENU[i];
+    if(F.amb==="italia"){if(!IT(m)||(F.ev&&m.ev!==F.ev)||(F.pres&&m.pres!==F.pres))return false}
+    else if(F.amb==="estero"){if(IT(m)||(F.paese&&m.paese!==F.paese))return false;
+      if(F.caso==="oi"&&!m.oi)return false;if(F.caso==="pit"&&!m.pit.length)return false;if(F.caso==="vit"&&!vinoItalianoFuori(m))return false}
+    if(F.ing&&!m.ing.includes(F.ing))return false;
+    return !q||testo(m).includes(q)});
+}
+/* ---- la scheda ---- */
+function vinoHtml(v,m){
+  const s=[];
+  s.push(v.cantina?`<button type="button" data-q="${esc(v.cb||v.cantina)}" title="Tutte le schede con questa cantina">${esc(v.cantina)}</button>`:"cantina non indicata");
+  const t=v.tipo&&v.tipo!=="non_noto"?NOME_TIPO[v.tipo]:"";
+  if(t)s.push(esc((v.incerto?"forse ":"")+t));
+  const dove=[v.regione_vino,v.paese_vino&&v.paese_vino!==m.paese?v.paese_vino:""].filter(Boolean).join(", ");
+  if(dove)s.push(esc(dove+(v.incerto?" (?)":"")));
+  const itFuori=!IT(m)&&v.paese_vino==="Italia";
+  return `<li><span class="q ${v.tipo||"non_noto"}"></span><span><b>${esc(v.vino)}${itFuori?' <span class="ita">ITALIANO</span>':""}</b><span class="sotto">${s.join(" · ")}</span>${v.nota?`<span class="nv">${esc(v.nota)}</span>`:""}</span><span class="an${v.annata?"":" sa"}">${v.annata||"senza<br>annata"}</span></li>`;
+}
+function casaHtml(m){
+  const noti=m.vini.filter(v=>v.paese_vino);if(!noti.length)return "";
+  const casa=noti.filter(v=>v.paese_vino===m.paese).length,altri={};
+  noti.forEach(v=>{if(v.paese_vino!==m.paese)altri[v.paese_vino]=(altri[v.paese_vino]||0)+1});
+  const fuori=Object.keys(altri).sort((a,b)=>altri[b]-altri[a]).map(p=>p+" "+altri[p]).join(", ");
+  return `<p class="casa">Vini di casa (${esc(m.paese)}): ${casa} su ${noti.length}${fuori?". Gli altri: "+esc(fuori):""}</p>`;
+}
+function fonteHtml(m){
+  const f=m.fonti.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(m.tipo_fonte==="diario"?"Diario storico del Quirinale":dominio(u))} ↗</a>`).join(", ");
+  return (NOME_FONTE[m.tipo_fonte]||"Fonte")+": "+(f||"non indicata")+(m.affidabilita?" · affidabilità "+m.affidabilita:"");
+}
+function schedaHtml(i){
+  const m=MENU[i],it=IT(m),c=cls(m);
+  const segni=[];
+  if(m.oi)segni.push(`<span class="ita" style="font-size:13px">OSPITE ITALIANO</span>`);
+  if(m.vuota)segni.push(`<span class="segno">MENÙ NON TROVATO</span>`);
+  if(m.sp)segni.push(`<span class="segno sp">${SPECIALE[m.sp][0]}</span>${SPECIALE[m.sp][2]?`<small>${SPECIALE[m.sp][2]}</small>`:""}`);
+  if(m.da_confermare)segni.push(`<span class="segno">DA CONFERMARE</span><small>${m.sintesi?"fonte letta solo in riassunto":"fonte poco affidabile"}</small>`);
+  return `<div class="ling ${c}">${it?annoDi(m):esc(m.paese)+" "+(m.data?annoDi(m):"")}</div>
+<div class="capo ${c}"><div class="r1"><span>${it?NOME_EV[m.ev]+" · "+esc(m.pres):esc(m.paese)+(m.cat?" · "+esc(m.cat):"")}</span><span>${m._n}/${m._N}</span></div>
+<h2${m.breve.length>24?' class="lungo"':""}>${esc(m.breve)}</h2><p>${quando(m)}<br>${esc(m.luogo||"")}</p></div>
+<div class="corpo">${segni.length?`<div class="segni">${segni.join("")}</div>`:""}<p class="occ">${esc(m.occasione||"")}</p>
+${it?"":`<p class="chi">${m.ospite?"Ospite: "+esc(m.ospite)+". ":""}${m.ospitante?"Ospita: "+esc(m.ospitante)+".":""}</p>`}
+<div><h3><span>Piatti</span><span>${m.piatti.length||""}</span></h3>${m.piatti.length?`<ol class="pi ${c}">${m.piatti.map((p,k)=>`<li><span>${esc(p)}${m.pit.includes(k)?' <span class="ita">SA D’ITALIA</span>':""}</span></li>`).join("")}</ol>`:`<p class="manca">Piatti non trovati.</p>`}</div>
+<div><h3><span>Vini</span><span>${m.vini.length||""}</span></h3>${m.vini.length?`<ul class="vi">${m.vini.map(v=>vinoHtml(v,m)).join("")}</ul>${casaHtml(m)}`:`<p class="manca">Vini non trovati.</p>`}</div>
+${m.ing.length?`<p class="altre">In tutti i paesi, altre tavole con: ${m.ing.map(k=>`<button type="button" data-ing="${esc(k)}">${esc(k)}</button>`).join("")}</p>`:""}
+<p class="fonte">${fonteHtml(m)}${m.note?`<span>Nota: ${esc(m.note)}</span>`:""}</p></div>`;
+}
+function disegnaScheda(anima){
+  const s=$("scheda");s.innerHTML=schedaHtml(cor);
+  if(anima){s.classList.remove("entra");void s.offsetWidth;s.classList.add("entra")}
+  const l=filtrati(),giro=l.includes(cor)?l:PER[MENU[cor].paese],k=giro.indexOf(cor);
+  const metti=(el,j,txt)=>{el.disabled=j===undefined;el.dataset.i=j===undefined?"":j;el.innerHTML=txt+(j===undefined?"":"<br>"+corta(MENU[j],true))};
+  metti($("prima"),giro[k+1],"← prima");metti($("dopo"),giro[k-1],"dopo →");
+  document.querySelectorAll(".sch").forEach(x=>x.classList.toggle("qui",+x.dataset.i===cor));
+  const h=["m="+MENU[cor].id].concat(Object.keys(F).filter(k=>F[k]&&!(k==="amb"&&F.amb==="italia")).map(k=>k+"="+encodeURIComponent(F[k]))).join("&");
+  history.replaceState(null,"","#"+h);
+  document.title=MENU[cor].breve+" · Le cene di Stato";
+}
+/* ---- il confronto con l'Italia ---- */
+function conti(lista){
+  const r={tav:lista.length,noti:0,casa:0,altri:{},piatti:0,fr:0,ing:{}};
+  lista=lista.filter(m=>!m.sp);r.tav=lista.length;   // menù tipo, non-cene e cene all'estero non entrano nei confronti
+  lista.forEach(m=>{m.vini.forEach(v=>{if(!v.paese_vino)return;r.noti++;if(v.paese_vino===m.paese)r.casa++;else r.altri[v.paese_vino]=(r.altri[v.paese_vino]||0)+1});
+    r.piatti+=m.piatti.length;r.fr+=m.fr||0;m.ing.forEach(k=>r.ing[k]=(r.ing[k]||0)+1)});
+  return r;
+}
+const ITALIA=conti(MENU.filter(IT));
+function barra(nome,a,b,it){const pc=b?Math.round(100*a/b):0;return `<div class="br${it?" it":""}"><span>${esc(nome)}</span><span class="tr"><i style="width:${pc}%"></i></span><span>${b?a+" su "+b:"—"}</span></div>`}
+function confrontoHtml(){
+  if(F.amb!=="estero")return "";
+  const lista=ESTERE.filter(m=>!F.paese||m.paese===F.paese),r=conti(lista),nome=F.paese||"Estero";
+  const fuori=Object.keys(r.altri).sort((a,b)=>r.altri[b]-r.altri[a]).slice(0,4).map(p=>p+" "+r.altri[p]).join(", ");
+  let h=`<section id="conf"><h3>${esc(F.paese||"Gli altri paesi")} e l’Italia</h3>
+<h4>Vini del paese che ospita</h4>${barra("Italia",ITALIA.casa,ITALIA.noti,true)}${barra(nome,r.casa,r.noti)}${fuori?`<p>${esc(nome)}, vini di fuori: ${esc(fuori)}.</p>`:""}
+<h4>Piatti con una parola di cucina francese nel nome</h4>${barra("Italia",ITALIA.fr,ITALIA.piatti,true)}`;
+  if(F.paese&&!LINGUA.includes(F.paese))h+=`<p>${esc(F.paese)}: non confrontabile, i piatti ci sono arrivati tradotti in italiano.</p>`;
+  else{const rl=F.paese?r:conti(ESTERE.filter(m=>LINGUA.includes(m.paese)));h+=barra(F.paese||"Estero*",rl.fr,rl.piatti)+(F.paese?"":`<p>* solo i paesi di cui abbiamo i menù nella lingua originale (${LINGUA.filter(p=>p!=="Italia").join(", ")}).</p>`)}
+  const top=o=>Object.keys(o).sort((a,b)=>o[b]-o[a]||a.localeCompare(b,"it")).slice(0,6).map(k=>`<button type="button" data-ing="${esc(k)}">${esc(k)}<span>${o[k]}</span></button>`).join("");
+  h+=`<h4>Ingredienti più frequenti (in quante tavole)</h4><div class="ig"><div><b>Italia · ${ITALIA.tav} tavole</b>${top(ITALIA.ing)}</div><div><b>${esc(nome)} · ${r.tav} tavole</b>${top(r.ing)}</div></div>
+<p>Conti fatti dal nome dei piatti: sono stime.${(n=>n?(n===1?" Non contata 1 scheda segnata":" Non contate le "+n+" schede segnate")+" in arancio (menù tipo, non cene di Stato, cene all’estero).":"")(lista.filter(m=>m.sp).length)}</p></section>`;
+  return h;
+}
+/* ---- il cassetto ---- */
+function disegnaCassetto(){
+  const l=filtrati(),nIt=PER.Italia.length;
+  $("conto").textContent=l.length+(l.length===1?" scheda":" schede");
+  $("ambito").innerHTML=[["italia","Italia "+nIt],["estero","Estero "+(N-nIt)],["tutto","Tutto "+N]].map(a=>`<button type="button" data-amb="${a[0]}" aria-pressed="${F.amb===a[0]}">${a[1]}</button>`).join("");
+  let f="";
+  if(F.amb==="italia"){const n=k=>MENU.filter(m=>m.ev===k).length,np=k=>MENU.filter(m=>m.pres===k).length;
+    f=`<div class="f3">`+["quirinale","viaggio","altri"].map(k=>`<button type="button" data-ev="${k}" aria-pressed="${F.ev===k}"><i class="t-${k}"></i>${NOME_EV[k]} ${n(k)}</button>`).join("")+`</div><div class="f2">`+["Napolitano","Mattarella"].map(k=>`<button type="button" data-pres="${k}" aria-pressed="${F.pres===k}">${k} ${np(k)}</button>`).join("")+`</div>`}
+  if(F.amb==="estero"){const base=ESTERE.filter(m=>!F.paese||m.paese===F.paese);
+    f=`<div class="f3" style="grid-template-columns:1fr"><select id="paese" aria-label="Scegli il paese"><option value="">Tutti i paesi esteri (${ESTERE.length})</option>${PAESI.map(p=>`<option value="${esc(p)}"${F.paese===p?" selected":""}>${esc(p)} (${PER[p].length})</option>`).join("")}</select></div>
+<div class="f3">${[["oi","Ospiti italiani",base.filter(m=>m.oi).length],["pit","Sapori italiani",base.filter(m=>m.pit.length).length],["vit","Vino italiano",base.filter(vinoItalianoFuori).length]].map(c=>`<button type="button" data-caso="${c[0]}" aria-pressed="${F.caso===c[0]}">${c[1]} ${c[2]}</button>`).join("")}</div>`}
+  if(F.ing)f+=`<button type="button" class="attivo" data-via="ing">Ingrediente: ${esc(F.ing)} — togli ✕</button>`;
+  $("filtri").innerHTML=f;
+  $("confronto").innerHTML=confrontoHtml();
+  // un paese solo: divisori per anno; più paesi: divisori per paese, Italia per prima
+  const perPaese=F.amb==="tutto"||(F.amb==="estero"&&!F.paese);
+  $("lista").className=perPaese?"perpaese":"";
+  let h="",gruppo=null,nG=0;const chiave=m=>perPaese?m.paese:annoDi(m),quanti={};
+  l.forEach(i=>{const k=chiave(MENU[i]);quanti[k]=(quanti[k]||0)+1});
+  l.slice(0,mostrate).forEach(i=>{const m=MENU[i],k=chiave(m);
+    if(k!==gruppo){gruppo=k;h+=(nG?"</div>":"")+`<div class="gruppo"><div class="anno ${perPaese?"paese"+(IT(m)?" it":""):"p"+(m.data?nG%4:0)}"><span>${esc(k)}</span><em>${quanti[k]}</em></div>`;nG++}
+    const st=[];if(IT(m)&&m.tipo_fonte==="stampa")st.push("STAMPA");if(m.vuota)st.push("SENZA MENÙ");
+    if(m.oi||m.pit.length||vinoItalianoFuori(m))st.push(`<span class="ita" title="${m.oi?"ospite italiano":"c’è qualcosa di italiano"}">ITA</span>`);
+    if(m.da_confermare)st.push(`<span class="dub" title="da confermare">?</span>`);
+    h+=`<button type="button" class="sch ${cls(m)}${i===cor?" qui":""}" data-i="${i}"><span class="dt">${corta(m,perPaese)}</span><span class="nm">${esc(m.breve)}${m.op&&!IT(m)?`<small>${esc(m.op)}</small>`:""}${m.sp?`<span class="spm">${SPECIALE[m.sp][0]}</span>`:""}</span><span class="st">${st.join("")}</span></button>`});
+  if(h)h+="</div>";
+  if(l.length>mostrate)h+=`<button type="button" id="ancora">Mostra le altre ${l.length-mostrate} schede</button>`;
+  $("lista").innerHTML=h||`<p class="vuoto">Nessuna scheda con questi filtri. Togline uno o cambia la ricerca.</p>`;
+}
+function tutto(anima){mostrate=120;disegnaCassetto();disegnaScheda(!!anima)}
+function apri(i,anima){cor=i;disegnaScheda(anima);if(!largo())window.scrollTo(0,0)}
+$("lista").addEventListener("click",e=>{if(e.target.id==="ancora"){mostrate+=400;disegnaCassetto();return}const b=e.target.closest(".sch");if(b)apri(+b.dataset.i,true)});
+$("ambito").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F.amb=b.dataset.amb;F.ev=F.pres=F.caso=F.paese="";tutto()});
+$("filtri").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.ev)F.ev=F.ev===d.ev?"":d.ev;else if(d.pres)F.pres=F.pres===d.pres?"":d.pres;else if(d.caso)F.caso=F.caso===d.caso?"":d.caso;else if(d.via)F[d.via]="";
+  tutto()});
+$("filtri").addEventListener("change",e=>{if(e.target.id==="paese"){F.paese=e.target.value;tutto()}});
+$("confronto").addEventListener("click",e=>{const b=e.target.closest("button[data-ing]");if(!b)return;F.ing=b.dataset.ing;tutto()});
+$("q").addEventListener("input",()=>{F.q=$("q").value.trim();tutto()});
+$("scheda").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  // dalla scheda si cerca in tutti i paesi insieme: è il confronto più diretto
+  if(b.dataset.q){F.q=b.dataset.q;F.ing=""}else if(b.dataset.ing){F.ing=b.dataset.ing;F.q=""}else return;
+  F.amb="tutto";F.ev=F.pres=F.caso=F.paese="";$("q").value=F.q;tutto();
+  if(!largo())$("cassetto").scrollIntoView({block:"start"})});
+$("prima").addEventListener("click",e=>{const i=e.currentTarget.dataset.i;if(i!=="")apri(+i,true)});
+$("dopo").addEventListener("click",e=>{const i=e.currentTarget.dataset.i;if(i!=="")apri(+i,true)});
+$("pesca").addEventListener("click",()=>{const l=filtrati(),giro=l.length?l:PER.Italia;let i;do{i=giro[aCaso(giro.length)]}while(giro.length>1&&i===cor);apri(i,true)});
+$("vaiCassetto").addEventListener("click",()=>$("cassetto").scrollIntoView({block:"start",behavior:"smooth"}));
+document.addEventListener("keydown",e=>{if(/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==="ArrowLeft")$("prima").click();if(e.key==="ArrowRight")$("dopo").click()});
+$("quante").textContent=N+" menù, "+(PAESI.length+1)+" paesi";
+$("piede").innerHTML=PIEDE+" Menù degli altri paesi: casa reale danese (kongehuset.dk), Casa Bianca e biblioteche presidenziali degli Stati Uniti, altri siti ufficiali, archivi e stampa; ogni scheda porta il link alla sua fonte. Le schede segnate «da confermare» hanno una fonte debole o letta solo in riassunto. «Sa d’Italia», ingredienti e parole francesi sono riconosciuti dal nome del piatto: sono stime.";
+const s=stato();
+Object.keys(F).forEach(k=>{if(s[k])F[k]=s[k]});$("q").value=F.q;
+const iniz=MENU.findIndex(m=>m.id===s.m);
+cor=iniz>=0?iniz:PER.Italia[aCaso(PER.Italia.length)];   // all'apertura: una tavola italiana a sorte
+tutto();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+D4 = [
+ {"paese":"Filippine","data":"2026-03-03","ospitante":"Ferdinand Marcos Jr. (Presidente delle Filippine)","ospite":"Lee Jae Myung (Presidente della Corea del Sud), visita di Stato",
+  "occasione":"Banchetto di Stato in onore del presidente sudcoreano","luogo":"Palazzo Malacañang, Manila",
+  "piatti":["Chicken inasal (pollo affumicato alla brace)","Adobong baka (costine di manzo brasate all'adobo, dal Luzon)","Ginataang lapu-lapu (cernia al latte di cocco)","Asin sa buyo caramel (dolce caramello salato-dolce)"],
+  "vini":[],
+  "fonti":["https://djournal.kr/news/article.html?no=25123"],"tipo_fonte":"stampa","affidabilita":"media",
+  "note":"[aperta] Articolo coreano che cita 'una selezione' di 4 piatti, non il menù completo. Nessuna bevanda citata. Per la visita di Luxon (18/4/2024) esiste il banchetto ma nessuna fonte aperta dà menù o vini; per Xi (20/11/2018) servizio di Shangri-La, 4 portate, taho e tè al crisantemo (solo riassunto del motore, pagina non aperta)."},
+ {"paese":"Nuova Zelanda","data":"2002-02-25","ospitante":"Governatore Generale della Nuova Zelanda (nome non indicato nelle pagine aperte)","ospite":"Regina Elisabetta II e Principe Filippo, visita reale per il Giubileo d'oro",
+  "occasione":"Banchetto di Stato per il Giubileo d'oro (270 invitati)","luogo":"Wellington",
+  "piatti":[],
+  "vini":[{"vino":"Sauvignon Blanc","cantina":"Mount Nelson","annata":2000,"tipo":"bianco","paese_vino":"Nuova Zelanda","regione_vino":"Marlborough"},
+          {"vino":"Pinot Noir","cantina":"Ata Rangi","annata":1999,"tipo":"rosso","paese_vino":"Nuova Zelanda","regione_vino":"Martinborough"}],
+  "fonti":["https://nzherald.co.nz/business/a-taste-for-life-at-the-top/BTJRBUCFQ4FJOAENJOUNJPUTDU","https://www.royal.uk/state-dinner-wellington-new-zealand-25-february-2002"],"tipo_fonte":"stampa","affidabilita":"media",
+  "note":"[aperta] Articolo NZ Herald del 3/3/2002 sui vini del banchetto (due etichette); il sito royal.uk (aperto) conferma il discorso della regina alla cena di Stato di Wellington del 25/2/2002 ma non elenca menù né vini. Piatti non trovati. L'ospitante non è nominato nelle pagine; la regione di Mount Nelson (Marlborough) è indicata da me e non dalla fonte."},
+ {"paese":"Nuova Zelanda","data":"2016-11-06","ospitante":"Dame Patsy Reddy (Governatrice Generale)","ospite":"Re Guglielmo Alessandro dei Paesi Bassi e regina Maxima, visita di Stato",
+  "occasione":"Cena di Stato in onore dei sovrani olandesi","luogo":"Sala da ballo di Government House, Wellington",
+  "piatti":["Heirloom tomato consommé (consommé di pomodori antichi)","Meyer vintage Gouda twice-baked soufflé (soufflé di Gouda stagionato cotto due volte)","Brill fillets, smoked eel and horseradish, watercress mayonnaise and spring vegetables (filetti di rombo chiodato con anguilla affumicata, rafano, maionese al crescione e verdure primaverili)","Buffalo yoghurt panna cotta, elderflower jelly and new season berries (panna cotta di yogurt di bufala, gelatina di fiori di sambuco e frutti di bosco)"],
+  "vini":[],
+  "fonti":["https://nzherald.co.nz/nz/warm-wellington-welcome-for-visiting-king-and-queen-of-netherlands/UIL3VRK5HOQ3GYX6ZJEIBTBJFQ"],"tipo_fonte":"stampa","affidabilita":"media",
+  "note":"[aperta] Articolo NZ Herald del 7/11/2016 ('last night'): data dedotta. I vini non sono citati nell'articolo. La pagina ufficiale gg.govt.nz/node/719 (cena di Stato per i sovrani olandesi) è bloccata (403) e potrebbe contenere i vini: da recuperare per altra via."},
+]

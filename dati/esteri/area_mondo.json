@@ -1,0 +1,852 @@
+[
+  {
+    "paese": "Cina",
+    "data": "2026-05-14",
+    "ospitante": "Xi Jinping (presidente della Cina)",
+    "ospite": "Donald Trump (presidente degli Stati Uniti), visita di Stato",
+    "occasione": "Banchetto di Stato di benvenuto",
+    "luogo": "Grande Sala del Popolo (人民大会堂), Pechino",
+    "piatti": [
+      "冷盘 (antipasto freddo misto)",
+      "金汤龙虾 (aragosta in brodo dorato; altre fonti: aragosta con zuppa di pomodoro)",
+      "香酥牛肉 (manzo croccante; altre fonti: costine di manzo croccanti)",
+      "北京烤鸭 (anatra alla pechinese)",
+      "豆汤鲜蔬 (zuppa di fagioli con verdure fresche; altre fonti: verdure di stagione brasate)",
+      "香芥汁三文鱼 (salmone con salsa di senape)",
+      "冰花水煎包 (panini ripieni cotti alla piastra, stile Shanghai)",
+      "海螺酥 (sfogliatina a forma di conchiglia)",
+      "Tiramisù",
+      "Frutta",
+      "Gelato",
+      "Caffè e tè"
+    ],
+    "vini": [
+      {"vino": "甄酿赤霞珠 (Cabernet Sauvignon, selezione dell'enologo capo)", "cantina": "Great Wall / 长城桑干酒庄 (COFCO)", "annata": 2009, "tipo": "rosso", "paese_vino": "Cina", "regione_vino": "Hebei"},
+      {"vino": "珍藏级霞多丽 (Chardonnay Reserve)", "cantina": "Changyu / 张裕", "annata": 2016, "tipo": "bianco", "paese_vino": "Cina", "regione_vino": "Pechino"}
+    ],
+    "fonti": [
+      "https://global.hk01.com/article/60350051",
+      "https://m.163.com/dy/article/KTIH28E005429OWB.html",
+      "https://www.ytn.co.kr/_ln/0104_202605150815455231",
+      "https://www.sedaily.com/article/20044097"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Il menù è circolato sui social e HK01 dice che non è confermato ufficialmente. Le annate dei due vini sono riportate da HK01 e da 163.com (che le attribuisce al capo enologo di Great Wall). I giornali coreani (YTN, Seoul Economic Daily) confermano 'vino Great Wall dello Hebei' e nessun baijiu, ma non danno annate. Le voci dei piatti variano un poco tra le fonti."
+  },
+  {
+    "paese": "Cina",
+    "data": "2017-11-09",
+    "ospitante": "Xi Jinping (presidente della Cina)",
+    "ospite": "Donald Trump (presidente degli Stati Uniti), visita di Stato",
+    "occasione": "Banchetto di Stato di benvenuto",
+    "luogo": "Grande Sala del Popolo (人民大会堂), Sala d'Oro (金色大厅), Pechino",
+    "piatti": [
+      "宫保鸡丁 (pollo kung pao)",
+      "椰子鸡汤 (zuppa di pollo al cocco)",
+      "番茄牛肉 (manzo al pomodoro)",
+      "清蒸石斑鱼 (cernia al vapore)",
+      "海鲜浓汤 (zuppa densa di pesce)"
+    ],
+    "vini": [
+      {"vino": "etichetta non letta (vino della tenuta di Sangan)", "cantina": "Great Wall / 长城桑干酒庄", "annata": null, "tipo": "non_noto", "paese_vino": "Cina", "regione_vino": "Hebei"}
+    ],
+    "fonti": [
+      "https://www.thedrinksbusiness.com/2017/11/president-xi-serves-up-chinese-wine-for-trump-state-dinner/",
+      "https://covid-19.chinadaily.com.cn/culture/2017-11/10/content_34510896_3.htm",
+      "https://www.gov.cn/xinwen/2017-11-09/content_5238454.htm",
+      "https://m.163.com/dy/article/KTIH28E005429OWB.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "I piatti vengono da un messaggio personale di un imprenditore citato dalla stampa, non da un menù ufficiale. L'articolo di Drinks Business ha dato 403 e non è stato letto; che ci fossero vini di Great Wall Sangan si ricava dal titolo e dalla sintesi di ricerca. Annata e nome del vino da verificare a mano. Il motore di ricerca ha anche portato un Decanter su un altro dinner Trump (Chalk Hill 2014, Girard 2014): è la cena negli USA, non questa."
+  },
+  {
+    "paese": "Cina",
+    "data": "2016-09-04",
+    "ospitante": "Xi Jinping (presidente della Cina)",
+    "ospite": "Capi di Stato e di governo del G20",
+    "occasione": "Cena di benvenuto del vertice G20 di Hangzhou",
+    "luogo": "Hotel Xizi (西子宾馆), Hangzhou",
+    "piatti": [
+      "沙拉 (insalata)",
+      "清汤松茸 (brodo chiaro con funghi matsutake)",
+      "松子鳜鱼 (pesce mandarino dolce-acido ai pinoli)",
+      "龙井虾仁 (gamberi saltati con foglie di tè Longjing)",
+      "膏蟹酿香橙 (polpa di granchio nell'arancia)",
+      "东坡牛扒 (bistecca di manzo stile Hangzhou 'Dongpo')",
+      "四季蔬果 (verdure stufate)",
+      "糕点 (pasticcini)",
+      "水果冰淇淋 (frutta e gelato)",
+      "咖啡和茶 (caffè e tè)"
+    ],
+    "vini": [
+      {"vino": "Cabernet Sauvignon (张裕干红)", "cantina": "Château Changyu AFIP Global (北京张裕爱斐堡)", "annata": 2012, "tipo": "rosso", "paese_vino": "Cina", "regione_vino": "Pechino"},
+      {"vino": "Chardonnay (张裕干白)", "cantina": "Château Changyu AFIP Global (北京张裕爱斐堡)", "annata": 2011, "tipo": "bianco", "paese_vino": "Cina", "regione_vino": "Pechino"}
+    ],
+    "fonti": [
+      "https://www.decanterchina.com/en/news/g20-banquet-what-world-leaders-drank-over-dinner-in-china",
+      "https://www.thepaper.cn/newsDetail_forward_1524206",
+      "https://www.cna.com.tw/news/acn/201609040254.aspx"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Decanter China scrive Cabernet 2011 e Chardonnay 2012. La cantina Changyu e la foto del menù (ripresa da The Paper, letta solo nel riassunto di ricerca) danno il contrario: rosso 2012, bianco 2011. Qui ho messo le annate della foto del menù; il conflitto va chiuso guardando la foto. Il menù in originale è stato riportato da Decanter China in inglese (articolo aperto) e dai riassunti cinesi."
+  },
+  {
+    "paese": "Cina",
+    "data": "2016-09",
+    "ospitante": "Cina (vertice G20 di Hangzhou)",
+    "ospite": "Capi di Stato e di governo del G20",
+    "occasione": "Pranzo di lavoro del vertice G20",
+    "luogo": "Hangzhou",
+    "piatti": [],
+    "vini": [
+      {"vino": "Wuxing (五星) rosso", "cantina": "Great Wall / 长城", "annata": 2010, "tipo": "rosso", "paese_vino": "Cina", "regione_vino": "Hebei"},
+      {"vino": "Wuxing (五星) bianco", "cantina": "Great Wall / 长城", "annata": 2011, "tipo": "bianco", "paese_vino": "Cina", "regione_vino": "Hebei"}
+    ],
+    "fonti": [
+      "https://www.decanter.com/?p=330133",
+      "https://finance.ifeng.com/biz/special/zyafb"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Dato letto solo nel riassunto di ricerca; probabilmente da materiale promozionale di Great Wall. Data esatta e piatti non noti. Da verificare."
+  },
+  {
+    "paese": "Cina",
+    "data": "1949-10-01",
+    "ospitante": "Governo popolare centrale (fondazione della Repubblica popolare)",
+    "ospite": "Circa 800 invitati",
+    "occasione": "Banchetto di Stato della fondazione della Repubblica ('開國第一宴')",
+    "luogo": "Hotel di Pechino (北京饭店), Pechino",
+    "piatti": [
+      "红烧鱼翅 (pinne di squalo brasate)",
+      "干焖大虾 (gamberoni brasati)",
+      "红扒鸭 (anatra brasata)"
+    ],
+    "vini": [
+      {"vino": "vino di Tonghua (通化葡萄酒)", "cantina": "Tonghua", "annata": null, "tipo": "non_noto", "paese_vino": "Cina", "regione_vino": "Jilin"}
+    ],
+    "fonti": [
+      "https://m.163.com/dy/article/KTIH28E005429OWB.html",
+      "https://news.ifeng.com/c/7fZQ1wwY5mH"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Storico. Una fonte (163.com) dice che alla cena del 1 ottobre si bevve vino di Tonghua; il testo cita anche il Changyu per la cena di chiusura della Conferenza consultiva del 30 settembre 1949. Articoli che ripetono tradizione, spesso con tono promozionale."
+  },
+  {
+    "paese": "Cina",
+    "data": "1972-02",
+    "ospitante": "Zhou Enlai",
+    "ospite": "Richard Nixon (presidente degli Stati Uniti)",
+    "occasione": "Banchetto di benvenuto e brindisi della 'pace' (和平祝酒)",
+    "luogo": "Grande Sala del Popolo, Pechino",
+    "piatti": [],
+    "vini": [
+      {"vino": "Moutai (superalcolico, per il brindisi)", "cantina": "Kweichow Moutai", "annata": null, "tipo": "non_noto", "paese_vino": "Cina", "regione_vino": "Guizhou"},
+      {"vino": "vino Changyu (张裕)", "cantina": "Changyu", "annata": null, "tipo": "non_noto", "paese_vino": "Cina", "regione_vino": "Shandong"}
+    ],
+    "fonti": [
+      "https://m.163.com/dy/article/KTIH28E005429OWB.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Voce storica da un solo articolo; il testo dice che al banchetto di commiato Nixon offrì spumante californiano. Nessun menù di piatti."
+  },
+  {
+    "paese": "Cina",
+    "data": "2025-11-12",
+    "ospitante": "Xi Jinping e Peng Liyuan",
+    "ospite": "Re Felipe VI e regina Letizia di Spagna, visita di Stato",
+    "occasione": "Cena di gala",
+    "luogo": "Grande Sala del Popolo, Pechino",
+    "piatti": [
+      "鸡汤贻贝 (zuppa di pollo con cozze)",
+      "炸龙虾 (aragosta fritta)",
+      "北京烤鸭 (anatra alla pechinese)",
+      "鲜蔬 (verdure fresche)",
+      "石斑鱼配黄番茄汤 (cernia con zuppa di pomodoro giallo)",
+      "扬州炒饭 (riso fritto alla Yangzhou)",
+      "木兰酥 (sfoglia a forma di magnolia)"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.hola.com/realeza/casa_espanola/20251112867043/reyfes-felipe-letizia-cena-gala-menu-chino-pato-laqueado-arroz-hojaldre-magnolia-pasodobles/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Hola cita Vanitatis; l'articolo non nomina vini. I piatti sono stati tradotti dallo spagnolo (originale in cinese non visto)."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2016-05-26",
+    "ospitante": "Shinzo Abe (primo ministro)",
+    "ospite": "Capi di Stato e di governo del G7, presidente del Consiglio europeo e della Commissione",
+    "occasione": "Cena di lavoro del vertice G7 di Ise-Shima",
+    "luogo": "Shima Kanko Hotel The Classic, ristorante 'La Mer', Mie",
+    "piatti": [
+      "料理: ingredienti della prefettura di Mie (elenco dei piatti non letto)"
+    ],
+    "vini": [
+      {"vino": "半蔵 純米大吟醸 (sake, per il brindisi)", "cantina": "Ota Shuzo (大田酒造)", "annata": null, "tipo": "non_noto", "paese_vino": "Giappone", "regione_vino": "Mie"},
+      {"vino": "Villa d'Est Vignerons Reserve Chardonnay", "cantina": "Villa d'Est Winery (ヴィラデストワイナリー)", "annata": 2014, "tipo": "bianco", "paese_vino": "Giappone", "regione_vino": "Nagano"},
+      {"vino": "瀧自慢 辛口純米 滝水流 (sake, con il pasto)", "cantina": "Takijiman Shuzo (瀧自慢酒造)", "annata": null, "tipo": "non_noto", "paese_vino": "Giappone", "regione_vino": "Mie"},
+      {"vino": "Château Mercian Mariko Vineyard Omnis (椀子オムニス)", "cantina": "Mercian (シャトー・メルシャン)", "annata": 2012, "tipo": "rosso", "paese_vino": "Giappone", "regione_vino": "Nagano"},
+      {"vino": "Tomi Noble d'Or (登美ノーブルドール)", "cantina": "Suntory Yamanashi Winery (サントリー山梨ワイナリー)", "annata": 1990, "tipo": "dolce", "paese_vino": "Giappone", "regione_vino": "Yamanashi"}
+    ],
+    "fonti": [
+      "https://www.mofa.go.jp/mofaj/files/000160775.pdf",
+      "https://www.mofa.go.jp/mofaj/ms/is_s/page4_002075.html"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "Fonte ufficiale del ministero degli Esteri; i PDF e le pagine danno 403 ai programmi (non aggirato) e i dati sono letti dal riassunto del motore di ricerca che li cita. I vini furono scelti dal 'Comitato di selezione dei vini giapponesi' del vertice. Da riaprire a mano per piatti e conferma."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2016-05-27",
+    "ospitante": "Shinzo Abe (primo ministro)",
+    "ospite": "Capi di Stato e di governo del G7",
+    "occasione": "Pranzo di lavoro del vertice G7 di Ise-Shima",
+    "luogo": "Ise-Shima, Mie",
+    "piatti": [],
+    "vini": [
+      {"vino": "瀧自慢 純米大吟醸 (sake, per il brindisi)", "cantina": "Takijiman Shuzo (瀧自慢酒造)", "annata": null, "tipo": "non_noto", "paese_vino": "Giappone", "regione_vino": "Mie"},
+      {"vino": "Koshu Dry (甲州ドライ)", "cantina": "non indicata nel riassunto", "annata": 2015, "tipo": "bianco", "paese_vino": "Giappone", "regione_vino": "Yamanashi"},
+      {"vino": "Barrel Select Rosso (バレルセレクション赤)", "cantina": "Asahimachi Wine (朝日町ワイン)", "annata": 2013, "tipo": "rosso", "paese_vino": "Giappone", "regione_vino": "Yamagata"}
+    ],
+    "fonti": [
+      "https://www.mofa.go.jp/mofaj/files/000160775.pdf",
+      "https://www.mofa.go.jp/mofaj/files/000160811.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "Come la voce precedente: ministero degli Esteri, letto solo nel riassunto di ricerca (403 ai programmi)."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2023-12",
+    "ospitante": "Fumio Kishida e signora (primo ministro)",
+    "ospite": "Leader dei paesi ASEAN",
+    "occasione": "Cena del vertice speciale per i 50 anni di amicizia e cooperazione Giappone-ASEAN",
+    "luogo": "Tokyo",
+    "piatti": [],
+    "vini": [
+      {"vino": "菊鹿シャルドネ 樽熟成 (Kikka Chardonnay maturato in botte)", "cantina": "non indicata nel riassunto", "annata": 2020, "tipo": "bianco", "paese_vino": "Giappone", "regione_vino": "Kumamoto"},
+      {"vino": "Château Mercian Mariko Omnis (椀子オムニス)", "cantina": "Mercian (シャトー・メルシャン)", "annata": 2015, "tipo": "rosso", "paese_vino": "Giappone", "regione_vino": "Nagano"}
+    ],
+    "fonti": [
+      "https://www.mofa.go.jp/mofaj/files/100596978.pdf"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "media",
+    "note": "PDF del ministero (403 ai programmi): letto solo nel riassunto di ricerca, che non indica l'anno; il vertice fu a metà dicembre 2023 (giorno della cena da verificare). Insieme ai vini c'erano sake e bevande analcoliche. Piatti non letti."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2023-05-19",
+    "ospitante": "Yuko Kishida (consorte del primo ministro)",
+    "ospite": "Jill Biden, Brigitte Ernst, Akshata Murty, Heiko von der Leyen (consorti dei leader G7 e UE)",
+    "occasione": "Cena del programma dei coniugi, vertice G7 di Hiroshima",
+    "luogo": "Orizuru Tower, Hiroshima",
+    "piatti": [
+      "Cucina francese basata sulla fermentazione con ingredienti di Hiroshima e miso (chef Motohiro Yusaki, Le Trisquel; elenco dei piatti non pubblicato dall'articolo)"
+    ],
+    "vini": [
+      {"vino": "Semillon Sparkling", "cantina": "Vinoble Vineyard", "annata": 2022, "tipo": "bollicine", "paese_vino": "Giappone", "regione_vino": "Hiroshima (Miyoshi)"},
+      {"vino": "Grace Koshu", "cantina": "Chuo Budoshu (Grace Wine)", "annata": 2021, "tipo": "bianco", "paese_vino": "Giappone", "regione_vino": "Yamanashi (Katsunuma)"},
+      {"vino": "Tomi no Oka (rosso)", "cantina": "Tomi no Oka Winery (Suntory)", "annata": 2020, "tipo": "rosso", "paese_vino": "Giappone", "regione_vino": "Yamanashi (Kai)"},
+      {"vino": "Junmai Daiginjo Kijo Meiyo Suishin (sake)", "cantina": "Suishin Yamanemoto-ten", "annata": null, "tipo": "non_noto", "paese_vino": "Giappone", "regione_vino": "Hiroshima (Mihara)"},
+      {"vino": "Alps Vin Free Sparkling White (analcolico)", "cantina": "Alps Winery", "annata": null, "tipo": "non_noto", "paese_vino": "Giappone", "regione_vino": "Nagano (Shiojiri)"}
+    ],
+    "fonti": [
+      "https://gourmet.watch.impress.co.jp/docs/news/1502107.html"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Pagina aperta e letta per intero. Elenco bevande ripreso dal materiale del ministero degli Esteri (secondo l'articolo)."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2023-05-20",
+    "ospitante": "Fumio Kishida e signora",
+    "ospite": "Leader G7 e paesi invitati",
+    "occasione": "Cena conviviale del vertice G7 di Hiroshima",
+    "luogo": "Grand Prince Hotel Hiroshima",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://www.mofa.go.jp/mofaj/gaiko/summit/hiroshima23/topics/detail027/"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "bassa",
+    "note": "Il ministero dice che furono serviti sake della prefettura di Hiroshima e vini giapponesi, senza nomi nel riassunto letto. I PDF dei menù (files/100506879, 100506401, 100506883, 100506551) danno 403 ai programmi: da aprire a mano."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2019-06-28",
+    "ospitante": "Shinzo Abe e signora",
+    "ospite": "Leader del G20",
+    "occasione": "Cena dei leader del vertice G20 di Osaka (tema: sostenibilità e gastronomia)",
+    "luogo": "Osaka State Guest House (大阪迎賓館)",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://www.mofa.go.jp/mofaj/gaiko/g20/osaka19/jp/topics/foods_dinner_01.html",
+      "https://www.mofa.go.jp/mofaj/gaiko/g20/osaka19/jp/topics/others_item.html"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "bassa",
+    "note": "Il ministero ha pagine apposite con menù e vini (cena, pranzo, cocktail) ma danno 403 ai programmi: da aprire a mano. L'elenco dei doni gratuiti del vertice cita vini di Takahata Winery e Izutsu Wine con annata, senza legarli alla cena."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2019-05-27",
+    "ospitante": "Imperatore Naruhito e imperatrice Masako",
+    "ospite": "Donald Trump e Melania Trump, visita di Stato",
+    "occasione": "Banchetto di Corte (宮中晩餐会)",
+    "luogo": "Palazzo Imperiale, Tokyo",
+    "piatti": [
+      "Consommé",
+      "Côte de bœuf",
+      "Frutta"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.scmp.com/news/asia/east-asia/article/3012029/japans-emperor-naruhito-treats-donald-and-melania-trump-full",
+      "https://bunshun.jp/articles/-/13412"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Menù parziale ripreso da Associated Press tramite SCMP (pagina 403, letta nel riassunto). Nessun vino pubblicato. Bunshun ricorda la regola di Corte: cucina francese e vini francesi (bianco di Borgogna, rosso di Bordeaux, Dom Pérignon per i brindisi), senza annate."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2014-04-24",
+    "ospitante": "Imperatore Akihito e imperatrice Michiko",
+    "ospite": "Barack Obama, visita di Stato",
+    "occasione": "Banchetto di Corte",
+    "luogo": "Palazzo Imperiale, Tokyo",
+    "piatti": [],
+    "vini": [
+      {"vino": "champagne (etichetta non nota)", "cantina": null, "annata": null, "tipo": "bollicine", "paese_vino": "Francia", "regione_vino": "Champagne"}
+    ],
+    "fonti": [
+      "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/04/021-asia-1"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Solo una foto della Casa Bianca con champagne versato; nessuna etichetta."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2025",
+    "ospitante": "Imperatore Naruhito e imperatrice Masako",
+    "ospite": "Presidente del Brasile e consorte, visita di Stato",
+    "occasione": "Banchetto di Corte",
+    "luogo": "Palazzo Imperiale, Tokyo",
+    "piatti": [
+      "Antipasto di cucina giapponese (dettagli non riportati)"
+    ],
+    "vini": [
+      {"vino": "sake servito in calici di vetro Edo kiriko", "cantina": null, "annata": null, "tipo": "non_noto", "paese_vino": "Giappone", "regione_vino": null}
+    ],
+    "fonti": [
+      "https://news.mynavi.jp/article/20261002-5061630/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Citato in un articolo su una mostra sui menù di Corte (Kasumi Kaikan). Data esatta non riportata. Interessante perché indica antipasto giapponese e sake dentro un banchetto di Corte che resta di norma francese."
+  },
+  {
+    "paese": "Giappone",
+    "data": "2025-03-04",
+    "ospitante": "Imperatore Naruhito e imperatrice Masako",
+    "ospite": "Sergio Mattarella (presidente della Repubblica italiana), con la figlia Laura",
+    "occasione": "Pranzo a Corte durante la visita di Stato",
+    "luogo": "Palazzo Imperiale, Tokyo",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://tg24.sky.it/mondo/2025/03/04/mattarella-giappone-imperatore-naruhito-incontro-tokyo",
+      "https://www.it.emb-japan.go.jp/files/100983952.pdf"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Ospite italiano. Pranzo in formato ridotto (solo delegazioni). Né i giornali né l'ambasciata riportano menù o vini."
+  },
+  {
+    "paese": "Corea del Sud",
+    "data": "2025-11-01",
+    "ospitante": "Lee Jae-myung (presidente)",
+    "ospite": "Xi Jinping (presidente della Cina)",
+    "occasione": "Cena di Stato",
+    "luogo": "Gyeongju",
+    "piatti": [
+      "만두 (ravioli)",
+      "닭강정 (pollo fritto in salsa dolce piccante)",
+      "마라 소스 전복 (abalone con salsa mala)",
+      "자연송이와 구운 야채를 곁들인 한우 떡갈비 구이 (polpetta di manzo hanwoo alla griglia con funghi pino e verdure)",
+      "햅쌀밥 (riso nuovo)",
+      "백합국 (zuppa di vongole)",
+      "삼색 매작과 (dolce fritto tricolore)",
+      "삼색 과일 (frutta tricolore)",
+      "지마구 芝麻球 (palline di sesamo)",
+      "보성녹차 (tè verde di Boseong)"
+    ],
+    "vini": [
+      {"vino": "몽지람주 (liquore tradizionale cinese preferito da Xi)", "cantina": null, "annata": null, "tipo": "non_noto", "paese_vino": "Cina", "regione_vino": null}
+    ],
+    "fonti": [
+      "https://www.insight.co.kr/news/527125"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Nessun vino citato; solo un liquore cinese come bevanda ufficiale. L'articolo dice 'la cena del giorno prima' ed è del 1 novembre: la sera esatta (31 ottobre o 1 novembre) va verificata."
+  },
+  {
+    "paese": "Corea del Sud",
+    "data": "2025-10-31",
+    "ospitante": "Lee Jae-myung e Kim Hea-kyung",
+    "ospite": "Leader del vertice APEC (21 economie), circa 400 invitati",
+    "occasione": "Cena ufficiale di benvenuto APEC",
+    "luogo": "Hotel Lahan Select, Gyeongju",
+    "piatti": [
+      "순두부 감 소스 (tofu morbido con cachi, pinoli e granchio)",
+      "나물비빔밥 (riso con verdure, ingredienti di Gyeongju)",
+      "갈비찜 (costine di manzo brasate)",
+      "된장 캐러멜 약과 (dolce di riso con doenjang caramellato e soia tostata)",
+      "잣 파이 (torta di pinoli)"
+    ],
+    "vini": [
+      {"vino": "Horangi Draft Yuja Makgeolli (brindisi)", "cantina": null, "annata": null, "tipo": "non_noto", "paese_vino": "Corea del Sud", "regione_vino": null},
+      {"vino": "Ice wine", "cantina": "Ogyeri Winery", "annata": null, "tipo": "dolce", "paese_vino": "Corea del Sud", "regione_vino": "Yeongcheon"},
+      {"vino": "vini bianchi", "cantina": "WE Winery", "annata": null, "tipo": "bianco", "paese_vino": "Corea del Sud", "regione_vino": "Yeongcheon"}
+    ],
+    "fonti": [
+      "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20251031/korea-unveils-gyeongju-inspired-menu-for-apec-leaders-dinner",
+      "https://www.dt.co.kr/article/12026496"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Menù creato con lo chef Edward Lee. Altre notizie del giorno parlano di 'Gyodong beopju' e 'Daemongje 1779' come bevande ufficiali: non confermato. Il giorno precedente, a un banchetto dei leader, fu servito un makgeolli premium 'A Night Counting Stars in the Milky Way' (Balhyo Gongbang 1991)."
+  },
+  {
+    "paese": "Corea del Sud",
+    "data": "2026-04-02",
+    "ospitante": "Lee Jae-myung e Kim Hye-kyung",
+    "ospite": "Emmanuel Macron e Brigitte Macron, visita di Stato",
+    "occasione": "Cena di Stato",
+    "luogo": "Sangchunjae, Cheong Wa Dae (Casa Blu), Seul",
+    "piatti": [
+      "잡채 타르트 (tartelletta di japchae arcobaleno)",
+      "새순과 아스파라거스, 해산물 냉채 (piatto freddo di germogli, asparagi e frutti di mare)",
+      "패류 요리 con caviale e nero di seppia (a forma di dipinto a inchiostro)",
+      "삼계 룰라드 (rotolo ispirato alla zuppa di pollo e ginseng)",
+      "한우 밀푀유 (millefoglie di manzo hanwoo)",
+      "군고구마 크레이프 (crêpe di patata dolce arrosto)"
+    ],
+    "vini": [
+      {"vino": "champagne millesimato (aperitivo)", "cantina": null, "annata": null, "tipo": "bollicine", "paese_vino": "Francia", "regione_vino": "Champagne"},
+      {"vino": "vino rosso francese", "cantina": null, "annata": null, "tipo": "rosso", "paese_vino": "Francia", "regione_vino": null},
+      {"vino": "liquore tradizionale coreano", "cantina": null, "annata": null, "tipo": "non_noto", "paese_vino": "Corea del Sud", "regione_vino": null}
+    ],
+    "fonti": [
+      "https://www.wikitree.co.kr/articles/1129436",
+      "https://www.hankyung.com/article/2026040359247"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Pagina aperta. Chef Son Jong-won. Nessuna etichetta né annata nel comunicato riportato dalla stampa."
+  },
+  {
+    "paese": "Corea del Sud",
+    "data": "2017-11-07",
+    "ospitante": "Moon Jae-in e Kim Jung-sook",
+    "ospite": "Donald Trump e Melania Trump, visita di Stato",
+    "occasione": "Cena di Stato",
+    "luogo": "Cheong Wa Dae (Casa Blu), Seul",
+    "piatti": [
+      "Vassoio di cereali e radici (polenta di mais, purè di patata dolce e zucca, bardana, loto fritto, lattuga con crisantemo)",
+      "Sogliola di Geoje alla griglia con zuppa chiara di doenjang tradizionale",
+      "Galbi di manzo hanwoo di Gochang con salsa di soia di 360 anni, japchae di gamberi di Dokdo, riso con funghi pino in pentola di pietra",
+      "Torta al triplo cioccolato con salsa al lampone, granita di sujeonggwa al cachi"
+    ],
+    "vini": [
+      {"vino": "풍정사계 춘 (cheongju, vino di riso chiaro, per il brindisi)", "cantina": "Pungjeong Sagye (Cheongwon, Chungcheongbuk-do)", "annata": null, "tipo": "non_noto", "paese_vino": "Corea del Sud", "regione_vino": "Chungcheongbuk-do"}
+    ],
+    "fonti": [
+      "https://m.seoul.co.kr/news/2017/11/07/20171107500026",
+      "https://m.seoul.co.kr/news/2017/11/07/20171107800039"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Pagina aperta. Nessun vino d'uva, solo cheongju."
+  },
+  {
+    "paese": "Corea del Sud",
+    "data": "2023-11-07",
+    "ospitante": "Yoon Suk-yeol",
+    "ospite": "Sergio Mattarella (presidente della Repubblica italiana), visita di Stato",
+    "occasione": "Cena di Stato",
+    "luogo": "Seul",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://tg24.sky.it/mondo/2023/11/07/sergio-mattarella-corea-sud"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Ospite italiano. La stampa italiana riporta il brindisi di Mattarella ma nessun menù. Da cercare nel comunicato coreano della Presidenza (korea.kr, dato 'getaddrinfo' al momento della prova)."
+  },
+  {
+    "paese": "India",
+    "data": "2025-12-05",
+    "ospitante": "Droupadi Murmu (presidente)",
+    "ospite": "Vladimir Putin (presidente della Russia), visita di Stato",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Rashtrapati Bhavan, Nuova Delhi",
+    "piatti": [
+      "Murungelai Chaaru (zuppa di moringa)",
+      "Gucchi Doon Chetin (spugnole)",
+      "Kaale Chane ke Shikampuri (polpette di ceci neri)",
+      "Vegetable Jhol Momo con chutney",
+      "Zafrani Paneer Roll",
+      "Palak Methi Mattar Ka Saag",
+      "Tandoori Bharwan Aloo",
+      "Achaari Baingan",
+      "Yellow Dal Tadka",
+      "Dry Fruit and Saffron Pulao",
+      "Lachha Paratha, Magaz Naan, Satanaj Roti, Missi Roti, Biscuity Roti",
+      "Badam ka Halwa, Kesar-Pista Kulfi, frutta, Gur Sandesh, Murakku"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.newsx.com/india/from-jhol-momo-to-kulfi-inside-full-menu-served-to-russian-president-putin-at-rashtrapati-bhavan-121439",
+      "https://www.tribuneindia.com/news/india/doon-chetin-achaari-baingan-feature-in-presidents-state-banquet-for-vladimir-putin"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Menù interamente vegetariano; bevande: succhi di melograno, arancia, carota e zenzero. Nessun alcol: la stampa indiana nota che è la regola dei banchetti di Stato di Rashtrapati Bhavan."
+  },
+  {
+    "paese": "India",
+    "data": "2020-02-25",
+    "ospitante": "Ram Nath Kovind (presidente)",
+    "ospite": "Donald Trump, visita ufficiale",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Rashtrapati Bhavan, Nuova Delhi",
+    "piatti": [
+      "Coriander shorba",
+      "Aloo tikki con palak papdi",
+      "Zarkhez zameen",
+      "Dal Raisina (piatto simbolo di Rashtrapati Bhavan)",
+      "Salmone tikka e raan ali-shan (secondo un altro articolo)"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.thequint.com/amp/story/news/india/rashtrapati-bhavan-in-all-its-grandeur-hosts-the-president-trump",
+      "https://www.deccanherald.com/national/national-politics/ram-nath-kovind-hosts-banquet-for-us-president-donald-trump-808075.html",
+      "https://www.pressreader.com/india/hindustan-times-st-mumbai/20200225/281943134913138"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Letto solo nei riassunti di ricerca. Le fonti non menzionano alcol."
+  },
+  {
+    "paese": "India",
+    "data": "2010-11-08",
+    "ospitante": "Pratibha Patil / governo indiano",
+    "ospite": "Barack Obama e Michelle Obama",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Nuova Delhi",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://www.deccanherald.com/india/toast-wine-not-juice-state-2527982",
+      "https://indianwineacademy.com/item_1_393.aspx"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Il brindisi fu fatto con succo di frutta. Secondo una lettera del 2010 dell'Indian Wine Academy il governo non permette alcolici ai banchetti di Stato: è la tesi di un'associazione che vorrebbe vini indiani, non una norma ufficiale. Data dedotta (visita 6-9 novembre 2010)."
+  },
+  {
+    "paese": "India",
+    "data": "2026-10",
+    "ospitante": "Droupadi Murmu (presidente)",
+    "ospite": "Guy Parmelin (presidente della Confederazione svizzera)",
+    "occasione": "Banchetto di Stato",
+    "luogo": "Rashtrapati Bhavan, Nuova Delhi",
+    "piatti": [
+      "Nadur kebab (dal titolo dell'articolo)",
+      "Gur gur chai (dal titolo dell'articolo)"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.businesstoday.in/india/story/from-nadur-kebab-to-gur-gur-chai-inside-president-droupadi-murmus-kashmir-ladakh-feast-for-swiss-president-parmelin-559773-2026-10-06"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Pagina non aperta: solo il titolo (data 6/10/2026 nell'indirizzo). Menù Kashmir e Ladakh. Da leggere per intero."
+  },
+  {
+    "paese": "Australia",
+    "data": "2011-11-16",
+    "ospitante": "Julia Gillard (primo ministro)",
+    "ospite": "Barack Obama (presidente degli Stati Uniti)",
+    "occasione": "Cena parlamentare in onore del presidente",
+    "luogo": "Parliament House, Canberra",
+    "piatti": [
+      "Cannone di agnello in crosta di macadamia e timo con quenelle di crema di avocado, spicchi di arancia rossa e insalata di erbe",
+      "Jewfish (pesce) saltato in padella con mousse di gamberi, patate Kipfler schiacciate, riduzione di panna e zafferano",
+      "Rotolo di pavlova con wattleseed e frutto della passione con lamponi freschi"
+    ],
+    "vini": [
+      {"vino": "Sauvignon Blanc Semillon", "cantina": "Voyager Estate", "annata": 2011, "tipo": "bianco", "paese_vino": "Australia", "regione_vino": "Margaret River (WA)"},
+      {"vino": "Cabernet Sauvignon", "cantina": "Hollick", "annata": 2009, "tipo": "rosso", "paese_vino": "Australia", "regione_vino": "Coonawarra (SA)"}
+    ],
+    "fonti": [
+      "https://textworker.blogspot.com/2011/11/in-australia-president-obama-feted-with.html",
+      "https://obamawhitehouse.archives.gov/the-press-office/2011/11/16/after-dinner-remarks-president-obama-parliamentary-dinner"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Pagina aperta: un blog che riporta il menù e la lista invitati diffusi dall'ufficio della Gillard (foto AFP e Casa Bianca). L'ordine abbina il Voyager all'agnello e l'Hollick al pesce. Dolce senza vino."
+  },
+  {
+    "paese": "Australia",
+    "data": "2024-10-21",
+    "ospitante": "Anthony Albanese (primo ministro)",
+    "ospite": "Re Carlo III e regina Camilla",
+    "occasione": "Ricevimento parlamentare durante il tour reale",
+    "luogo": "Great Hall, Parliament House, Canberra",
+    "piatti": [
+      "Salmone gravlax della Tasmania con pepe nativo e blini",
+      "Crab cake di granchio spanner di Bundaberg con lemon aspen",
+      "Shepherd's pie di Armidale",
+      "Patate al wattleseed",
+      "Anzac cookies",
+      "Lamington al wattleseed",
+      "Messina caramel slice"
+    ],
+    "vini": [
+      {"vino": "Eden Valley Riesling", "cantina": "Hentley Farm", "annata": null, "tipo": "bianco", "paese_vino": "Australia", "regione_vino": "Eden Valley (SA)"},
+      {"vino": "Barossa Shiraz", "cantina": "Hentley Farm", "annata": 2022, "tipo": "rosso", "paese_vino": "Australia", "regione_vino": "Barossa (SA)"},
+      {"vino": "Sparkling NV", "cantina": "Josef Chromy", "annata": null, "tipo": "bollicine", "paese_vino": "Australia", "regione_vino": "Tasmania"},
+      {"vino": "Silver Series Chardonnay", "cantina": "Castelli", "annata": null, "tipo": "bianco", "paese_vino": "Australia", "regione_vino": "Western Australia"},
+      {"vino": "Marmaduke Cabernet Sauvignon", "cantina": "Cape Mentelle", "annata": null, "tipo": "rosso", "paese_vino": "Australia", "regione_vino": "Margaret River (WA)"}
+    ],
+    "fonti": [
+      "https://www.salmonbusiness.com/tasmanian-salmon-takes-centre-stage-at-royal-reception-during-australian-tour/",
+      "https://www.pmc.gov.au/government/head-of-state/2024-royal-visit"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Non è una cena ma un ricevimento con rinfresco. La pagina Salmon Business dà una data diversa (23 ottobre) e ha un solo elenco; due riassunti di ricerca davano solo tre vini. La data del 21 ottobre viene dal sito del governo (visita 18-23 ottobre). Un articolo dell'NZ Herald parla di un errore nel menù stampato (Anzac 'cookies')."
+  },
+  {
+    "paese": "Canada",
+    "data": "2017-06-27",
+    "ospitante": "David Johnston (governatore generale)",
+    "ospite": "Sergio Mattarella (presidente della Repubblica italiana), visita di Stato",
+    "occasione": "Cena di Stato",
+    "luogo": "Rideau Hall, Ottawa",
+    "piatti": [],
+    "vini": [],
+    "fonti": [
+      "https://gg.ca/en/node/4569"
+    ],
+    "tipo_fonte": "ufficiale",
+    "affidabilita": "bassa",
+    "note": "Ospite italiano. La pagina ufficiale ha solo il discorso e la data. La cantina di Rideau Hall è per politica tutta canadese (Niagara e Okanagan, marchio VQA), con almeno un vino dell'Ontario e uno della British Columbia a ogni pasto: quindi i vini serviti furono canadesi, ma non nominati. Il menù va chiesto all'ufficio stampa (media@gg.ca)."
+  },
+  {
+    "paese": "Canada",
+    "data": "2016-06-28",
+    "ospitante": "David Johnston (governatore generale)",
+    "ospite": "Enrique Peña Nieto (presidente del Messico), visita di Stato",
+    "occasione": "Cena di Stato",
+    "luogo": "Rideau Hall, Ottawa",
+    "piatti": [
+      "Verdura: asparagi e rabarbaro di fine stagione con pesto di basilico, melissa e nasturzio, con formaggio biologico di latte crudo del Québec",
+      "Caribù di Rankin Inlet affumicato all'erica; astice della costa est; animelle di vitello dell'Ontario; tartelletta con ciccioli d'anatra",
+      "Formaggi di tutto il Canada",
+      "Tres leches alla fragola con churros alla menta"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.theglobeandmail.com/amp/news/politics/rideau-hall-chef-cooking-up-a-coast-to-coast-dinner-for-three-amigos-summit/article30637464/",
+      "https://www.gg.ca/en/node/4198"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Menù ricavato da un'anteprima del Globe and Mail (chef Louis Charest), il menù finale potrebbe differire. Si dice solo che c'erano vino rosso, bianco e spumante; nessuna etichetta. Due etichette trovate dal motore (Bachelder Chardonnay 2013, Colaneri Cabernet Franc 2013) riguardano la cena di Toronto a Casa Loma, non questa."
+  },
+  {
+    "paese": "Canada",
+    "data": "2017-02",
+    "ospitante": "David Johnston (governatore generale del Canada)",
+    "ospite": "Re Carlo XVI Gustavo e famiglia reale svedese (cena ricambio)",
+    "occasione": "Cena della visita di Stato in Svezia, a promozione del vino canadese",
+    "luogo": "Stoccolma (Museo Vasa)",
+    "piatti": [
+      "Sette portate preparate dallo chef di Rideau Hall Louis Charest (elenco non letto)"
+    ],
+    "vini": [
+      {"vino": "Merlot", "cantina": "Painted Rock Estate", "annata": 2013, "tipo": "rosso", "paese_vino": "Canada", "regione_vino": "Penticton (British Columbia)"}
+    ],
+    "fonti": [
+      "https://www.pressreader.com/canada/vancouver-sun/20170311/281530815824710",
+      "https://royalwatcherblog.com/2017/02/22/canadian-state-visit-to-sweden-day-2/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "bassa",
+    "note": "Evento fuori dal Canada ma organizzato dal Canada. Il Vancouver Sun (403, non aperto) dice che gli otto vini erano tutti canadesi e ne cita uno; gli altri sette sono da leggere sull'articolo. L'obiettivo era convincere il monopolio svedese Systembolaget a listare vini canadesi. Ospite non confermato con esattezza: il blog parla di ricevimento ricambio al Museo Vasa per il re e la regina; il Sun parla di cena di sette portate."
+  },
+  {
+    "paese": "Messico",
+    "data": "2023-01-09",
+    "ospitante": "Andrés Manuel López Obrador",
+    "ospite": "Joe Biden e Justin Trudeau, vertice dei tre leader del Nord America",
+    "occasione": "Cena ufficiale",
+    "luogo": "Palacio Nacional, Salón Antecomedor, Città del Messico",
+    "piatti": [
+      "Tortilla inflada de maíz criollo con queso fresco",
+      "Sopa de milpa (funghi, mais, polpette di mais, epazote)",
+      "Filetto di pesce con salsa di fiore di zucca, riso con chipilín e verdure al vapore",
+      "Bistecca di manzo con spugnole, salsa, burro di yucca e zucca creola",
+      "Tamal ripieno al cioccolato",
+      "Meringa con agrumi e crema di guaiava",
+      "Pane brioche e pane di mais"
+    ],
+    "vini": [
+      {"vino": "vino bianco messicano", "cantina": null, "annata": null, "tipo": "bianco", "paese_vino": "Messico", "regione_vino": null},
+      {"vino": "vino rosso messicano", "cantina": null, "annata": null, "tipo": "rosso", "paese_vino": "Messico", "regione_vino": null}
+    ],
+    "fonti": [
+      "https://amp.milenio.com/politica/menu-cena-palacio-amlo-biden-trudeau"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Pagina aperta. Il menù ufficiale diffuso dalla Presidenza dice 'vino bianco messicano e vino rosso messicano' senza cantina né annata. Altre bevande: acqua, acqua di matalí e mandarino con menta, caffè di Pluma Hidalgo e Oaxaca o tè."
+  },
+  {
+    "paese": "Brasile",
+    "data": "2024-03-28",
+    "ospitante": "Luiz Inácio Lula da Silva e Janja",
+    "ospite": "Emmanuel Macron, visita ufficiale",
+    "occasione": "Pranzo ufficiale ('Brasil em Sabores')",
+    "luogo": "Palácio do Itamaraty, Brasília",
+    "piatti": [
+      "Mini acarajé con capim santo e vatapá di frutti di mare",
+      "Bonbon di gamberi con chutney di mango",
+      "Coxinha di patata dolce con faraona",
+      "Gamberi laccati con pupunha, tapioca e insalate con castagne",
+      "Moqueca di uova con riso al cocco",
+      "Branzino arrosto",
+      "Roast beef alla brace",
+      "Galinhada",
+      "Ravioli di tapioca con formaggio Canastra",
+      "Mousse di cacao"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://atarde.com.br/politica/e-a-bahia-almoco-de-lula-e-macron-teve-moqueca-vatapa-e-acaraje-1264158"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Sette tipi di bevande alcoliche citate ma non nominate. Chef Morena Leite (Capim Santo), Dante e Kafe Bassi (Manga)."
+  },
+  {
+    "paese": "Brasile",
+    "data": "2024-11-20",
+    "ospitante": "Luiz Inácio Lula da Silva",
+    "ospite": "Xi Jinping (presidente della Cina), visita di Stato",
+    "occasione": "Cena di Stato",
+    "luogo": "Palácio do Itamaraty, Brasília",
+    "piatti": [
+      "Anatra laccata alla pechinese (antipasto)",
+      "Pirarucu con banana da terra",
+      "Xinxim de galinha",
+      "Lombo suíno (lonza di maiale)"
+    ],
+    "vini": [],
+    "fonti": [
+      "https://www.folhape.com.br/politica/lula-oferece-jantar-para-xi-jinping-no-itamaraty-com-pratos/373763/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Nessuna bevanda citata."
+  },
+  {
+    "paese": "Argentina",
+    "data": "2018-12-01",
+    "ospitante": "Argentina (cena bilaterale organizzata a margine del G20)",
+    "ospite": "Donald Trump e Xi Jinping",
+    "occasione": "Cena di lavoro Stati Uniti-Cina a margine del G20",
+    "luogo": "Salón Cristal, Palacio Duhau - Park Hyatt, Buenos Aires",
+    "piatti": [
+      "Insalata di verdure di stagione con maionese al basilico ed emulsione di parmigiano",
+      "Controfiletto alla griglia con cipolle rosse, ricotta di capra e datteri (e wagyu giapponese)",
+      "Crêpes al caramello e cioccolato croccante con panna fresca"
+    ],
+    "vini": [
+      {"vino": "White Stones Adriana (Chardonnay)", "cantina": "Catena Zapata", "annata": 2009, "tipo": "bianco", "paese_vino": "Argentina", "regione_vino": "Mendoza"},
+      {"vino": "Nicolás Catena Zapata", "cantina": "Catena Zapata", "annata": 2014, "tipo": "rosso", "paese_vino": "Argentina", "regione_vino": "Mendoza"}
+    ],
+    "fonti": [
+      "https://www.infobae.com/america/g20-summit-2018/2018/12/01/local-delicacies-and-upscale-wagyu-for-donald-trump-and-xi-jinping-at-a-high-stakes-dinner",
+      "https://www.thedrinksbusiness.com/2018/12/what-did-trump-and-xi-drink-at-g20-summit/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "alta",
+    "note": "Pagina Infobae aperta. Il nome 'White Stones Adriana' è come scritto dalla fonte (la vigna di Catena si chiama in realtà Adrianna).Non è una cena di Stato in senso stretto. L'articolo di Drinks Business ha dato 403, non letto."
+  },
+  {
+    "paese": "Argentina",
+    "data": "2018-11-30",
+    "ospitante": "Mauricio Macri e Juliana Awada",
+    "ospite": "Leader del G20",
+    "occasione": "Cena di gala del vertice G20",
+    "luogo": "Teatro Colón, Buenos Aires",
+    "piatti": [
+      "Roll di centolla (granchio reale) della Terra del Fuoco con avocado e croccante di mandorle",
+      "Manzo di pascolo",
+      "Agnello patagonico brasato (menù del 1 dicembre)",
+      "Choripán (antipasto del pranzo di venerdì)"
+    ],
+    "vini": [
+      {"vino": "vini di Mendoza e di varie regioni argentine (etichette non pubblicate)", "cantina": null, "annata": null, "tipo": "non_noto", "paese_vino": "Argentina", "regione_vino": "Mendoza"}
+    ],
+    "fonti": [
+      "https://infobae.com/america/g20-summit-2018/2018/11/30/gala-dinner-at-the-world-renowned-theater-teatro-colon",
+      "https://www.diariodecuyo.com.ar/noticias/el-menu-tendra-choripan-carne-y-vino-363464.html",
+      "https://www.lavozdesanjusto.com.ar/choripan-carne-y-vino-el-menu-para-los-presidentes-durante-la-cumbre-del-g20-51708"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Tre pagine aperte, nessuna con cantine o annate. Menù mescola piatti della cena e dei pranzi del vertice."
+  },
+  {
+    "paese": "Cuba",
+    "data": "2019-11-13",
+    "ospitante": "Miguel Díaz-Canel e Lis Cuesta",
+    "ospite": "Re Felipe VI e regina Letizia di Spagna, visita di Stato",
+    "occasione": "Cena di benvenuto",
+    "luogo": "Palacio de la Revolución, L'Avana",
+    "piatti": [
+      "Ropa vieja tradizionale e specialità creole di carne e pesce (elenco incompleto)"
+    ],
+    "vini": [
+      {"vino": "vini spagnoli (non nominati)", "cantina": null, "annata": null, "tipo": "non_noto", "paese_vino": "Spagna", "regione_vino": null}
+    ],
+    "fonti": [
+      "https://www.hola.com/realeza/casa_espanola/20191113153851/reyes-felipe-letizia-cena-bienvenida-cuba/"
+    ],
+    "tipo_fonte": "stampa",
+    "affidabilita": "media",
+    "note": "Pagina aperta. Vini spagnoli serviti per riguardo verso gli ospiti."
+  }
+]

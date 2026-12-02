@@ -10,3 +10,5 @@ strumenti/scatta_bozze.py
 __pycache__/
 node_modules/
 *.log
+dati/esteri/grezzi/
+*.grezzo

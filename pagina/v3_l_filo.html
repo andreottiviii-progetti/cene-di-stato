@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le cene di Stato · bozza L filo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--blu:#1730ff;--scuro:#0b1a9e;--lime:#d8ff3c;--b:#fff}
+*{box-sizing:border-box}
+html{background:var(--blu)}
+body{margin:0;background:var(--blu);color:var(--b);font:18px/1.4 "Figtree",system-ui,sans-serif;padding-bottom:70px;-webkit-text-size-adjust:100%}
+.d,h1,h2{font-family:"Anton","Arial Narrow",Impact,sans-serif;font-weight:400}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:0}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.su{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 8px}
+.su a{font-family:"Anton",sans-serif;font-size:20px;letter-spacing:.03em;text-decoration:none;text-transform:uppercase}
+.su span{font-weight:800;font-size:16px}
+/* la barra del filo */
+#filo{background:var(--lime);color:#06104f;padding:9px 16px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;min-height:54px}
+#filo .et{font-weight:800;font-size:13px;letter-spacing:.14em;grid-column:1}
+#filo b{font-family:"Anton",sans-serif;font-weight:400;font-size:24px;line-height:1.05;text-transform:uppercase;grid-column:1}
+#filo .n{font-weight:800;font-size:16px;grid-column:2;grid-row:1/3;text-align:right;line-height:1.15}
+#filo a{font-weight:800;font-size:16px}
+#filo.vuoto{grid-template-columns:1fr;font-weight:600;font-size:17px;line-height:1.25}
+/* il manifesto */
+#man{padding:16px 16px 0}
+.quando{margin:0;font-weight:800;font-size:15px;letter-spacing:.1em;text-transform:uppercase;line-height:1.5}
+#man h1{margin:6px 0 10px;font-size:clamp(58px,18.5vw,76px);line-height:.98;text-transform:uppercase;letter-spacing:.005em;overflow-wrap:break-word}
+.occ{margin:0 0 6px;font-size:19px;font-weight:600;line-height:1.3}
+#man h2{margin:26px 0 4px;font-family:"Figtree",sans-serif;font-weight:800;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+.pi{margin:0;padding:0;list-style:none}
+.pi li{padding:9px 0;border-top:2px solid rgba(255,255,255,.35);font-size:19px;line-height:1.35}
+.vino{display:grid;grid-template-columns:78px 1fr;gap:4px;padding:10px 0;border-top:2px solid rgba(255,255,255,.35)}
+.vino .an{font-family:"Anton",sans-serif;font-size:32px;line-height:1.05}
+.vino .an.sa{font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;padding-top:6px}
+.vino .nome{font-weight:800;font-size:20px;line-height:1.25}
+.vino .sotto{font-size:17px}
+a.f{color:var(--lime);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+a.f.qui{background:var(--lime);color:#06104f;text-decoration:none;padding:0 4px;margin:0 -4px}
+.fonte{margin:18px 0 0;padding-top:12px;border-top:2px solid rgba(255,255,255,.35);font-size:16px}
+.fonte span{display:block;margin-top:4px}
+/* i pannelli sotto (a destra sul computer) */
+#lato{padding:0 16px}
+.pan{margin-top:30px}
+.pan h2{margin:0 0 8px;font-size:30px;line-height:1.05;text-transform:uppercase}
+.pan p{margin:0 0 8px;font-size:16px}
+.bianco{background:#fff;color:var(--blu);margin-left:-16px;margin-right:-16px;padding:16px 16px 8px}
+.rg{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:baseline;padding:10px 0;border-top:2px solid currentColor;text-decoration:none;font-weight:600;font-size:18px;line-height:1.25;min-height:48px}
+.rg small{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-left:6px;white-space:nowrap}
+details summary{cursor:pointer;font-weight:800;padding:12px 0;border-top:2px solid #fff;color:var(--lime)}
+.rg .x{font-family:"Anton",sans-serif;font-size:24px;color:var(--lime)}
+.bianco .rg .x{color:var(--blu);font-family:inherit;font-size:15px;font-weight:800}
+.bianco .rg.qui{background:var(--blu);color:#fff;margin:0 -16px;padding-left:16px;padding-right:16px;border-top-color:var(--blu)}
+.bianco .rg.qui .x{color:var(--lime)}
+.strada{font-size:17px;line-height:1.6}
+.strada i{font-style:normal;color:var(--lime);font-weight:800}
+footer{padding:28px 16px 16px;font-size:16px;line-height:1.4}
+/* comandi */
+#giu{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1.25fr 1fr;z-index:5;border-top:4px solid var(--blu)}
+#giu a{background:#fff;color:var(--blu);text-decoration:none;text-align:center;font-weight:800;font-size:15px;line-height:1.15;padding:9px 4px;min-height:58px;display:flex;flex-direction:column;justify-content:center;border-left:4px solid var(--blu)}
+#giu a:first-child{border-left:0}
+#giu #caso{background:var(--lime);color:#06104f;font-family:"Anton",sans-serif;font-weight:400;font-size:22px;letter-spacing:.03em}
+#giu a[aria-disabled="true"]{color:#8d97e6}
+@media (min-width:1000px){
+  body{padding:0 40px 40px;max-width:1560px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:0 56px;align-items:start}
+  .su{grid-column:1;padding:22px 0 14px}
+  .su a{font-size:26px}
+  #giu{grid-column:2;grid-row:1;position:static;border:0;align-self:end;margin-bottom:10px}
+  #filo{grid-column:1/-1;padding:12px 20px}
+  #filo b{font-size:34px}
+  #filo.vuoto{font-size:19px}
+  #man{padding:28px 0 0}
+  #man h1{font-size:clamp(110px,11vw,170px);margin:8px 0 18px}
+  .quando{font-size:17px}
+  .occ{font-size:24px;max-width:34em}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  #lato{padding:0;position:sticky;top:16px}
+  .pan:first-child{margin-top:28px}
+  .bianco{margin:28px 0 0;padding:18px 20px 8px}
+  .bianco .rg.qui{margin:0 -20px;padding-left:20px;padding-right:20px}
+  footer{grid-column:1/-1;padding:40px 0 0}
+}
+</style>
+</head>
+<body>
+<header class="su"><a href="#" id="casa">Le cene di Stato</a><span id="pos"></span></header>
+<nav id="giu" aria-label="Sfoglia">
+  <a id="prima" href="#"></a><a id="caso" href="#">A CASO</a><a id="dopo" href="#"></a>
+</nav>
+<div id="filo" aria-live="polite"></div>
+<main id="man"></main>
+<aside id="lato"></aside>
+<footer id="piede"></footer>
+<script>
+const MENU=/*DATI*/;
+/*COMUNE*/
+const $=id=>document.getElementById(id), N=MENU.length;
+const TIT={bollicine:"bollicine",bianco:"vini bianchi",rosato:"rosati",rosso:"vini rossi",dolce:"vini dolci",marsala:"Marsala"};
+const GENERE={parola:"nel piatto",vino:"vino",cantina:"cantina",regione:"regione del vino",tipo:"tipo di vino",annata:"annata",anno:"anno"};
+/* i fili: tutto ciò che torna in almeno due tavole */
+const FILI={};
+function lega(k,nome,i){const f=FILI[k]=FILI[k]||{k,nome,g:k.split(":")[0],m:[]};if(!f.m.includes(i))f.m.push(i)}
+MENU.forEach((m,i)=>{
+  m.seg.forEach(s=>s.forEach(p=>{if(p[1])lega("parola:"+p[1],p[1],i)}));
+  m.vini.forEach(v=>{
+    lega("vino:"+v.vino.toLowerCase(),v.vino,i);
+    if(v.cb)lega("cantina:"+v.cb,v.cb,i);
+    if(v.certezza!=="bassa"){if(v.regione)lega("regione:"+v.regione,v.regione,i);if(v.tipo&&v.tipo!=="non_noto")lega("tipo:"+v.tipo,TIT[v.tipo],i)}
+    if(v.annata)lega("annata:"+v.annata,"annata "+v.annata,i);
+  });
+  lega("anno:"+aa(m),"tavole del "+aa(m),i);
+});
+Object.keys(FILI).forEach(k=>{if(FILI[k].m.length<2)delete FILI[k]});
+let cor=0, filo=null, strada=[];
+const indirizzo=(i,k)=>"#m="+MENU[i].data+(k?"&filo="+encodeURIComponent(k):"");
+// la tavola dopo quella corrente lungo il filo k (a giro)
+function prossima(k,passo){const l=FILI[k].m,p=l.indexOf(cor);return l[(p+(passo||1)+l.length)%l.length]}
+function L(k,testo,cls){ // collegamento a un filo, solo se il filo esiste
+  if(!FILI[k])return esc(testo);
+  return `<a class="f${k===filo?" qui":""}${cls?" "+cls:""}" href="${indirizzo(prossima(k),k)}" title="${FILI[k].m.length} tavole">${esc(testo)}</a>`;
+}
+function vinoHtml(v){
+  const sicuro=v.certezza!=="bassa",s=[];
+  s.push(v.cantina?(FILI["cantina:"+v.cb]?`<a class="f${"cantina:"+v.cb===filo?" qui":""}" href="${indirizzo(prossima("cantina:"+v.cb),"cantina:"+v.cb)}">${esc(v.cantina)}</a>`:esc(v.cantina)):"cantina non indicata");
+  const t=tipoVino(v),r=regioneVino(v);
+  if(t)s.push(sicuro?L("tipo:"+v.tipo,t):esc(t));
+  if(r)s.push(sicuro?L("regione:"+v.regione,r):esc(r));
+  return `<div class="vino">${v.annata?L("annata:"+v.annata,String(v.annata),"an").replace(/^(?!<a)(.*)$/,'<span class="an">$1</span>'):'<span class="an sa">senza annata</span>'}<div><span class="nome">${L("vino:"+v.vino.toLowerCase(),v.vino)}</span><br><span class="sotto">${s.join(" · ")}</span></div></div>`;
+}
+function disegna(){
+  const m=MENU[cor];
+  $("pos").textContent=(N-cor)+" / "+N;
+  // barra del filo
+  const fb=$("filo");
+  if(filo){const f=FILI[filo];fb.className="";fb.innerHTML=`<span class="et">STAI SEGUENDO IL FILO · ${GENERE[f.g].toUpperCase()}</span><b>${esc(f.nome)}</b><span class="n">${f.m.indexOf(cor)+1} di ${f.m.length}<br><a href="${indirizzo(cor)}">lascia ✕</a></span>`}
+  else{fb.className="vuoto";fb.innerHTML=`Tocca una parola sottolineata: ti porta a un’altra tavola dove torna lo stesso piatto, vino o cantina.`}
+  // manifesto
+  $("man").innerHTML=`<p class="quando">${giorno(m)} ${gg(m)} ${MESI[mm(m)-1]} ${L("anno:"+aa(m),String(aa(m)))}<br>${esc(m.luogo)} · ${esc(m.presidente)}${m.tipo==="quirinale"?"":" · "+TIPO_EV[m.tipo]}</p>
+<h1>${esc(m.breve)}</h1><p class="occ">${esc(m.occasione)}</p>
+<div class="cols"><section><h2>Nel piatto</h2><ul class="pi">${m.seg.map(s=>`<li>${s.map(p=>p[1]?L("parola:"+p[1],p[0]):esc(p[0])).join("")}</li>`).join("")}</ul></section>
+<section><h2>Nel bicchiere</h2>${m.vini.length?m.vini.map(vinoHtml).join(""):`<p class="pi">Vini non trovati.</p>`}</section></div>
+<p class="fonte">${fontiHtml(m)}${m.note?`<span>Nota: ${esc(m.note)}</span>`:""}</p>`;
+  // pannelli
+  let h="";
+  if(filo){const f=FILI[filo];
+    h+=`<section class="pan bianco"><h2>${f.m.length} tavole con: ${esc(f.nome)}</h2>${f.m.map(i=>`<a class="rg${i===cor?" qui":""}" href="${indirizzo(i,filo)}"><span>${esc(MENU[i].breve)}</span><span class="x">${gg(MENU[i])} ${MESI[mm(MENU[i])-1].slice(0,3)} ${aa(MENU[i])}</span></a>`).join("")}</section>`}
+  const riga=f=>`<a class="rg" href="${indirizzo(prossima(f.k),f.k)}"><span>${esc(f.nome)} <small>${GENERE[f.g]}</small></span><span class="x">+${f.m.length-1}</span></a>`;
+  const miei=Object.values(FILI).filter(f=>f.m.includes(cor)&&f.k!==filo).sort((a,b)=>a.m.length-b.m.length||a.nome.localeCompare(b.nome,"it"));
+  h+=`<section class="pan"><h2>${filo?"Altri fili da qui":"I fili di questa tavola"}</h2><p>Dal più raro al più comune. Il numero dice in quante altre tavole torna.</p>${miei.slice(0,8).map(riga).join("")||"<p>Questa tavola non ha niente in comune con le altre.</p>"}${miei.length>8?`<details><summary>Mostra gli altri ${miei.length-8} fili, più comuni</summary>${miei.slice(8).map(riga).join("")}</details>`:""}</section>`;
+  if(strada.length>1)h+=`<section class="pan"><h2>La strada fatta</h2><p class="strada">${strada.slice(-7).map((s,n)=>(n&&s.k?`<i> → ${esc(FILI[s.k].nome)} → </i>`:n?`<i> → </i>`:"")+`<a href="${indirizzo(s.i)}">${esc(MENU[s.i].breve)}</a>`).join("")}</p></section>`;
+  $("lato").innerHTML=h;
+  // comandi
+  const metti=(el,i,k,su,giu)=>{if(i===undefined||i===cor){el.setAttribute("aria-disabled","true");el.removeAttribute("href");el.innerHTML=su}else{el.removeAttribute("aria-disabled");el.href=indirizzo(i,k);el.innerHTML=su+"<span>"+giu(MENU[i])+"</span>"}};
+  const breve=x=>gg(x)+" "+MESI[mm(x)-1].slice(0,3)+" "+String(aa(x)).slice(2);
+  if(filo){const l=FILI[filo].m,p=l.indexOf(cor);metti($("prima"),l[p+1],filo,"← nel filo",breve);metti($("dopo"),l[p-1],filo,"nel filo →",breve)}
+  else{metti($("prima"),MENU[cor+1]?cor+1:undefined,null,"← prima",breve);metti($("dopo"),cor>0?cor-1:undefined,null,"dopo →",breve)}
+  document.title=m.breve+" · Le cene di Stato";
+}
+function instrada(){
+  const s=stato();let i=MENU.findIndex(m=>m.data===s.m);
+  if(i<0){i=aCaso(N);history.replaceState(null,"",indirizzo(i))}
+  const k=s.filo&&FILI[s.filo]&&FILI[s.filo].m.includes(i)?s.filo:null;
+  if(!strada.length||strada[strada.length-1].i!==i)strada.push({i,k});
+  cor=i;filo=k;disegna();window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",instrada);
+// A CASO: tira un filo a caso da questa tavola e lo segue fino a un'altra tavola
+$("caso").addEventListener("click",e=>{e.preventDefault();
+  const miei=Object.values(FILI).filter(f=>f.m.includes(cor));
+  if(!miei.length){location.hash=indirizzo(aCaso(N)).slice(1);return}
+  const f=miei[aCaso(miei.length)],altri=f.m.filter(i=>i!==cor);
+  location.hash=indirizzo(altri[aCaso(altri.length)],f.k).slice(1)});
+$("casa").addEventListener("click",e=>{e.preventDefault();strada=[];let i;do{i=aCaso(N)}while(i===cor);location.hash=indirizzo(i).slice(1)});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"&&$("prima").href)location.href=$("prima").href;if(e.key==="ArrowRight"&&$("dopo").href)location.href=$("dopo").href});
+$("piede").innerHTML=PIEDE;
+instrada();
+</script>
+</body>
+</html>

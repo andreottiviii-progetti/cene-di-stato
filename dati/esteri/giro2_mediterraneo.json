@@ -1,0 +1,382 @@
+[
+ {
+  "paese": "Grecia",
+  "data": "2026-04-24",
+  "ospitante": "Konstantinos Tasoulas (Presidente della Repubblica Ellenica)",
+  "ospite": "Emmanuel Macron (Presidente della Francia), visita ufficiale",
+  "occasione": "Cena ufficiale in onore del presidente francese",
+  "luogo": "Palazzo Presidenziale, Atene",
+  "piatti": [
+   "Vellutata di sedano rapa con porro fritto e olio al tartufo",
+   "Filetto di gambero di fiume (crayfish) con mousse di melanzane, succo di pomodoro fresco, basilico e formaggio katiki di Domokos",
+   "Orata dell'Egeo ripiena di spinaci e menta, con salsa al fiore d'arancio",
+   "Galatopita (dolce al latte) fatta a mano della Tessaglia con salsa alla vaniglia, cannella e uvetta",
+   "Frutta di stagione"
+  ],
+  "vini": [
+   {
+    "vino": "Domaine Costa Lazaridi rosé",
+    "cantina": "Costa Lazaridi",
+    "annata": 2025,
+    "tipo": "rosato",
+    "paese_vino": "Grecia",
+    "regione_vino": "Drama"
+   },
+   {
+    "vino": "Le Roi des Montagnes Assyrtiko",
+    "cantina": "Papargyriou Estate",
+    "annata": 2025,
+    "tipo": "bianco",
+    "paese_vino": "Grecia",
+    "regione_vino": "Corinzia (Peloponneso)"
+   },
+   {
+    "vino": "Vin Santo",
+    "cantina": "Santo Wines",
+    "annata": 2020,
+    "tipo": "dolce",
+    "paese_vino": "Grecia",
+    "regione_vino": "Santorini"
+   }
+  ],
+  "fonti": [
+   "https://www.iefimerida.gr/politiki/menoy-sto-deipno-gia-ton-makron"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperta] Articolo di iefimerida del 24/04/2026; data confermata da un secondo articolo (powergame/newmoney: venerdi' 24 aprile 2026, circa 120 invitati). Menu curato dallo chef della Presidenza Vasilis Bekas."
+ },
+ {
+  "paese": "Grecia",
+  "data": "2016-11-15",
+  "ospitante": "Prokopis Pavlopoulos (Presidente della Repubblica Ellenica)",
+  "ospite": "Barack Obama (Presidente degli USA), visita ufficiale",
+  "occasione": "Cena ufficiale in onore del presidente americano",
+  "luogo": "Palazzo Presidenziale, Atene",
+  "piatti": [
+   "Gamberi con riso",
+   "Sfyrida (pesce) con verdure bollite",
+   "Dessert a base di castagne"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.cnn.gr/politiki/story/54671/episkepsi-ompama-to-episimo-deipno-pros-timin-toy-amerikanoy-proedroy"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] CNN Greece. Servito vino bianco, ma senza nome, cantina o annata: per questo 'vini' e' vuoto."
+ },
+ {
+  "paese": "Grecia",
+  "data": "2018-01-29",
+  "ospitante": "Prokopis Pavlopoulos (Presidente della Repubblica Ellenica)",
+  "ospite": "Reuven Rivlin (Presidente di Israele), visita di Stato",
+  "occasione": "Cena ufficiale in onore del presidente israeliano",
+  "luogo": "Palazzo Presidenziale, Atene",
+  "piatti": [
+   "Dolmadakia (involtini di foglie di vite)",
+   "Branzino (lavraki) alla griglia",
+   "Gelato"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.in.gr/2018/01/30/greece/lamperes-oi-prwtes-kyries-sto-deipno-sto-proedriko-megaro/",
+   "https://www.in.gr/2018/01/29/greece/ta-mystika-toy-episimoy-deipnoy-pros-timin-toy-riblin/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Due articoli di in.gr (29 e 30/1/2018): la cena e' del 29/1/2018. Chef della Presidenza Stefanos Tsiampalis e Thanasis Skouras. Si dice che e' stato servito vino ma senza nomi: 'vini' vuoto."
+ },
+ {
+  "paese": "Grecia",
+  "data": "2017-12-07",
+  "ospitante": "Prokopis Pavlopoulos (Presidente della Repubblica Ellenica)",
+  "ospite": "Recep Tayyip Erdogan (Presidente della Turchia), visita ufficiale",
+  "occasione": "Cena ufficiale in onore del presidente turco",
+  "luogo": "Palazzo Presidenziale, Atene",
+  "piatti": [
+   "Gamberi con agrumi",
+   "Verdure selvatiche (horta) con sedano rapa",
+   "Filetto di sfyrida (pesce) con verdure al vapore",
+   "Frutta di stagione",
+   "Caffe'"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.tovima.gr/2017/12/07/politics/diplwmatia-kai-abrotites-sto-episimo-deipno-paylopoyloy-erntogan/",
+   "https://www.lifo.gr/node/412041"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperta] Due articoli concordi sul menu; nessuno nomina i vini."
+ },
+ {
+  "paese": "Grecia",
+  "data": "2019-11-11",
+  "ospitante": "Prokopis Pavlopoulos (Presidente della Repubblica Ellenica)",
+  "ospite": "Xi Jinping (Presidente della Cina), visita di Stato",
+  "occasione": "Cena ufficiale in onore del presidente cinese",
+  "luogo": "Palazzo Presidenziale, Atene",
+  "piatti": [
+   "Filetto di branzino con crema di ceci, olio di sesamo e salsa all'ouzo",
+   "Carre' di maiale con graviera di Naxos, finocchio e salsa al vino rosso",
+   "Pere con crema alla vaniglia e cioccolata calda",
+   "Frutta di stagione e caffe'"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.protothema.gr/politics/article/944620/deipno-sto-proedriko-gia-ton-kinezo-proedro-ta-pigadakia-to-menou-oi-laberes-emfaniseis/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Protothema. Vini non nominati. Data della cena dedotta dalla visita di Stato (11/11/2019)."
+ },
+ {
+  "paese": "Grecia",
+  "data": "2021-03-24",
+  "ospitante": "Katerina Sakellaropoulou (Presidente della Repubblica Ellenica)",
+  "ospite": "Capi di Stato e delegazioni ospiti per il Bicentenario dell'indipendenza (la fonte non elenca gli ospiti)",
+  "occasione": "Cena ufficiale per gli ospiti della celebrazione del Bicentenario",
+  "luogo": "Palazzo Presidenziale, Atene",
+  "piatti": [
+   "Biscotto all'inchiostro di seppia con crema bianca di taramas e uova di pesce",
+   "Zuppa kakavia con peskandritsa dell'Eubea e olio di Kalamata",
+   "Trito di gambero in brodo avvolto in foglia di cavolo, con zafferano di Kozani",
+   "Filetto di christopsaro (pesce San Pietro) con purea di radici invernali e pomodorini cretesi",
+   "Dolce di cioccolato bianco e mastice di Chio con pistacchi di Egina"
+  ],
+  "vini": [
+   {
+    "vino": "F by Foivos (blend Assyrtiko e Moscato)",
+    "cantina": "Foivos Papastratis",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Grecia",
+    "regione_vino": "Grecia (non precisata)"
+   },
+   {
+    "vino": "Klidi Malagouzia",
+    "cantina": "Domaine Michaelidi",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Grecia",
+    "regione_vino": "Drama"
+   },
+   {
+    "vino": "Aposperitis (rosso dolce da uva Fokiano)",
+    "cantina": "Oinopoiitiki Lipson (Lipsi Winery)",
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Grecia",
+    "regione_vino": "Lipsi (Dodecaneso)"
+   }
+  ],
+  "fonti": [
+   "https://www.athensvoice.gr/politics/707206_proedriko-megaro-menoy-toy-leyteri-lazaroy-stoys-igetes",
+   "https://www.botilia.gr/en/p/six-packs/Krasia-Epeteiakou-Deipnou-sto-Proedriko-Megaro"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Athens Voice dice: vini bianchi greci e il rosso dolce Aposperitis di Lipsi a chiusura; il negozio Botilia vende un cofanetto 'vini del pranzo festivo del Palazzo Presidenziale' con i due bianchi e l'Aposperitis. L'abbinamento fra cofanetto e questa cena e' una nostra deduzione (stesso Aposperitis); annate non indicate. Menu di quaresima a base di pesce curato dallo chef Lefteris Lazarou."
+ },
+ {
+  "paese": "Portogallo",
+  "data": "2023-04-22",
+  "ospitante": "Marcelo Rebelo de Sousa (Presidente della Repubblica Portoghese)",
+  "ospite": "Luiz Inacio Lula da Silva (Presidente del Brasile), visita di Stato",
+  "occasione": "Cena ufficiale in onore del presidente brasiliano",
+  "luogo": "Palazzo Nazionale di Ajuda, Lisbona",
+  "piatti": [
+   "Creme de tomate com ovo e rebentos de soja (crema di pomodoro con uovo e germogli di soia)",
+   "Lombo de bacalhau com puré de grão e brócolos bimi (lombo di baccala' con purea di ceci e broccoli bimi)",
+   "Mousse de chocolate, morangos macerados em Porto e molho de baunilha (mousse al cioccolato, fragole macerate nel Porto, salsa alla vaniglia)"
+  ],
+  "vini": [
+   {
+    "vino": "Azul de Ventozelho",
+    "cantina": "Quinta de Ventozelho (non indicata nell'articolo)",
+    "annata": 2021,
+    "tipo": "rosso",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   },
+   {
+    "vino": "Valado 3 Melros",
+    "cantina": "non indicata nell'articolo",
+    "annata": 2019,
+    "tipo": "altro",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   },
+   {
+    "vino": "Madeira Justino's 3 anni",
+    "cantina": "Justino's",
+    "annata": null,
+    "tipo": "liquoroso",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Madeira"
+   },
+   {
+    "vino": "Porto Noval 10 anni (tawny)",
+    "cantina": "Quinta do Noval",
+    "annata": null,
+    "tipo": "liquoroso",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   }
+  ],
+  "fonti": [
+   "https://observador.pt/especiais/o-fado-tropical-de-marcelo-pediu-a-lula-o-mesmo-ideal-e-prometeu-ajuda-para-lugar-na-mesa-dos-grandes/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Osservador, articolo del 23/04/2023: cena del sabato sera. Lula aveva chiesto solo il baccala'. Del Valado 3 Melros e dell'Azul de Ventozelho la fonte non scrive il tipo ne' la cantina: il tipo 'rosso' per Azul de Ventozelho e il nome Quinta de Ventozelho sono nostre ipotesi non verificate; il tipo di Valado 3 Melros e' ignoto. Madeira e Porto sono servizi finali (aperitivo/digestivo). Colore dei vini da verificare."
+ },
+ {
+  "paese": "Arabia Saudita",
+  "data": "2017-05-20",
+  "ospitante": "Re Salman bin Abdulaziz Al Saud (Re dell'Arabia Saudita)",
+  "ospite": "Donald Trump (Presidente degli USA), visita ufficiale",
+  "occasione": "Pranzo ufficiale offerto dal re al presidente americano durante la visita a Riad",
+  "luogo": "Palazzo Al-Yamamah, Riad",
+  "piatti": [
+   "Antipasti: caponata siciliana con burrata e olio al basilico; caviale con crema profumata al limone",
+   "Risotto al parmigiano con foie gras",
+   "Costolette d'agnello con purea di pomodori secchi e contorni",
+   "Piatti sauditi serviti con il pasto: kabsa (riso e pollo) e sayadia con najil (piatto di riso della costa occidentale)",
+   "Dessert: gelato ai datteri e succo di datteri"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.arabnews.com/node/1102341",
+   "https://www.thenationalnews.com/news/us/2025/05/12/trump-gulf-saudi-arabia-food/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "alta",
+  "note": "[aperta] Arab News (aperta) e The National (aperta) concordano sui piatti principali. Era un pranzo, non una cena. In Arabia Saudita l'alcol e' vietato: l'unica bevanda citata e' il succo di datteri (piu' caffe' arabo all'arrivo). Per Trump fu preparata anche una bistecca con ketchup (The National)."
+ },
+ {
+  "paese": "Arabia Saudita",
+  "data": "2025-05-13",
+  "ospitante": "Mohammed bin Salman (Principe ereditario e Primo ministro dell'Arabia Saudita)",
+  "ospite": "Donald Trump (Presidente degli USA), visita ufficiale",
+  "occasione": "Pranzo di benvenuto con delegazioni e imprenditori durante la visita a Riad",
+  "luogo": "Palazzo Al-Yamamah, Riad",
+  "piatti": [
+   "Antipasto: manzo al miso con verdure fermentate e briciole di pancetta",
+   "Piatto principale: bistecca di black Angus alla griglia con patate 'silky' e insalata di erbe fresche",
+   "Dessert: parfait all'olio extravergine d'oliva con insalata di fragole dolce-acida"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.arabnews.com/node/2600570/lifestyle"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Arab News. L'articolo non nomina l'ospitante (lo deduciamo: accoglienza guidata dal principe ereditario); la data 13/05/2025 e' dedotta dalla visita. Era un pranzo. Nessuna bevanda citata: in Arabia Saudita l'alcol e' vietato, quindi 'vini' vuoto."
+ },
+ {
+  "paese": "Egitto",
+  "data": "2025-04-07",
+  "ospitante": "Abdel Fattah al-Sisi (Presidente dell'Egitto)",
+  "ospite": "Emmanuel Macron (Presidente della Francia), visita ufficiale",
+  "occasione": "Cena nel quartiere storico di Khan el-Khalili durante la visita di Macron (non banchetto formale di Palazzo)",
+  "luogo": "Ristorante Naguib Mahfouz, Khan el-Khalili, Il Cairo",
+  "piatti": [
+   "Insalate egiziane",
+   "Baba ghanoush",
+   "Tahina egiziana",
+   "Melanzane e peperoni sott'aceto",
+   "Grigliate: shish tawook (pollo), tarb e kebab",
+   "Tè alla menta servito in teiere di rame"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.egypttelegraph.com/article/134422/%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%88%D8%A7%D8%B3%D9%88%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%B1%D8%A8-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D8%BA%D9%88%D8%B5-%D9%81%D9%8A"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Egypt Telegraph (8/4/2025), che cita il direttore dell'azienda che ha organizzato il ricevimento. L'articolo non dice chi ha invitato: che l'ospitante sia Sisi e' nostra deduzione. Non e' un banchetto di Stato formale ma una cena simbolica; nessun alcol citato, solo tè."
+ },
+ {
+  "paese": "Israele",
+  "data": "2022-11-28",
+  "ospitante": "Isaac Herzog (Presidente di Israele)",
+  "ospite": "Egils Levits (Presidente della Lettonia), visita di Stato",
+  "occasione": "Cena di Stato in onore del presidente lettone",
+  "luogo": "Residenza del Presidente (Beit HaNassi), Gerusalemme",
+  "piatti": [
+   "Panino a lievito madre e pretzel di Gerusalemme con pomodoro grattugiato e tapenade di olive al timo",
+   "Zuppa di zucca arrostita",
+   "Osso buco di vitello (opzione vegetariana)",
+   "Panna cotta al latte di mandorla con scaglie di cioccolato speziato"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://jpost.com/opinion/article-724059"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Jerusalem Post, rubrica Grapevine del 30/11/2022: la cena era di lunedi' (data dedotta: 28/11/2022). Chef Haim Sabag (Maasia Catering). L'articolo non nomina alcun vino: la cena era cucinata in una cucina temporanea nel patio. Cucina probabilmente kasher."
+ },
+ {
+  "paese": "Israele",
+  "data": "2023-05-09",
+  "ospitante": "Isaac Herzog (Presidente di Israele)",
+  "ospite": "William Ruto (Presidente del Kenya), visita di Stato",
+  "occasione": "Cena di Stato in onore del presidente keniota",
+  "luogo": "Residenza del Presidente (Beit HaNassi), Gerusalemme",
+  "piatti": [
+   "Piatto principale: branzino scottato (di solito il menu prevede medaglioni di manzo; qui nessuna carne)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.jpost.com/opinion/article-742776",
+   "https://www.kenyans.co.ke/news/89270-protocol-changes-ruto-rachel-went-through-jerusalem-high-profile-dinner"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Jerusalem Post (aperta); la pagina di Kenyans.co.ke non e' stata aperta. Data dedotta dall'articolo del 13/05/2023 ('martedi' di questa settimana'). Solo il piatto principale e' noto; nessun vino nominato."
+ },
+ {
+  "paese": "Israele",
+  "data": "2023-08",
+  "ospitante": "Isaac Herzog (Presidente di Israele)",
+  "ospite": "Hakainde Hichilema (Presidente dello Zambia), visita di Stato",
+  "occasione": "Cena di Stato in onore del presidente dello Zambia",
+  "luogo": "Residenza del Presidente (Beit HaNassi), Gerusalemme",
+  "piatti": [
+   "Tortellini ai funghi in crema di mais e brodo di miso",
+   "Ossobuco di agnello con crema di mais, pistacchi e agrumi (opzione vegetariana: torta di foglie di vite con riso, erbe e verdure, ratatouille, pomodorini e tahina)",
+   "Tartufo cremoso al cioccolato"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.jpost.com/israel-news/article-753607"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Jerusalem Post, articolo del 4/8/2023; giorno esatto non indicato. Catering Mattiya. Nessun vino nominato. Una rubrica del giornale scrive che col presidente Herzog il menu cambia ogni volta."
+ },
+ {
+  "paese": "Emirati Arabi Uniti",
+  "data": "2023-07-15",
+  "ospitante": "Mohamed bin Zayed Al Nahyan (Presidente degli Emirati Arabi Uniti)",
+  "ospite": "Narendra Modi (Primo ministro dell'India), visita ufficiale",
+  "occasione": "Banchetto ufficiale in onore del premier indiano, interamente vegetariano",
+  "luogo": "Palazzo presidenziale Qasr Al Watan, Abu Dhabi",
+  "piatti": [
+   "Antipasto: insalata di harees (grano) e datteri con verdure locali biologiche",
+   "Secondo: verdure grigliate con salsa masala",
+   "Principale: lenticchie nere e harees con cavolfiore e carote al tandoori",
+   "Dessert: frutta di stagione"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.slurrp.com/amp/article/uae-president-honours-pm-modis-visit-with-full-vegetarian-banquet-meal-details-inside-1689426332562"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Slurrp (articolo del 15/7/2023; la data esatta del banchetto e' dedotta dalla visita). Menu senza latticini e uova per rispetto dell'ospite. Bevande non citate; negli Emirati i banchetti ufficiali di norma non servono alcol, ma la fonte non lo dice."
+ }
+]
