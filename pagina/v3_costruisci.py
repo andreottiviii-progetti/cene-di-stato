@@ -195,7 +195,7 @@ INGREDIENTI = [
 ]
 INGREDIENTI = [(k, re.compile(r, re.I)) for k, r in INGREDIENTI]
 FRANCESE = re.compile(r"cr[èe]me\b|\bsauce|\bà la\b|\bau\b|\baux\b|en cro[uû]te|mousse|souffl[ée]|consomm[ée]|velout[ée]|parfait|terrine|\bpommes\b|gratin|fromage|\bbombe\b|glac[ée]e?\b|b[ée]arnaise|bordelaise|hollandaise|julienne|pur[ée]e|roulade|quenelle|timbale|vol-au-vent|petits? fours?|florentine|amandine|meuni[èe]re|duchesse|saut[ée]e?s?\b|flamb[ée]|chantilly|bisque|mignon|m[ée]daillon|noisette|galantine|ballotine|confit|coulis|\bjus\b|beurre|bouqueti[èe]re|jardini[èe]re|croustade|feuillet[ée]|mille-?feuille|bavarois|charlotte|\btuile|sabayon|br[ûu]l[ée]e|\btarte\b|tartelette|vichyssoise|supr[êe]me|gel[ée]e|mac[ée]doine|printani[èe]re|parisienne|lyonnaise|ni[çc]oise|proven[çc]ale|financi[èe]re|royale|aspic|canap[ée]|p[âa]t[ée]\b|profiterole|[ée]clair|cr[êe]pe|pralin[ée]|ganache|dauphin|p[ée]rigueux|v[ée]ronique|bouillon|tournedos|chateaubriand|carr[ée] d|[ée]minc[ée]|fricass[ée]e|rago[ûu]t|blanquette|entrec[ôo]te|archiduchesse|\bflan\b|entremets|fine champagne|en gel|bavaresi", re.I)
-ITALIANI = re.compile(r"risott|raviol|tortell|gnocchi|lasagn|agnolott|cannellon|spaghett|fettuccin|linguin|tiramis|panna ?cotta|parmigian|parmesan|mozzarella|burrata|prosciutto|carpaccio|polenta|\bpesto|mascarpone|ricotta|semifredd|zabaione|zabaglione|minestrone|osso ?buco|saltimbocca|bruschett|focaccia|cannol[oi]|amarett|balsamic|pecorino|gorgonzola|cassata|piccata|pancetta|bresaola|mortadella|arancin|caponata|panettone|vitello tonnato|bolognese|milanese|\bpizza|crostini|biscotti\b|limoncello|crostata|carnaroli|reggiano", re.I)
+ITALIANI = re.compile(r"risott|raviol|tortell|gnocchi|lasagn|agnolott|cannellon|spaghett|fettuccin|linguin|tiramis|panna ?cotta|parmigian|parmesan|mozzarella|burrata|prosciutto|carpaccio|polenta|\bpesto|mascarpone|ricotta|semifredd|zabaione|zabaglione|minestrone|osso ?buco|saltimbocca|bruschett|focaccia|cannol[oi]|amarett|balsamic|pecorino|gorgonzola|cassata|piccata|bresaola|mortadella|arancin|caponata|panettone|vitello tonnato|bolognese|milanese|\bpizza|limoncello|crostata|carnaroli|reggiano", re.I)
 TRA_PARENTESI = re.compile(r"\([^)]*\)")
 # paesi dove i piatti sono trascritti nella lingua del menù (non tradotti in italiano da chi ha raccolto i dati):
 # solo per questi ha senso contare le parole di cucina francese
@@ -205,7 +205,14 @@ BREVI_ESTERI = [  # (come comincia l'ospite, etichetta corta): casi che la regol
 ]
 
 
+BREVI_PER_ID = {  # etichette corte scritte a mano per le schede in evidenza. DA FAR APPROVARE
+    'iran-1971-10-14': 'Persepoli: i 2500 anni della monarchia',
+}
+
+
 def breve_estero(m):
+    if m.get('id') in BREVI_PER_ID:
+        return BREVI_PER_ID[m['id']]
     o = m.get('ospite')
     if not o:
         n = re.search(r"esempio n\. (\d+)", m.get('occasione') or '')
@@ -216,7 +223,7 @@ def breve_estero(m):
         if o.startswith(inizio):
             return corta
     s = TRA_PARENTESI.sub('', o)
-    s = ' '.join(re.split(r"[,:]", s)[0].split())
+    s = ' '.join(re.split(r"[,:;]| - ", s)[0].split())
     return re.sub(r'^Presidente (?=[A-Z])', '', s)
 
 
@@ -263,9 +270,105 @@ def snellisci(x):
     return x
 
 
+# --- testi pubblici: sul sito non devono comparire appunti di lavoro ---
+# Le note dei dati sono appunti di chi ha fatto la ricerca (fonti aperte o no, pagine bloccate, deduzioni).
+# nota_pubblica() tiene solo le frasi che parlano della cena (chef, ospiti, bevande, musica...) e butta tutte
+# quelle che parlano di fonti, ricerca o dubbi; se non resta niente la scheda non ha nota (resta, quando serve,
+# il segno "da confermare"). campo_pubblico() toglie gli stessi appunti dagli altri testi (ospite, piatti, vini).
+# controlla_testi() conta le parole vietate in tutto ciò che la pagina mostra: deve dare zero.
+PROCESSO = re.compile(
+    r"\b(ho|abbiamo|\w+iamo|metto|segnalo|includo|tengo|ritengo)\b|font[ei]\b|articol|pagin|\bsit[oi]\b|testat|giornal|quotidian|\bstampa|riassunt|"
+    r"motor[ei]|ricerc|trovat|\blett[oaie]\b|verific|conferm|smentit|dedott|dedurr|deduz|trascri|\bocr\b|\blink\b|\burl\b|archivi|estratt|citat|"
+    r"\bcita\b|citano|riport|\bsecondo\b|comunicat|cartoncin|\bpdf\b|document|wikipedia|menustory|\bvoce\b|\bvoci\b|\bnota\b|\bfile\b|agenz|"
+    r"\bdat[oi]\b|ipotes|probabil|\bforse\b|potrebbe|non chiar|incert|da aprire|bloccat|\b40\d\b|\b429\b|scheda|catalog|collezion|\basta\b|\bfoto|"
+    r"immagin|\bweb\b|online|\bblog|\bpost\b|social|video|youtube|twitter|facebook|instagram|\.com\b|\.it\b|\.org\b|\.uk\b|\.de\b|\.fr\b|\.nl\b|"
+    r"\.dk\b|non indicat|non specificat|non nominat|non scritt|non dice|non d[aà]\b|manca|mancano|da confermare|attendibil|affidabil|ufficial|"
+    r"\bcopia\b|illeggibil|grafia|refuso|tradott|traduzion|dicitura|elenc|\bidem\b|\bvedi\b|\bcfr\b|\bn\.\s?\d|\bp\.\s?\d|aperta|aperto|sintesi|"
+    r"agente|\bgiro\b|record|dataset|\bfoi\b|stesso limite|stessi limiti|come sopra|inclus|utile|interessa|da cercare|da escludere|"
+    r"lacuna|campione|titolo|\btesto\b|coerent|concord|coincid|contrast|compaiono|pertinent|esempio|\bcaso\b|da trovare|restano da|resi noti|"
+    r"non not[oi]|sconosciut|non risulta|non precisat|cronista|pool report|pubblic|riprodott|scriv|\bdice\b|\bdicono\b|parla|nomina|ricorda|ricevut|"
+    r"\d{1,2}/\d{1,2}/\d{2,4}|\+|=|&|\bvs\b|→|['\"«»]|^\d|viene da|dei piatti dal|herald|allegat|data il men", re.I)
+EVENTO = re.compile(r"chef|cuoc|cucin|invitat|ospit|brindisi|musica|concert|orchestra|cantant|cantarono|intratteniment|a tema|servit|portat|tavol|"
+                    r"vin[oi]\b|piatt|dolce|dessert|cena|pranzo|banchetto|ricevimento|bicchier|bottigli|analcolic|succ[oh]|\bt[eè]\b|birra|"
+                    r"sak[eé]|ingredient|vegetarian|maiale|alcol|ballo|violin|fiori|tulipan", re.I)
+PREFISSI_BUONI = re.compile(r"^(Intrattenimento|Chef|Bevande|Altre bevande|Dopo la cena|Musica)\b", re.I)
+ENFASI = re.compile(r"\b(NON|SOLO|UNICA|UNICO|TUTTI|TUTTE|MAI|SENZA|ANCHE|MOLTO)\b")
+VIETATE = re.compile(r"\bho\b|\b40[34]\b|\b429\b|\bpagin[ae]\b|riassunt|\bmotor[ei]\b|\bagent[ei]\b|\bfile\b|\bsintesi\b|\bapert[ae]\b|\briapert|\[(?:aperta|sintesi)\]")
+
+
+def nota_pubblica(nota):
+    """Dalla nota di lavoro tiene al massimo due frasi che parlano della cena, in forma neutra; altrimenti None."""
+    if not nota:
+        return None
+    t = re.sub(r"\[(aperta|sintesi)\]\s*", '', nota)
+    t = re.sub(r"^(CENA PER OSPITI ITALIANI|CASO [A-Z ]+)[.:]?\s*", '', t)
+    t = ENFASI.sub(lambda x: x.group(0).lower(), t)
+    buone = []
+    for f in re.split(r"(?<=[.!?])\s+|;\s+", t):
+        f = f.strip()
+        if len(f) < 25 or len(f) > 200 or PROCESSO.search(f) or VIETATE.search(f) or not EVENTO.search(f) or re.search(r"[A-Z]{4,}", f):
+            continue
+        if ':' in f and not PREFISSI_BUONI.search(f):
+            continue
+        if f.count('(') != f.count(')'):
+            continue
+        f = f[0].upper() + f[1:]
+        buone.append(f if f[-1] in '.!?' else f + '.')
+        if len(buone) == 2:
+            break
+    return ' '.join(buone) or None
+
+
+SOSTITUZIONI = [(r"\bsulla pagina\b", 'sul menù'), (r"\bdella pagina\b", 'del menù'), (r"\bdalla pagina\b", 'dal menù'), (r"\bnella pagina\b", 'nel menù'),
+                (r"\bLa pagina\b", 'Il menù'), (r"\bla pagina\b", 'il menù')]
+
+
+def campo_pubblico(t, vuoto_se_resta=False):
+    """Ripulisce un testo breve (ospite, piatto, vino, nota del vino): 'la pagina' diventa 'il menù', le parentesi
+    con appunti di lavoro spariscono. Se resta una parola vietata: None (vuoto_se_resta) oppure il testo senza quella frase."""
+    if not t:
+        return t
+    for a, b in SOSTITUZIONI:
+        t = re.sub(a, b, t)
+    t = re.sub(r"\s*\(([^()]*)\)", lambda x: '' if (VIETATE.search(x.group(1)) or re.search(r"non lett|non letto|troncat|riassunt|ricerca", x.group(1))) else x.group(0), t)
+    if VIETATE.search(t):
+        if vuoto_se_resta:
+            return None
+        t = '; '.join(f for f in re.split(r";\s+", t) if not VIETATE.search(f))
+    return t.strip() or None
+
+
+def testi_visibili(m):
+    """Tutti i testi di una scheda che la pagina mostra."""
+    for k in ('breve', 'ospite', 'ospitante', 'occasione', 'luogo', 'note', 'cat', 'op'):
+        if m.get(k):
+            yield k, m[k]
+    for x in m['piatti']:
+        yield 'piatto', x
+    for v in m['vini']:
+        for k in ('vino', 'cantina', 'regione_vino', 'nota'):
+            if v.get(k):
+                yield 'vino.' + k, v[k]
+
+
+def controlla_testi(tutte, altri_testi=()):
+    trovate = collections.Counter()
+    for m in tutte:
+        for campo, t in testi_visibili(m):
+            for x in VIETATE.finditer(t):
+                trovate[x.group(0).lower()] += 1
+                print('  PAROLA VIETATA in %s (%s): %s' % (m['id'], campo, t[:120]))
+    for t in altri_testi:
+        for x in VIETATE.finditer(t):
+            trovate[x.group(0).lower()] += 1
+            print('  PAROLA VIETATA nei riassunti: %s' % t[:120])
+    print('controllo dei testi pubblici: %d parole vietate in %d schede%s' % (sum(trovate.values()), len(tutte), (' ' + str(dict(trovate))) if trovate else ''))
+    return sum(trovate.values())
+
+
 def carica_mondo():
     tutte = []
-    for m in carica():   # Italia
+    for m in carica():   # Italia, dal Diario storico e dalla stampa
         tutte.append({
             'id': 'italia-' + m['data'], 'paese': 'Italia', 'data': m['data'], 'breve': m['breve'],
             'ospitante': 'Presidente ' + m['presidente'], 'pres': m['presidente'], 'ev': m['tipo'],
@@ -274,34 +377,256 @@ def carica_mondo():
                       'paese_vino': 'Italia' if v['regione'] else None, 'regione_vino': v['regione'],
                       'incerto': v['certezza'] == 'bassa'} for v in m['vini']],
             'fonti': m['fonti'], 'tipo_fonte': 'diario' if m['origine'] == 'diario' else 'stampa',
-            'affidabilita': m.get('affidabilita'), 'note': m.get('note'),
+            'affidabilita': m.get('affidabilita'), 'note': nota_pubblica(m.get('note')),
             'da_confermare': m.get('affidabilita') == 'bassa',
         })
     esteri = json.load(open(os.path.join(BASE, 'dati', 'esteri_tutti.json'), encoding='utf-8'))
-    scartate = 0
+    scartate = doppie = 0
+    italia_estere = []
     for m in esteri:
+        if m.get('doppia'):
+            doppie += 1        # stessa cena di un'altra voce: resta in esteri_tutti.json, non entra nella pagina
+            continue
         if m['vuota'] and not m['ospite_italiano']:
             scartate += 1      # né piatti né vini: restano in esteri_tutti.json, non entrano nella pagina
             continue
-        note = re.sub(r"\[(aperta|sintesi)\]\s*", '', m.get('note') or '')
-        note = re.sub(r"^CENA PER OSPITI ITALIANI\.?\s*", '', note).strip()
+        note = nota_pubblica(m.get('note'))
+        for k in ('ospite', 'ospitante', 'occasione', 'luogo'):
+            m[k] = campo_pubblico(m.get(k))
+        m['piatti'] = [x for x in (campo_pubblico(x) for x in m['piatti']) if x]
         for v in m['vini']:
-            v['cb'] = v['cantina']
-        tutte.append({
+            v['vino'] = campo_pubblico(v['vino']) or 'Vino non indicato'
+            v['cantina'] = campo_pubblico(v.get('cantina'), True)
+            if v['cantina'] and v['cantina'].lower().startswith('non indicat'):
+                v['cantina'] = None
+            v['regione_vino'] = campo_pubblico(v.get('regione_vino'), True)
+            v['nota'] = campo_pubblico(v.get('nota'), True)
+            v['cb'] = TRA_PARENTESI.sub('', v['cantina']).strip() if v.get('cantina') else None
+        x = {
             'id': m['id'], 'paese': m['paese'], 'data': m['data'], 'breve': breve_estero(m),
             'ospitante': m['ospitante'], 'ospite': m['ospite'], 'op': paese_ospite(m),
             'cat': (m.get('categoria') or '').replace('_', ' ').replace('stato', 'Stato'),
             'occasione': m['occasione'], 'luogo': m['luogo'], 'piatti': m['piatti'], 'vini': m['vini'],
             'fonti': m['fonti'], 'tipo_fonte': m['tipo_fonte'], 'affidabilita': m['affidabilita'], 'note': note,
-            'da_confermare': m['da_confermare'], 'sintesi': 'sintesi' in m['sigle'],
-            'oi': m['ospite_italiano'], 'vuota': m['vuota'], 'sp': speciale(m),
-        })
+            'da_confermare': m['da_confermare'], 'sintesi': 'sintesi' in m['sigle'] and m['da_confermare'],
+            'oi': m['ospite_italiano'], 'vi': m['vino_italiano'], 'vuota': m['vuota'], 'sp': speciale(m), 'org': m.get('organismo'),
+            'ver': m.get('verifica'),
+        }
+        if m['paese'] == 'Italia':   # menù del Quirinale trovato nelle fonti estere (es. Saragat per Nixon, 1969)
+            x.update({'pres': re.sub(r"\s*\(.*", '', m['ospitante'] or '').split()[-1], 'ev': 'quirinale', 'op': None, 'oi': False, 'vi': False})
+            italia_estere.append(x)
+        else:
+            tutte.append(x)
+    # i menù italiani stanno tutti insieme, dal più recente, prima degli altri paesi
+    n_it = sum(1 for m in tutte if m['paese'] == 'Italia')
+    italiane = sorted(tutte[:n_it] + italia_estere, key=lambda m: m['data'], reverse=True)
+    tutte = italiane + tutte[n_it:]
     for m in tutte:
         leggi_piatti(m)
     print('schede segnate e fuori dai confronti:', ', '.join('%s (%s)' % (m['id'], m['sp']) for m in tutte if m.get('sp')))
-    print('schedario mondo: %d schede (%d Italia, %d estero); %d voci estere vuote lasciate fuori' % (
-        len(tutte), sum(1 for m in tutte if m['paese'] == 'Italia'), sum(1 for m in tutte if m['paese'] != 'Italia'), scartate))
+    print('schedario mondo: %d schede (%d Italia, %d estero); lasciate fuori %d voci estere vuote e %d doppie' % (
+        len(tutte), len(italiane), len(tutte) - len(italiane), scartate, doppie))
     return tutte
+
+
+# --- i riassunti della home: tutto calcolato dai dati, niente scritto a mano tranne le frasi-modello ---
+NON_VINO = ('altro', 'liquore', 'distillato')      # bevande che non contano come vino nei conti
+VITIGNI_ITALIANI = re.compile(r"arneis|nebbiolo|moscato|vermentino|sangiovese|barbera|dolcetto|pinot grigio|fiano|primitivo|trebbiano", re.I)
+MESI_IT = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre']
+
+
+def anno_di(m):
+    return int(m['data'][:4]) if m.get('data') else None
+
+
+def data_lunga(m):
+    p = m['data'].split('-')
+    return ('%d %s %s' % (int(p[2]), MESI_IT[int(p[1]) - 1], p[0])) if len(p) == 3 else (MESI_IT[int(p[1]) - 1] + ' ' + p[0] if len(p) == 2 else p[0])
+
+
+def vini_veri(m):
+    return [v for v in m['vini'] if v.get('tipo') not in NON_VINO]
+
+
+def zona(v):
+    r = TRA_PARENTESI.sub('', v.get('regione_vino') or '').strip()
+    return r or None
+
+
+def per_tavole(lista, chiavi):
+    """Conta in quante tavole compare ogni chiave (una volta per tavola)."""
+    c = collections.Counter()
+    for m in lista:
+        c.update(set(k for k in chiavi(m) if k))
+    return c
+
+
+def primi(c, n):
+    return [[k, v] for k, v in sorted(c.items(), key=lambda x: (-x[1], x[0]))[:n]]
+
+
+def senza_accenti(t):
+    import unicodedata
+    return ''.join(ch for ch in unicodedata.normalize('NFD', t.lower()) if unicodedata.category(ch) != 'Mn')
+
+
+def cantine_per_tavole(lista):
+    """Come per_tavole, ma 'Moët & Chandon' e 'Moet & Chandon' contano insieme (vale la grafia più usata)."""
+    grafie = collections.Counter(v['cb'] for m in lista for v in vini_veri(m) if v.get('cb') and not v['cb'].lower().startswith('non indicat'))
+    migliore = {}
+    for g, n in grafie.most_common():
+        migliore.setdefault(senza_accenti(g), g)
+    c = collections.Counter()
+    for m in lista:
+        c.update(set(migliore[senza_accenti(v['cb'])] for v in vini_veri(m) if v.get('cb') and senza_accenti(v['cb']) in migliore))
+    return c
+
+
+def marsala(italiane):
+    """Il Marsala De Bartoli del 1987 al Quirinale: quante volte e in quanto tempo."""
+    l = sorted([m for m in italiane if any((v.get('cb') or '').startswith('De Bartoli') and v.get('annata') == 1987 for v in m['vini'])], key=lambda m: m['data'])
+    if len(l) < 2:
+        return None
+    import datetime
+    g = (datetime.date.fromisoformat(l[-1]['data']) - datetime.date.fromisoformat(l[0]['data'])).days
+    return {'n': len(l), 'mesi': max(1, round(g / 30.44)), 'prima': l[0], 'ultima': l[-1], 'lista': l}
+
+
+def curiosita(p, lista, conta, r):
+    """Una riga per paese, scelta tra fatti calcolati: il primo che vale."""
+    if p == 'Italia':
+        x = marsala(lista)
+        if x:
+            return 'Lo stesso Marsala De Bartoli 1987 torna %d volte in %d mesi.' % (x['n'], x['mesi'])
+    for m in conta:
+        if m.get('vi'):
+            v = next(v for v in m['vini'] if v.get('paese_vino') == 'Italia')
+            return 'Un vino italiano in tavola: %s%s (%s).' % (v['vino'], (', ' + v['cantina']) if v.get('cantina') and v['cantina'] not in v['vino'] else '', anno_di(m) or 's.d.')
+    oi = [m for m in lista if m.get('oi')]
+    if len(oi) >= 2:
+        anni = sorted(anno_di(m) for m in oi if anno_di(m))
+        return '%d cene per ospiti italiani, dal %d al %d.' % (len(oi), anni[0], anni[-1])
+    if len(oi) == 1:
+        return 'Una cena per un ospite italiano: %s (%s).' % (oi[0]['breve'], anno_di(oi[0]) or 's.d.')
+    vecchi = sorted([(anno_di(m) - v['annata'], v, m) for m in conta if anno_di(m) for v in vini_veri(m) if v.get('annata')], key=lambda x: -x[0])
+    if vecchi and vecchi[0][0] >= 40:
+        g, v, m = vecchi[0]
+        return 'Il vino più vecchio in tavola: %s %d, servito nel %d.' % (v['vino'], v['annata'], anno_di(m))
+    if not r['org'] and r['noti'] >= 5 and r['casa'] == 0:
+        fuori = collections.Counter(v['paese_vino'] for m in conta for v in vini_veri(m) if v.get('paese_vino'))
+        q, k = fuori.most_common(1)[0]
+        return 'Nessun vino di casa. Il primo paese d’origine è: %s (%d vini su %d).' % (q, k, r['noti'])
+    if not r['org'] and r['noti'] >= 4 and r['casa'] == r['noti']:
+        return 'Solo vini di casa: %d su %d.' % (r['casa'], r['noti'])
+    for m in ([] if r['org'] else conta):
+        if m.get('pit'):
+            piatto = TRA_PARENTESI.sub('', m['piatti'][m['pit'][0]]).strip()
+            return 'Un sapore italiano: «%s» (%s).' % (piatto if len(piatto) <= 60 else piatto[:57] + '…', anno_di(m) or 's.d.')
+    if len(conta) >= 2 and not any(vini_veri(m) for m in conta):
+        return 'Nei %d menù trovati non c’è vino in tavola.' % len(conta)
+    if r['bere'] and r['bere'][0][1] >= 3:
+        return 'La cantina più servita: %s (%d tavole).' % (r['bere'][0][0], r['bere'][0][1])
+    if vecchi and vecchi[0][0] >= 15:
+        g, v, m = vecchi[0]
+        return 'Il vino più vecchio in tavola: %s %d, servito nel %d.' % (v['vino'], v['annata'], anno_di(m))
+    datate = sorted([m for m in lista if anno_di(m) and not m['breve'].startswith('Non indicat')], key=lambda m: m['data'])
+    if datate and len(lista) == 1:
+        return 'L’unico menù trovato: %s (%d).' % (datate[0]['breve'], anno_di(datate[0]))
+    if datate:
+        return 'Il più vecchio: %s (%d).' % (datate[0]['breve'], anno_di(datate[0]))
+    return ''
+
+
+def riassunto_paese(p, lista):
+    conta = [m for m in lista if not m.get('sp')]
+    anni = sorted(anno_di(m) for m in lista if anno_di(m))
+    noti = [v for m in conta for v in vini_veri(m) if v.get('paese_vino')]
+    r = {'p': p, 'n': len(lista), 'anni': ('%d' % anni[0] if anni and anni[0] == anni[-1] else '%d–%d' % (anni[0], anni[-1])) if anni else '',
+         'org': bool(lista[0].get('org')), 'noti': len(noti), 'casa': sum(1 for v in noti if v['paese_vino'] == p),
+         'ing': primi(per_tavole(conta, lambda m: m['ing']), 3),
+         'bere': primi(cantine_per_tavole(conta), 3)}
+    if not r['bere']:
+        r['bere'] = primi(per_tavole(conta, lambda m: [zona(v) for v in vini_veri(m)]), 3)
+    r['cur'] = curiosita(p, lista, conta, r)
+    return r
+
+
+def scoperte(tutte):
+    """Le storie in evidenza: ognuna esce solo se i dati la confermano, con i numeri contati qui."""
+    out = []
+    per = collections.defaultdict(list)
+    for m in tutte:
+        per[m['paese']].append(m)
+    cautela = lambda m: '' if m.get('affidabilita') in ('alta', None) else ' Fonte di affidabilità %s.' % m['affidabilita']
+    # 1. il Marsala del 1987
+    x = marsala(per['Italia'])
+    if x:
+        apri = next((m for m in x['lista'] if 'Obama' in m['breve']), x['ultima'])
+        out.append({'t': 'Lo stesso Marsala, %d volte' % x['n'], 'id': apri['id'],
+                    'x': 'Tra %s e %s il Quirinale serve %d volte lo stesso vino da dessert: il Marsala Superiore Riserva 1987 di De Bartoli.%s' % (
+                        data_lunga(x['prima'])[data_lunga(x['prima']).index(' ') + 1:], data_lunga(x['ultima'])[data_lunga(x['ultima']).index(' ') + 1:], x['n'],
+                        ' Anche a %s.' % apri['breve'] if 'Obama' in apri['breve'] else '')})
+    # 2. Persepoli 1971
+    m = next((m for m in per.get('Iran', []) if any('Lafite' in v['vino'] and v.get('annata') == 1945 for v in m['vini'])), None)
+    if m:
+        con = sorted([v for v in vini_veri(m) if v.get('annata')], key=lambda v: v['annata'])[:4]
+        out.append({'t': 'Persepoli %d: Lafite 1945' % anno_di(m), 'id': m['id'],
+                    'x': '%s, %s. In tavola: %s.%s' % (data_lunga(m).capitalize(), (m['occasione'] or '').rstrip('.'), ', '.join('%s %d' % (TRA_PARENTESI.sub('', v['vino']).strip().split(',')[0], v['annata']) for v in con), cautela(m))})
+    # numeri sui vini italiani fuori dall'Italia (paesi veri, non vertici)
+    estere = [m for m in tutte if m['paese'] != 'Italia' and not m.get('org') and not m.get('sp')]
+    con_vi = [m for m in estere if m.get('vi')]
+    # 3. La Poja a Londra
+    m = next((m for m in con_vi if m['paese'] == 'Regno Unito'), None)
+    if m:
+        v = next(v for v in m['vini'] if v.get('paese_vino') == 'Italia')
+        out.append({'t': '%s per %s a Londra' % (v['vino'], m['breve'].split()[-1]), 'id': m['id'],
+                    'x': '%s, %s: %s riceve %s e tra i %d vini c’è %s %s di %s. In %d menù di altri paesi i vini italiani sono %d.%s' % (
+                        m['luogo'], data_lunga(m), m['ospitante'], m['breve'], len(m['vini']), v['vino'], v.get('annata') or '', v['cantina'], len(estere),
+                        sum(1 for x in con_vi for w in x['vini'] if w.get('paese_vino') == 'Italia'), cautela(m))})
+    # 4. il Moscato d'Asti in Danimarca
+    m = next((m for m in con_vi if m['paese'] == 'Danimarca'), None)
+    if m:
+        v = next(v for v in m['vini'] if v.get('paese_vino') == 'Italia')
+        out.append({'t': 'Moscato d’Asti a Copenaghen' if 'Moscato' in v['vino'] else 'Un vino italiano in Danimarca', 'id': m['id'],
+                    'x': 'In %d menù della casa reale danese c’è un solo vino italiano: %s, servito il %s.' % (len(per['Danimarca']), v['vino'], data_lunga(m))})
+    # 5. la Casa Bianca
+    usa = [m for m in per.get('Stati Uniti', []) if not m.get('sp')]
+    v_usa = [v for m in usa for v in vini_veri(m) if v.get('paese_vino')]
+    if usa and not any(v['paese_vino'] == 'Italia' for v in v_usa):
+        oi = [m for m in usa if m.get('oi')]
+        vit = sorted([(m, [w for w in dict.fromkeys(x.group(0).capitalize() for v in m['vini'] for x in [VITIGNI_ITALIANI.search(v['vino'])] if x)]) for m in oi], key=lambda t: t[0]['data'])
+        vit = [(m, g) for m, g in vit if g]
+        if vit:
+            out.append({'t': 'Casa Bianca: mai un vino italiano', 'id': vit[-1][0]['id'],
+                        'x': 'Su %d vini serviti in %d cene americane nessuno è italiano, nemmeno nelle %d per ospiti italiani. Ma per %s i vini erano americani da vitigni italiani: %s.' % (
+                            len(v_usa), len(usa), len(oi), ' e '.join('%s (%d)' % (m['breve'].split(',')[0].split()[-1], anno_di(m)) for m, g in vit),
+                            '; '.join(', '.join(g) for m, g in vit))})
+    # 6. la Danimarca e il Cahors
+    dk = [m for m in per.get('Danimarca', []) if not m.get('sp')]
+    cahors = [m for m in dk if any('Cahors' in (v.get('regione_vino') or '') + v['vino'] for v in m['vini'])]
+    if dk and len(cahors) > len(dk) / 2:
+        cayx = sum(1 for m in dk for v in m['vini'] if 'Cayx' in (v.get('cantina') or ''))
+        danesi = sum(1 for m in dk for v in m['vini'] if v.get('paese_vino') == 'Danimarca')
+        out.append({'t': 'Danimarca: sempre Cahors', 'id': max(cahors, key=lambda m: m['data'])['id'],
+                    'x': 'In %d menù su %d della casa reale danese c’è un rosso di Cahors; %d volte è lo Château de Cayx. Vini danesi: %s.' % (
+                        len(cahors), len(dk), cayx, danesi or 'nessuno')})
+    return out
+
+
+def riassunti(tutte):
+    per = collections.OrderedDict()
+    for m in tutte:
+        per.setdefault(m['paese'], []).append(m)
+    paesi = [riassunto_paese(p, l) for p, l in per.items()]
+    paesi.sort(key=lambda r: (r['p'] != 'Italia', r['org'], -r['n'], r['p']))
+    conta = [m for m in tutte if not m.get('sp')]
+    it = [m for m in conta if m['paese'] == 'Italia']
+    es = [m for m in conta if m['paese'] != 'Italia']
+    cl = {}
+    for nome, f in (('ing', lambda m: m['ing']), ('zone', lambda m: [zona(v) for v in vini_veri(m)])):
+        cl[nome] = {'it': primi(per_tavole(it, f), 5), 'es': primi(per_tavole(es, f), 5)}
+    cl['cant'] = {'it': primi(cantine_per_tavole(it), 5), 'es': primi(cantine_per_tavole(es), 5)}
+    return {'paesi': paesi, 'scoperte': scoperte(tutte), 'cl': cl, 'nit': len(it), 'nes': len(es)}
 
 
 def costruisci_mondo():
@@ -309,11 +634,22 @@ def costruisci_mondo():
     if not os.path.exists(modello):
         print('manca il modello', modello, '- bozza saltata')
         return
-    d = [snellisci(m) for m in carica_mondo()]
+    tutte = carica_mondo()
+    ria = riassunti(tutte)
+    vietate = controlla_testi(tutte, [x['x'] + ' ' + x['t'] for x in ria['scoperte']] + [x['cur'] for x in ria['paesi']])
+    assert vietate == 0, 'restano appunti di lavoro nei testi pubblici'
+    print('note pubbliche: %d schede su %d hanno una nota' % (sum(1 for m in tutte if m.get('note')), len(tutte)))
+    for sc in ria['scoperte']:
+        print('scoperta:', sc['t'], '|', sc['x'], '->', sc['id'])
+    for r in ria['paesi'][:12]:
+        print('paese:', r['p'], r['n'], r['anni'], 'casa %d/%d' % (r['casa'], r['noti']), r['ing'], r['bere'], '|', r['cur'])
+    print('classifiche:', ria['cl'])
+    d = [snellisci(m) for m in tutte]
     js = json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<' + chr(92) + '/')
+    rj = json.dumps(ria, ensure_ascii=False, separators=(',', ':')).replace('</', '<' + chr(92) + '/')
     html = open(modello, encoding='utf-8').read()
-    assert '/*DATI*/' in html and '/*COMUNE*/' in html and '/*LINGUA*/' in html
-    html = html.replace('/*COMUNE*/', COMUNE).replace('/*LINGUA*/', json.dumps(LINGUA_ORIGINALE, ensure_ascii=False)).replace('/*DATI*/', js)
+    assert '/*DATI*/' in html and '/*COMUNE*/' in html and '/*RIASSUNTI*/' in html
+    html = html.replace('/*COMUNE*/', COMUNE).replace('/*RIASSUNTI*/', rj).replace('/*DATI*/', js)
     open(os.path.join(OUT, 'k2_schedario_mondo.html'), 'w', encoding='utf-8', newline='\n').write(html)
     kb = len(html.encode('utf-8')) / 1024
     assert kb < 2000, 'file sopra 2 MB: k2_schedario_mondo'

@@ -1,0 +1,1043 @@
+[
+ {
+  "paese": "G7",
+  "data": "2024-06-13",
+  "ospitante": "Sergio Mattarella (Presidente della Repubblica)",
+  "ospite": "Leader del G7 e invitati",
+  "occasione": "Cena inaugurale del vertice G7 di Puglia (vini offerti dal Quirinale)",
+  "luogo": "Castello Svevo, Brindisi",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Franciacorta Annamaria Clementi",
+    "cantina": "Ca' del Bosco",
+    "annata": 2015,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Lombardia"
+   },
+   {
+    "vino": "Fiano",
+    "cantina": "Tenuta Bocca di Lupo",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Puglia"
+   },
+   {
+    "vino": "Furia di Calafuria",
+    "cantina": "Masseria Maime",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Italia",
+    "regione_vino": "Puglia"
+   },
+   {
+    "vino": "Moscato di Trani Estasi",
+    "cantina": "Franco Di Filippo",
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Italia",
+    "regione_vino": "Puglia"
+   },
+   {
+    "vino": "Primitivo Es",
+    "cantina": "Gianfranco Fino",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Puglia"
+   }
+  ],
+  "fonti": [
+   "https://forbes.it/2024/06/13/dal-vino-di-bruno-vespa-al-franciacorta-di-bellavista-il-made-in-italy-nei-bicchieri-dei-leader-mondiali-al-g7",
+   "https://www.thedrinksbusiness.com/2024/06/golden-bread-and-trentodoc-the-food-and-wine-of-the-g7/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Forbes Italia (Drinks Business 403, non aperta). Il menù dei piatti (chef Vincenzo Elia, Tenuta Moreno di Mesagne, 'tutto made in Puglia') non è stato trovato. Forbes dice che i vini pugliesi sono 'protagonisti' ma non tutti sono elencati come cena; l'elenco sopra è quello dell'aperitivo/accoglienza al Castello Svevo e dei pugliesi. Possibile sovrapposizione col Quirinale (ospitante Mattarella): controllare doppioni con i file del Quirinale."
+ },
+ {
+  "paese": "G7",
+  "data": "2024-06-14",
+  "ospitante": "Governo italiano (Giorgia Meloni), chef Massimo Bottura",
+  "ospite": "Leader del G7",
+  "occasione": "Pranzo dei leader del vertice G7, primo giorno (sud Italia), con la selezione di vini di Riccardo Cotarella",
+  "luogo": "Borgo Egnazia, Savelletri di Fasano (Puglia)",
+  "piatti": [
+   "Gelato di pomodoro con pane tostato, cracker di pane e foglia d'oro (Campania)",
+   "Zuppa di pesce dell'Adriatico/laguna veneta cotta a vapore in forno: cozze, cannolicchi, granchio blu, vongole, gamberi rossi, erbe",
+   "Risotto all'astice blu di Sardegna con fondo di branzino e agrumi",
+   "Dessert 'Oops, mi è caduta la crostatina': limoni di Sorrento, bergamotti di Calabria, mandorle di Noto"
+  ],
+  "vini": [
+   {
+    "vino": "Ferrari Perlé Bianco",
+    "cantina": "Ferrari (Lunelli)",
+    "annata": 2016,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Trentino-Alto Adige"
+   },
+   {
+    "vino": "Tignanello",
+    "cantina": "Antinori",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Toscana"
+   },
+   {
+    "vino": "Ben Ryé passito di Pantelleria",
+    "cantina": "Donnafugata",
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Italia",
+    "regione_vino": "Sicilia"
+   },
+   {
+    "vino": "Ferrari Riserva Lunelli",
+    "cantina": "Ferrari (Lunelli)",
+    "annata": 2015,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Trentino-Alto Adige"
+   },
+   {
+    "vino": "Vintage Tunina",
+    "cantina": "Jermann",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Friuli-Venezia Giulia"
+   },
+   {
+    "vino": "Fiorduva Furore",
+    "cantina": "Marisa Cuomo",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Campania"
+   },
+   {
+    "vino": "Vermentino di Sardegna",
+    "cantina": "Is Argiolas",
+    "annata": 2023,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Sardegna"
+   },
+   {
+    "vino": "Trebbiano d'Abruzzo Riserva Marina Cvetic",
+    "cantina": "Masciarelli",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Abruzzo"
+   },
+   {
+    "vino": "Kerner",
+    "cantina": "Produttori Valle Isarco",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Italia",
+    "regione_vino": "Trentino-Alto Adige"
+   },
+   {
+    "vino": "Sassicaia",
+    "cantina": "Tenuta San Guido",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Toscana"
+   },
+   {
+    "vino": "Brunello di Montalcino Tenuta Nuova",
+    "cantina": "Casanova di Neri",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Toscana"
+   },
+   {
+    "vino": "Barolo",
+    "cantina": "Ceretto",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Piemonte"
+   },
+   {
+    "vino": "Amarone della Valpolicella",
+    "cantina": "Masi",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Veneto"
+   },
+   {
+    "vino": "Chianti Classico Ruello",
+    "cantina": "Boschetto Campacci",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Toscana"
+   },
+   {
+    "vino": "Chianti Classico Gran Selezione Vigna del Sorbo",
+    "cantina": "Fontodi",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Italia",
+    "regione_vino": "Toscana"
+   },
+   {
+    "vino": "Franciacorta Vittorio Moretti",
+    "cantina": "Bellavista",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Lombardia"
+   },
+   {
+    "vino": "Prosecco Cartizze",
+    "cantina": "Villa Sandi",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Veneto"
+   },
+   {
+    "vino": "Lambrusco di Sorbara Rimosso",
+    "cantina": "Cantina della Volta",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Emilia-Romagna"
+   },
+   {
+    "vino": "Alta Langa Marcalberto",
+    "cantina": "Marcalberto",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Piemonte"
+   },
+   {
+    "vino": "Donna Augusta",
+    "cantina": "Masseria Li Reni (Bruno Vespa)",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Italia",
+    "regione_vino": "Puglia"
+   },
+   {
+    "vino": "Tassoni Cedrata e Tonica al Cedro",
+    "cantina": "Tassoni",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Italia",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.beverfood.com/g7-italia-borgo-egnazia-menu-chef-bottura-vini-simbolo-stivale-abbinamento-wd/",
+   "https://forbes.it/2024/06/13/dal-vino-di-bruno-vespa-al-franciacorta-di-bellavista-il-made-in-italy-nei-bicchieri-dei-leader-mondiali-al-g7"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Beverfood (piatti e vini, senza annate) + Forbes Italia (annate di Ferrari e Vermentino). I due pranzi dei leader (13 giugno sera solo la cena di Brindisi; pranzi il 14 e 15 giugno) hanno una lista di vini UNICA 'selezione Cotarella': qui è attribuita al primo pranzo (menù 'sud'), ma i vini non sono abbinati ai singoli piatti dalla fonte (Forbes abbina solo Tignanello al risotto e Ben Ryé al dessert). I Giulio Ferrari Riserva del Fondatore 2012 erano un omaggio ai capi di Stato, non servito. Beverfood indica anche un menù del secondo giorno (vedi voce successiva)."
+ },
+ {
+  "paese": "G7",
+  "data": "2024-06-15",
+  "ospitante": "Governo italiano (Giorgia Meloni), chef Massimo Bottura",
+  "ospite": "Leader del G7",
+  "occasione": "Pranzo dei leader del vertice G7, secondo giorno (nord Italia)",
+  "luogo": "Borgo Egnazia, Savelletri di Fasano (Puglia)",
+  "piatti": [
+   "Ispirato al pesto alla genovese e al bordo croccante della lasagna",
+   "Tortellino modenese con crema leggera di Parmigiano Reggiano (Rosola)",
+   "Pane di lievito madre di Matera",
+   "Fassona piemontese con salsa leggera di verdure, salsa al Barolo e tartufo nero d'Abruzzo",
+   "Dolce di frutti di bosco con crema al latte e vaniglia"
+  ],
+  "vini": [
+   {
+    "vino": "Giulio Ferrari Riserva del Fondatore (omaggio ai capi di Stato)",
+    "cantina": "Ferrari (Lunelli)",
+    "annata": 2012,
+    "tipo": "spumante",
+    "paese_vino": "Italia",
+    "regione_vino": "Trentino-Alto Adige"
+   }
+  ],
+  "fonti": [
+   "https://www.beverfood.com/g7-italia-borgo-egnazia-menu-chef-bottura-vini-simbolo-stivale-abbinamento-wd/",
+   "https://forbes.it/2024/06/13/dal-vino-di-bruno-vespa-al-franciacorta-di-bellavista-il-made-in-italy-nei-bicchieri-dei-leader-mondiali-al-g7"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] La carta dei vini del secondo pranzo non è separata da quella del primo (vedi voce precedente, stessa selezione Cotarella: Barolo Ceretto in abbinamento ovvio con la fassona, ma non dichiarato dalla fonte). Il Giulio Ferrari 2012 era un dono, non vino servito a tavola. Data: i pranzi sono il 14 e il 15 giugno; l'assegnazione 'primo giorno = sud, secondo = nord' è di Beverfood."
+ },
+ {
+  "paese": "NATO",
+  "data": "2022-06-28",
+  "ospitante": "Re Felipe VI e regina Letizia",
+  "ospite": "Capi di Stato e di governo del vertice NATO",
+  "occasione": "Cena ufficiale (cocktail dinatoire) per il vertice NATO di Madrid, chef Paco Roncero",
+  "luogo": "Palazzo Reale (Palacio de Oriente), Madrid",
+  "piatti": [
+   "13 aperitivi: bunuelo di baccala, tortilla di gamberetti, sardina marinata con romesco, oliva sferificata, brioche di tonno rosso con senape antica, ceviche di corvina con leche de tigre, 'air bag' di picanha, astice con zuppa d'olio e pompelmo rosa, taco di manzo glassato, gilda di salmone affumicato, crocchetta di gambero all'ajillo, kikos con guacamole, gazpacho con olio al basilico",
+   "Merluzzo con salsa meuniere, tapioca e uova di trota",
+   "Spuma di cocco con granita di menta e frutto della passione"
+  ],
+  "vini": [
+   {
+    "vino": "Vino bianco spagnolo (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Spagna",
+    "regione_vino": null
+   },
+   {
+    "vino": "Vino rosso spagnolo (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Spagna",
+    "regione_vino": null
+   },
+   {
+    "vino": "Spumante spagnolo (non nominato)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Spagna",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.elindependiente.com/tendencias/2022/06/28/detalles-menu-cena-palacio-real-cumbre-otan-letizia-traje-repetido/",
+   "https://www.directoalpaladar.com/actualidad-1/asi-menus-jose-andres-paco-roncero-para-cenas-otan-ensaladilla-kiev-croquetas"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] El Independiente (piatti) e Directo al Paladar (vini: rosso, bianco e spumante spagnoli senza nomi). El Independiente scrive che i vini non sono noti: lacuna da chiudere. La stampa discute se fosse 'cena di gala' o formato semplificato."
+ },
+ {
+  "paese": "NATO",
+  "data": "2022-06-29",
+  "ospitante": "Pedro Sanchez e Begona Gomez",
+  "ospite": "Capi di Stato e di governo del vertice NATO",
+  "occasione": "Cena euroatlantica del vertice NATO, chef Jose Andres",
+  "luogo": "Museo del Prado (Claustro de los Jeronimos), Madrid",
+  "piatti": [
+   "Antipasto: baccala, arancia e barbabietola",
+   "Gazpacho di astice con verdure estive, basilico e olio extravergine Arbequina",
+   "Spalla di agnello a bassa temperatura con purea di limone",
+   "Dolce 'Madrid': anis di Chinchon, fragole di Aranjuez, barquillo e caramello alla violetta"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.economistjurist.es/zestilo-de-vida/los-menus-de-lujo-que-han-degustado-los-lideres-de-la-otan",
+   "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/paginas/2022/290622-otan-cena-euroatlantica.aspx"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Economist & Jurist (piatti, nessun vino). La Moncloa: nota ufficiale senza menù. Una colonna di El Debate dice che quasi tutti i vini dei pasti del vertice erano DO Madrid (non verificato su pagina aperta). Directo al Paladar attribuisce un menù diverso di José Andrés al Palazzo di Santa Cruz (vedi voce seguente): le fonti discordano sul luogo."
+ },
+ {
+  "paese": "NATO",
+  "data": "2022-06-29",
+  "ospitante": "Governo spagnolo (chef Jose Andres, cucina di Diego Guerrero e Carles Tejedor)",
+  "ospite": "Delegazioni del vertice NATO",
+  "occasione": "Pasto del vertice NATO di Madrid secondo Directo al Paladar (luogo e occasione da chiarire)",
+  "luogo": "Palazzo di Santa Cruz (Ministero degli Esteri), Madrid",
+  "piatti": [
+   "Ensaladilla Kiev (insalata russa rivisitata)",
+   "Merluzzo in salamoia con piparras fermentati",
+   "Mandorla fresca cremosa con ciliegia"
+  ],
+  "vini": [
+   {
+    "vino": "Jose Pariente",
+    "cantina": "Jose Pariente",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Spagna",
+    "regione_vino": "Rueda"
+   },
+   {
+    "vino": "Vina Ardanza Reserva",
+    "cantina": "La Rioja Alta",
+    "annata": 2015,
+    "tipo": "rosso",
+    "paese_vino": "Spagna",
+    "regione_vino": "Rioja"
+   },
+   {
+    "vino": "Brut Juve y Camps",
+    "cantina": "Juve y Camps",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Spagna",
+    "regione_vino": "Penedes (cava)"
+   }
+  ],
+  "fonti": [
+   "https://www.directoalpaladar.com/actualidad-1/asi-menus-jose-andres-paco-roncero-para-cenas-otan-ensaladilla-kiev-croquetas"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Unica fonte; contrasta con le altre che mettono il pasto di José Andrés al Prado con piatti diversi. Potrebbe essere un pranzo o un altro evento del 29 giugno al Santa Cruz. Annata del Viña Ardanza: 2015 secondo la fonte; la cantina (La Rioja Alta) è dedotta dalla denominazione del vino. Voce da verificare."
+ },
+ {
+  "paese": "Russia",
+  "data": "2023-03-21",
+  "ospitante": "Vladimir Putin",
+  "ospite": "Xi Jinping (Cina)",
+  "occasione": "Pranzo ufficiale in onore del presidente cinese (visita di Stato a Mosca)",
+  "luogo": "Sala Granovitaja (Palazzo delle Faccette), Cremlino, Mosca",
+  "piatti": [
+   "Insalata con trota della Carelia",
+   "Crocchette di granchio reale della Kamciatka con olio al tartufo",
+   "Halibut di Murmansk su julienne di verdure",
+   "Borscht con anatra stufata",
+   "Bistecca di manzo marezzato con puré affumicato",
+   "Sorbetto agli agrumi",
+   "Mousse ai lamponi",
+   "(esisteva anche un menù di magro, non elencato)"
+  ],
+  "vini": [
+   {
+    "vino": "Vino Usadba Divnomorskoe (Gelendzhik, Territorio di Krasnodar)",
+    "cantina": "Usadba Divnomorskoe",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Russia",
+    "regione_vino": "Territorio di Krasnodar"
+   }
+  ],
+  "fonti": [
+   "https://altapress.ru/story/na-gosudarstvennom-obede-v-kremle-gostey-potchevali-kamchatskim-krabom-s-tryufelnim-maslom-321840",
+   "https://ru.themoscowtimes.com/2023/03/21/politicheskaya-kuhnya-ili-kak-ponimat-menyu-obeda-v-chest-si-tszinpina-a37620"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Altapress (da RIA Novosti/Lenta). Il Moscow Times (opinione di Postnov) descrive un menù diverso per il pasto di Xi (blini con quaglia e funghi, ukha di sterlet, sorbetto di melograno, nelma del Pechora, cervo con salsa di ciliegia, pavlova; vini Divnomorskoe dei versanti ovest ed est): probabilmente un altro pasto (cena del 20 marzo?). Il tipo di vino (rosso/bianco) e l'annata non sono dichiarati."
+ },
+ {
+  "paese": "Russia",
+  "data": "2023-03",
+  "ospitante": "Vladimir Putin",
+  "ospite": "Xi Jinping (Cina)",
+  "occasione": "Cena/pasto in onore del presidente cinese secondo il Moscow Times (data da chiarire, 20 o 21 marzo)",
+  "luogo": "Cremlino, Mosca",
+  "piatti": [
+   "Antipasto di mare",
+   "Blini con quaglia e funghi",
+   "Ukha di sterlet con piroshki",
+   "Sorbetto di melograno",
+   "Nelma del fiume Pechora",
+   "Cervo con salsa di ciliegia",
+   "Pavlova"
+  ],
+  "vini": [
+   {
+    "vino": "Vini Usadba Divnomorskoe (versanti ovest ed est)",
+    "cantina": "Usadba Divnomorskoe",
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Russia",
+    "regione_vino": "Territorio di Krasnodar"
+   }
+  ],
+  "fonti": [
+   "https://ru.themoscowtimes.com/2023/03/21/politicheskaya-kuhnya-ili-kak-ponimat-menyu-obeda-v-chest-si-tszinpina-a37620"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Solo un articolo di opinione che commenta il significato politico dei piatti; il menù è ricostruito da quel testo (piatti nominati senza dettagli). Probabile duplicato parziale della voce precedente: da verificare."
+ },
+ {
+  "paese": "Russia",
+  "data": "2023-09-13",
+  "ospitante": "Vladimir Putin",
+  "ospite": "Kim Jong Un (Corea del Nord)",
+  "occasione": "Pranzo/cena dopo l'incontro",
+  "luogo": "Cosmodromo Vostochny, Oblast' dell'Amur",
+  "piatti": [
+   "Insalata con anatra, fico e nettarina",
+   "Pelmeni al granchio della Kamciatka",
+   "Zuppa di pesce amur bianco",
+   "Sorbetto di olivello spinoso",
+   "Storione con funghi e patate oppure entrecote di manzo marezzato con verdure alla griglia",
+   "Mirtilli rossi della taiga con pinoli e latte condensato"
+  ],
+  "vini": [
+   {
+    "vino": "Vino bianco Usadba Divnomorskoe",
+    "cantina": "Usadba Divnomorskoe",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Russia",
+    "regione_vino": "Territorio di Krasnodar"
+   },
+   {
+    "vino": "Vino rosso Usadba Divnomorskoe",
+    "cantina": "Usadba Divnomorskoe",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Russia",
+    "regione_vino": "Territorio di Krasnodar"
+   }
+  ],
+  "fonti": [
+   "https://www.cnbc.com/2023/09/13/putin-and-kim-jong-uns-dinner-menu-after-two-hour-meeting-.html"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] CNBC su Reuters (giornalista del Cremlino). Menù riferito, non confermato ufficialmente."
+ },
+ {
+  "paese": "Russia",
+  "data": "2012-05-07",
+  "ospitante": "Presidenza della Federazione Russa (Amministrazione del Presidente)",
+  "ospite": "Circa 2.500 invitati",
+  "occasione": "Banchetto per l'insediamento di Putin (menù previsto nell'appalto pubblico)",
+  "luogo": "Cremlino, Mosca",
+  "piatti": [
+   "Capesante con frittelle di verdure e salsa di porcini",
+   "Halibut affumicato a caldo con foglie di insalata giovane",
+   "Rotolo d'anatra arrosto con rosmarino e salsa di corniolo",
+   "Insalata di frutti di mare con puré di avocado",
+   "Granchio reale della Kamciatka fritto con mini ratatouille e cappuccino al latte di cocco",
+   "Filetto di storione farcito con mini verdure, salsa allo champagne"
+  ],
+  "vini": [
+   {
+    "vino": "Vodka Kremlin",
+    "cantina": "Kremlin",
+    "annata": null,
+    "tipo": "liquore",
+    "paese_vino": "Russia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Cognac Kremlin 10 anni",
+    "cantina": "Kremlin",
+    "annata": null,
+    "tipo": "liquore",
+    "paese_vino": "Russia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Pinot Aligote Selection (bianco)",
+    "cantina": "Chateau le Grand Vostok",
+    "annata": 2009,
+    "tipo": "bianco",
+    "paese_vino": "Russia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Spumante da collezione",
+    "cantina": "Abrau-Durso",
+    "annata": 2008,
+    "tipo": "spumante",
+    "paese_vino": "Russia",
+    "regione_vino": "Territorio di Krasnodar"
+   }
+  ],
+  "fonti": [
+   "https://aif.ru/food/world/33038"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] AiF (28/4/2012) sui dati dell'appalto statale: menù PREVISTO, non confermato (un portavoce disse che i nomi sul sito erano solo idee). Data dell'insediamento: 7 maggio 2012 (dato mio, non della fonte). L'articolo cita anche una versione 2004 con 1.700 invitati."
+ },
+ {
+  "paese": "G7",
+  "data": "2019-08-24",
+  "ospitante": "Emmanuel Macron",
+  "ospite": "Leader del G7",
+  "occasione": "Cena di lavoro dei capi di Stato del vertice G7 di Biarritz",
+  "luogo": "Faro di Biarritz (tenda-cucina allestita sul posto)",
+  "piatti": [
+   "Piperade contemporanea (pomodoro, cipolla, peperone, uovo, peperoncino di Espelette), chef Cedric Bechade",
+   "Marmitako di tonno rosso pescato a canna a Saint-Jean-de-Luz",
+   "Piatto di formaggi della regione",
+   "Gateau basque"
+  ],
+  "vini": [
+   {
+    "vino": "Vini locali dei produttori della regione (non nominati; limite: nessuna bottiglia oltre 25 euro)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Francia",
+    "regione_vino": "Sud-Ovest / Paesi Baschi"
+   }
+  ],
+  "fonti": [
+   "https://www.konbini.com/food/voici-ce-que-les-chefs-detats-ont-mange-lors-du-g7/",
+   "https://menustory.com/emmanuel-macron_menus.html",
+   "https://foxbusiness.com/politics/g-7-food-heres-what-michelin-star-chefs-are-whipping-up"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Konbini, Menustory (che riprende Le Parisien) e Fox Business concordano sui piatti. Chef: Guillaume Gomez (Eliseo) e Cedric Bechade (Auberge basque). Vini: i produttori regionali mandarono campioni all'Eliseo, che scelse con il limite di 25 euro a bottiglia; nomi e annate non pubblicati. Data 24/8/2019 da Fox Business e Menustory."
+ },
+ {
+  "paese": "G7",
+  "data": "2021-06-11",
+  "ospitante": "Regina Elisabetta II e famiglia reale (ricevimento); Boris Johnson (cena)",
+  "ospite": "Leader del G7 e consorti",
+  "occasione": "Ricevimento e cena dei leader del G7 in Cornovaglia, chef Emily Scott",
+  "luogo": "Eden Project, Cornovaglia",
+  "piatti": [
+   "Melone speziato, gazpacho, cocco ed erbe aromatiche",
+   "Rombo arrostito sull'osso con patate novelle della Cornovaglia, pesto di aglio selvatico e verdure degli orti di Padstow",
+   "Formaggi: Gouda, Cornish Yarg, Helford Blue",
+   "Pavlova alle fragole inglesi",
+   "Piccola pasticceria: fudge alla clotted cream, mini cono di gelato alla clotted cream, tartufi al cioccolato e Earl Grey"
+  ],
+  "vini": [
+   {
+    "vino": "Spumante della Cornovaglia",
+    "cantina": null,
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Cornovaglia"
+   },
+   {
+    "vino": "Riesling tedesco",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": null
+   },
+   {
+    "vino": "Shiraz australiano",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Birra della Cornovaglia",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Cornovaglia"
+   },
+   {
+    "vino": "Cocktail 'Hedgerow fizz'",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Regno Unito",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.hellorayo.co.uk/heat/uk/news/g7-menu-cornish"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Hello Rayo (Heat Radio). Le bevande non sono assegnate ai singoli pasti dalla fonte (forse riguardano il barbecue del sabato): attribuzione incerta. Nessuna cantina né annata. La regina lasciò prima della cena."
+ },
+ {
+  "paese": "G7",
+  "data": "2021-06-12",
+  "ospitante": "Boris Johnson",
+  "ospite": "Leader del G7",
+  "occasione": "Barbecue sulla spiaggia per i leader del G7, cuoco Simon Stallard (Hidden Hut)",
+  "luogo": "Carbis Bay, Cornovaglia",
+  "piatti": [
+   "Canape: capesante, chele di granchio di Curgurrell, sgombro di Portscatho",
+   "Controfiletto di manzo dei moor, astice di Newlyn e porri bruciati con chips di patate della Cornovaglia, broccoli di St Just e barbabietola al sale",
+   "Beach Hut Sundae",
+   "Dopo cena ai bracieri: brie al forno, rum caldo al burro, marshmallow tostati"
+  ],
+  "vini": [
+   {
+    "vino": "Spumante della Cornovaglia",
+    "cantina": null,
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Cornovaglia"
+   },
+   {
+    "vino": "Riesling tedesco",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": null
+   },
+   {
+    "vino": "Shiraz australiano",
+    "cantina": null,
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Birra della Cornovaglia",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Regno Unito",
+    "regione_vino": "Cornovaglia"
+   },
+   {
+    "vino": "Hot buttered rum",
+    "cantina": null,
+    "annata": null,
+    "tipo": "liquore",
+    "paese_vino": "Regno Unito",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.hellorayo.co.uk/heat/uk/news/g7-menu-cornish"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Hello Rayo. Stesso elenco di bevande del 11 giugno: la fonte non le assegna a un pasto preciso."
+ },
+ {
+  "paese": "G20",
+  "data": "2023-09-09",
+  "ospitante": "Presidente Droupadi Murmu",
+  "ospite": "Leader del G20",
+  "occasione": "Cena ufficiale dei leader del G20 (menu vegetariano a base di miglio)",
+  "luogo": "Bharat Mandapam, Nuova Delhi",
+  "piatti": [
+   "Paatram: croccante di foglia di miglio codolo di volpe con sfera di yogurt e chutney speziato",
+   "Vanavarnam: galette di jackfruit con funghi di bosco glassati, croccante di miglio minore e riso rosso del Kerala con foglie di curry",
+   "Mumbai pao (panino all'onion seed)",
+   "Bakarkhani (pane dolce al cardamomo)",
+   "Madhurima: budino di miglio barnyard al cardamomo",
+   "Pot of gold",
+   "Composta di fichi e pesche",
+   "Croccanti di riso Ambemohar",
+   "Foglie di cioccolato al paan"
+  ],
+  "vini": [
+   {
+    "vino": "Kashmiri kahwa",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "India",
+    "regione_vino": "Kashmir"
+   },
+   {
+    "vino": "Caffe filtro",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "India",
+    "regione_vino": null
+   },
+   {
+    "vino": "Te Darjeeling",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "India",
+    "regione_vino": "Bengala Occidentale"
+   }
+  ],
+  "fonti": [
+   "https://www.tribuneindia.com/news/india/kerala-red-rice-mumbai-pao-at-prez-gala-dinner-542889"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] The Tribune (India). Nessun alcol riportato dalla fonte: cena senza vino (coerente con le bevande elencate). Altre fonti (India TV, DNA India) danno 403 o sono riassunti."
+ },
+ {
+  "paese": "G20",
+  "data": "2022-11-15",
+  "ospitante": "Joko Widodo e Iriana Widodo",
+  "ospite": "Leader del G20",
+  "occasione": "Cena di benvenuto (gala dinner) dei leader del G20",
+  "luogo": "Garuda Wisnu Kencana Cultural Park, Bali",
+  "piatti": [
+   "Aneka Ratna Mutumanikam: mango, alghe, insalata con spezie di rujak balinese, frittelle di mais con polpa di granchio di Manado",
+   "Filetto di manzo wagyu di Lampung, rendang di Padang, mousseline di manioca e patate, asparagi in salsa di curcuma balinese, purea di melanzana balado",
+   "Mousse al cioccolato di Aceh, tuille di riso, riso nero glutinoso con cocco grattugiato e coulis di mango"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://viva.co.id/english/1544675-list-of-menu-for-world-leaders-at-the-gala-dinner-g20-summit"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Viva.co.id. Cura del menu: William Wongso. La fonte non nomina bevande né vino: cena senza vini noti (non verificato se fosse servito alcol)."
+ },
+ {
+  "paese": "G20",
+  "data": "2024-11-18",
+  "ospitante": "Luiz Inacio Lula da Silva e Janja Lula da Silva",
+  "ospite": "Leader del G20",
+  "occasione": "Pranzo dei leader del vertice G20 di Rio (chef Morena Leite)",
+  "luogo": "Rio de Janeiro (sede del vertice)",
+  "piatti": [
+   "Pomodoro ripieno di cuscus del Nordest con verdure saltate su insalata",
+   "Scelta: spiedo di costine con rubacao e riso cremoso paraibano con formaggio coalho",
+   "Scelta: pirarucu con puree di manioca e farofa al tucupi",
+   "Alternativa vegetariana: gnocchi di mandioquinha (scelti da dieci leader)",
+   "Budino di castagna del Para e mousse"
+  ],
+  "vini": [
+   {
+    "vino": "Succhi tipici: cupuacu, graviola, anacardio, guava, ananas con citronella",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Brasile",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://diariodopara.com.br/noticias/brasil/com-janja-no-comando-cardapios-do-g20-incluem-pirarucu-e-tucupi"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Diario do Para (19/11/2024). Pranzo analcolico: l'alcol fu servito solo al cocktail serale. Il luogo preciso del pranzo non e indicato dalla fonte."
+ },
+ {
+  "paese": "G20",
+  "data": "2024-11-18",
+  "ospitante": "Luiz Inacio Lula da Silva e Janja Lula da Silva",
+  "ospite": "Leader del G20",
+  "occasione": "Cocktail serale formale dei leader del G20 di Rio (alcol servito solo qui)",
+  "luogo": "Rio de Janeiro",
+  "piatti": [
+   "Galinhada",
+   "Arroz carreteiro",
+   "Ravioli di tapioca",
+   "Mini moranga ripiena di carne seca e cavolo"
+  ],
+  "vini": [
+   {
+    "vino": "Bevande alcoliche non nominate",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Brasile",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://diariodopara.com.br/noticias/brasil/com-janja-no-comando-cardapios-do-g20-incluem-pirarucu-e-tucupi"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Diario do Para: la fonte dice che in questo evento (e solo in questo) c'era alcol, senza nomi di vini."
+ },
+ {
+  "paese": "G20",
+  "data": "2024-11-19",
+  "ospitante": "Luiz Inacio Lula da Silva",
+  "ospite": "Leader del G20",
+  "occasione": "Pranzo dei leader, secondo giorno del vertice G20 di Rio",
+  "luogo": "Rio de Janeiro",
+  "piatti": [
+   "Moqueca baiana",
+   "Picadinho con rosti di manioca",
+   "Gnocchi vegetariani di mandioquinha"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://diariodopara.com.br/noticias/brasil/com-janja-no-comando-cardapios-do-g20-incluem-pirarucu-e-tucupi"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Diario do Para. Nessuna bevanda citata per questo pranzo."
+ },
+ {
+  "paese": "Comunita politica europea",
+  "data": "2023-06-01",
+  "ospitante": "Governo moldavo (presidente Maia Sandu)",
+  "ospite": "Capi di Stato e di governo europei (circa 45)",
+  "occasione": "Vertice della Comunita politica europea: vini moldavi serviti agli ospiti",
+  "luogo": "Castello Mimi, Bulboaca (Anenii Noi), vicino a Chisinau",
+  "piatti": [
+   "Dolce tradizionale 'Baba Neagra' (Black Baba)"
+  ],
+  "vini": [
+   {
+    "vino": "Riesling vino da ghiaccio (ice wine)",
+    "cantina": "Castello Mimi (non confermato)",
+    "annata": 2018,
+    "tipo": "dolce",
+    "paese_vino": "Moldavia",
+    "regione_vino": null
+   },
+   {
+    "vino": "Vini autoctoni, blend e spumanti/liquorosi abbinati a dolci tradizionali (non nominati)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Moldavia",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.moldpres.md/eng/economy/guests-of-summit-of-european-political-community-to-be-served-with-wines-from-moldova-"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[sintesi] Solo il riassunto di una ricerca web (pagina Moldpres non aperta: 404 sul link con data). Si tratta di piani annunciati prima del vertice, non del menu servito. Il Riesling 2018 ice wine non e attribuito con certezza alla cantina Mimi. Il piatto principale non risulta."
+ },
+ {
+  "paese": "Comunita politica europea",
+  "data": "2023-10-05",
+  "ospitante": "Governo spagnolo (Pedro Sanchez), chef Paco Morales (ristorante Noor)",
+  "ospite": "Capi di Stato e di governo europei",
+  "occasione": "Cena dei leader del vertice della Comunita politica europea a Granada (cucina andalusi)",
+  "luogo": "Parador di Granada, accanto all'Alhambra",
+  "piatti": [
+   "Karim (crema di mandorle o pistacchio, precursore del salmorejo)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.elindependiente.com/espana/2023/10/05/visita-privada-a-una-alhambra-acorazada-y-cena-andalusi-el-menu-nocturno-de-los-lideres-europeos/amp/",
+   "https://theobjective.com/espana/politica/2023-10-05/alhambra-cena-cumbre-europea-granada/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] El Independiente: 'han trascendido pocos detalles del menu'; costo circa 140.000 euro. Dei vini nessuna informazione trovata. Il giorno dopo (6/10) ci fu il Consiglio europeo informale. Voce quasi vuota: serve il capitolato d'appalto (Pamoga Gastro) per il menu."
+ },
+ {
+  "paese": "NATO",
+  "data": "2025-06-24",
+  "ospitante": "Re Willem-Alexander e regina Maxima",
+  "ospite": "Capi di Stato e di governo NATO (circa 45) e consorti",
+  "occasione": "Cena reale informale per il vertice NATO dell'Aia, circa 20 cuochi da Paleis Noordeinde",
+  "luogo": "Palazzo Huis ten Bosch (Oranjezaal), L'Aia",
+  "piatti": [],
+  "vini": [],
+  "fonti": [
+   "https://www.hartvannederland.nl/royalty/koninklijk-huis/artikelen/NAVO-top-koning-koningin-oranjezaal-diner-staatshoofden-den-haag-dinsdag",
+   "https://www.royal-house.nl/latest/news/2025/06/06/royal-couple-to-receive-heads-of-state-and-government-attending-nato-summit"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Hart van Nederland: tre portate piu caffe o te, prodotti locali, 18 lacche (lakeien) servono dal vassoio; 66 ospiti a nove tavoli rotondi; servizio di porcellana 'Blossom Panache' in Delfts Blauw. Ne piatti ne vini trovati: la Casa Reale olandese non li pubblica. Da riprendere con Delpher/stampa dell'epoca se compare il menu."
+ },
+ {
+  "paese": "Russia",
+  "data": "2025-05-09",
+  "ospitante": "Vladimir Putin",
+  "ospite": "Capi delegazione di oltre 20 paesi (80 anni della Vittoria)",
+  "occasione": "Pranzo ufficiale al Cremlino per i capi delegazione ospiti alle celebrazioni del 9 maggio",
+  "luogo": "Cremlino, Mosca",
+  "piatti": [
+   "Insalata con granchio e fragole",
+   "Borscht con manzo",
+   "Ukha alla careliana (zuppa di pesce)",
+   "Pelmeni con storione e uova di luccio",
+   "Secondo a scelta: filetto di halibut con verdure in miniatura / medaglioni di cervo con funghi di bosco / anatra caramellata con asparagi",
+   "Torta di mele con gelato alla vaniglia",
+   "Sorbetto di mora artica (morosca)"
+  ],
+  "vini": [
+   {
+    "vino": "Vini di Crimea e del Kuban (non nominati)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Russia",
+    "regione_vino": "Crimea / Territorio di Krasnodar"
+   }
+  ],
+  "fonti": [
+   "https://www.rbc.ru/rbcfreenews/681d15179a79473185ca4744",
+   "https://news.telegraf.com.ua/mir/2025-05-09/5908286-pozorishche-putina-prisoromili-za-vkradene-menyu-dlya-gostey-kremlya-9-travnya"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] RBC (foto del menu dal canale Telegram 'Pul Pervogo'); Telegraf (ucraino) conferma borscht, cervo, insalata col granchio, sorbetto di mora e vino 'della Crimea occupata', ma data l'evento all'8 maggio. Nessun nome di vino."
+ },
+ {
+  "paese": "Unione Europea",
+  "data": "2020-02-21",
+  "ospitante": "Charles Michel (presidente del Consiglio europeo)",
+  "ospite": "I 27 capi di Stato e di governo",
+  "occasione": "Cena dei leader al Consiglio europeo straordinario sul bilancio UE",
+  "luogo": "Bruxelles",
+  "piatti": [
+   "Verdure primaverili con jus speziato",
+   "Maiale iberico con lenticchie",
+   "Tiramisu 'con una variazione'"
+  ],
+  "vini": [],
+  "fonti": [
+   "http://www.brusselstimes.com/96477/an-eu-four-shirter-for-the-wrong-reasons"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Brussels Times (22/2/2020): il vertice sul quadro finanziario durava dal 20 al 21 febbraio 2020; la data della cena e dedotta dalla frase 'yesterday's summit'. La fonte non dice quale sera ne cita vini. Altra fonte trovata ma non aperta (403): menu 'pheasant supreme' per la cena Brexit di aprile 2019 (Newssniffer/BBC)."
+ },
+ {
+  "paese": "Malta",
+  "data": "2015-11",
+  "ospitante": "The Friends of the Duke of Edinburgh's International Award Programme",
+  "ospite": "Duca di Edimburgo e presidente Marie-Louise Coleiro Preca",
+  "occasione": "Pranzo di lancio dell'associazione 'Friends of the Duke of Edinburgh's Award' con vini Delicata",
+  "luogo": "Casino Maltese, La Valletta",
+  "piatti": [],
+  "vini": [
+   {
+    "vino": "Grand Vin de Hauteville Viognier",
+    "cantina": "Delicata",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Malta",
+    "regione_vino": null
+   },
+   {
+    "vino": "Gran Cavalier Merlot",
+    "cantina": "Delicata",
+    "annata": null,
+    "tipo": "rosso",
+    "paese_vino": "Malta",
+    "regione_vino": null
+   },
+   {
+    "vino": "Medina Grenache Cabernet Rosato",
+    "cantina": "Delicata",
+    "annata": null,
+    "tipo": "rosato",
+    "paese_vino": "Malta",
+    "regione_vino": null
+   },
+   {
+    "vino": "Grand Vin de Hauteville Moscato",
+    "cantina": "Delicata",
+    "annata": null,
+    "tipo": "dolce",
+    "paese_vino": "Malta",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://delicata.com/?p=4273"
+  ],
+  "tipo_fonte": "cantina",
+  "affidabilita": "bassa",
+  "note": "[aperta] Comunicato della cantina Delicata (4/12/2015). Non e un banchetto di Stato (ospitante un'associazione, presidente di Malta tra gli ospiti); piatti non indicati, nessuna annata. Utile come prova che Delicata e il fornitore tipico dei pranzi ufficiali maltesi."
+ }
+]

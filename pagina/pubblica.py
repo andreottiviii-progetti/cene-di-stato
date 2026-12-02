@@ -1,6 +1,8 @@
 """Copia la pagina scelta (bozze/v3/k2_schedario_mondo.html, costruita da pagina/v3_costruisci.py)
 in docs/index.html, la pagina pubblicata su GitHub Pages.
 Cambia solo il titolo (toglie "bozza") e aggiunge descrizione e colore del tema.
+I numeri della descrizione sono contati sulle schede davvero mostrate (l'elenco MENU dentro la pagina),
+così coincidono con l'intestazione: menù italiani, menù degli altri paesi, paesi e vertici.
 Uso: python pagina/pubblica.py   (dopo python pagina/v3_costruisci.py)"""
 import os, re, json
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -9,11 +11,14 @@ SRC = os.path.join(BASE, 'bozze', 'v3', 'k2_schedario_mondo.html')
 OUT = os.path.join(BASE, 'docs', 'index.html')
 
 html = open(SRC, encoding='utf-8').read()
-it = json.load(open(os.path.join(BASE, 'dati', 'menu_tutti.json'), encoding='utf-8'))
-est = json.load(open(os.path.join(BASE, 'dati', 'esteri_tutti.json'), encoding='utf-8'))
-paesi = {m.get('paese') for m in est if m.get('paese')}
-descr = ("Lo schedario delle cene di Stato: %d menù del Quirinale e %d di altri %d paesi, "
-         "con piatti, vini, cantine e annate." % (len(it), len(est), len(paesi)))
+riga = next(r for r in html.splitlines() if r.startswith('const MENU='))
+menu = json.loads(riga[len('const MENU='):].rstrip().rstrip(';'))
+it = [m for m in menu if m['paese'] == 'Italia']
+est = [m for m in menu if m['paese'] != 'Italia']
+paesi = {m['paese'] for m in est if not m.get('org')}
+vertici = {m['paese'] for m in est if m.get('org')}
+descr = ("Lo schedario delle cene di Stato: %d menù del Quirinale e %d di altri %d paesi e %d vertici internazionali, "
+         "con piatti, vini, cantine e annate." % (len(it), len(est), len(paesi), len(vertici)))
 nuovo, n = re.subn(r'<title>.*?</title>',
                    '<title>Le cene di Stato · lo schedario</title>\n'
                    '<meta name="description" content="%s">\n'

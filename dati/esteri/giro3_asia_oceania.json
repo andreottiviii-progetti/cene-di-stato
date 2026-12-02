@@ -1,0 +1,666 @@
+[
+ {
+  "paese": "Malesia",
+  "data": "2014-04-26",
+  "ospitante": "Yang di-Pertuan Agong (re della Malesia)",
+  "ospite": "Barack Obama (presidente degli Stati Uniti), visita di Stato",
+  "occasione": "Cena di Stato",
+  "luogo": "Istana Negara, Kuala Lumpur",
+  "piatti": [
+   "Appetisers: seared tuna with wasabi cream; curry-flavoured baked scallop on chilli mango salad with caramelised baby tomatoes (tonno scottato con crema di wasabi; capasanta al forno al curry su insalata di mango e pomodorini caramellati)",
+   "Soto ayam bergedil (zuppa di pollo malese con crocchetta di patate)",
+   "Angus wagyu beef fillet with Sarawak pepper jus, gratin potatoes, buttered vegetables (filetto di manzo con salsa al pepe del Sarawak, patate gratinate e verdure al burro; menù tutto occidentale su richiesta dell'Istana)",
+   "Warm banana fritters with vanilla ice cream (frittelle di banana con gelato alla vaniglia)",
+   "Fresh tropical fruits with mountain honey (frutta tropicale con miele di montagna)",
+   "Mignardises (piccoli cioccolatini)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://insights.ehotelier.com/?p=34790"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Articolo di ehotelier sul catering dello Shangri-La Hotel Kuala Lumpur (chef Rudolf Kunkel), circa 600 ospiti. Nessuna bevanda citata: in Malesia banchetti di Stato per lo più senza alcolici, ma l'articolo non lo dice."
+ },
+ {
+  "paese": "Malesia",
+  "data": "2025-04-16",
+  "ospitante": "Sultan Ibrahim, re della Malesia",
+  "ospite": "Xi Jinping (presidente della Cina), visita di Stato",
+  "occasione": "Banchetto di Stato",
+  "luogo": "Istana Negara, Kuala Lumpur",
+  "piatti": [
+   "Satay",
+   "Otak-otak",
+   "Nasi briyani",
+   "Kuih nyonya e malesi (dolcetti tradizionali)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.thestar.com.my/news/nation/2025/04/16/state-banquet-welcoming-chinese-president-xi-jinping-features-traditional-cuisine-performances",
+   "https://www.thestar.com.my/news/nation/2025/04/17/a-delicious-taste-of-malaysia-for-xi"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] The Star dice che i piatti 'includono' questi: elenco parziale, nessuna bevanda citata."
+ },
+ {
+  "paese": "Brunei",
+  "data": "2017-10-06",
+  "ospitante": "Sultano Hassanal Bolkiah e consorte Saleha",
+  "ospite": "Capi di governo ASEAN (Widodo, Duterte, Lee Hsien Loong, Najib, Prayut, Hun Sen, Aung San Suu Kyi), Agong malese, principe Edoardo e Sofia del Regno Unito",
+  "occasione": "Banchetto di Stato per il giubileo d'oro del Sultano (50 anni di regno)",
+  "luogo": "Istana Nurul Iman, Bandar Seri Begawan",
+  "piatti": [
+   "Terrine of lobster (terrina di aragosta)",
+   "Soft-shell crab (granchio molle)",
+   "Cream of beetroot and carrot soup (crema di barbabietola e carota)",
+   "Lamb chanterelle (agnello con finferli)",
+   "Venison rendang (rendang di cervo)",
+   "Chicken korma (pollo korma)",
+   "Snapper in egg yolk wrap (dentice in involucro di tuorlo)",
+   "Nasi minyak (riso al burro chiarificato)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://thescoop.co/2017/10/07/glittering-state-banquet-for-hm-golden-jubilee/"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Tavola da 44 posti. L'articolo non cita bevande (il Brunei è un paese senza alcol); l'ordine dei piatti è quello dell'articolo, non per forza delle portate."
+ },
+ {
+  "paese": "Brunei",
+  "data": "2024-09-03",
+  "ospitante": "Sultano Hassanal Bolkiah",
+  "ospite": "Narendra Modi (primo ministro dell'India)",
+  "occasione": "Pranzo ufficiale",
+  "luogo": "Istana Nurul Iman, Bandar Seri Begawan",
+  "piatti": [
+   "Mango saffron peda",
+   "Motichoor laddoo",
+   "Channa masala",
+   "Kofta",
+   "Bhindi",
+   "Jeera rice",
+   "Grilled lobster (aragosta alla griglia)",
+   "Tasmanian salmon (salmone della Tasmania)",
+   "Prawns (gamberi)",
+   "Scallops (capesante)",
+   "Coconut barley risotto"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.deccanherald.com/ampstories/india/modis-lunch-with-sultan-of-brunei-check-out-the-menu-3176309"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[sintesi] Pagina Deccan Herald non apribile (403): elenco ricavato dal riassunto di una ricerca web; data del pranzo dedotta dalla visita di Modi in Brunei del 3-4 settembre 2024. Ordine delle portate sconosciuto; è un pranzo, non una cena."
+ },
+ {
+  "paese": "Taiwan",
+  "data": "2024-05-20",
+  "ospitante": "Lai Ching-te (presidente di Taiwan)",
+  "ospite": "Oltre 1.000 invitati, tra cui dignitari stranieri",
+  "occasione": "Banchetto di Stato per l'insediamento del presidente",
+  "luogo": "Formosa Yacht Resort, Tainan",
+  "piatti": [
+   "Hors d'oeuvres: medaglione di pollo ubriaco al vino Shaoxing; involtino primavera di taro, patata dolce e kumquat; gnocco di riso hakka all'artemisia; involto di miglio indigeno con maiale; gambero in salsa dolce piccante",
+   "Filetto di orata su purea salata, con olio di cicong (pepe selvatico indigeno)",
+   "Zuppa di pollo con rapa stagionata e fagottino di senape sottaceto",
+   "Maiale in agrodolce in stile anni Trenta con prugne conservate e mango verde",
+   "Oca a fette con rapa e tofu, brasata in due salse (teochew e hoklo)",
+   "Riso ai gamberi servito con bubble tea (richiesta personale di Lai)",
+   "Dessert: ghiacciolo di frutta immerso in marmellata di agrumi con mango, ananas, melone e mela di cera"
+  ],
+  "vini": [
+   {
+    "vino": "Bubble tea (servito col riso ai gamberi)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Taiwan",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://foreignpolicy.com/2024/05/19/taiwan-lai-ching-te-president-inauguration-banquet-food-china-culture-democracy/",
+   "https://www.cna.com.tw/news/aipl/202602170098.aspx"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Foreign Policy descrive la prova di assaggio fatta settimane prima, non il menù confermato: otto portate con prodotti delle 22 province. Nessun vino citato. Un antipasto verdure con salse regionali potrebbe far parte del menù finale. Traduzioni in italiano mie."
+ },
+ {
+  "paese": "Thailandia",
+  "data": "2006-06-13",
+  "ospitante": "Re Bhumibol Adulyadej e regina Sirikit",
+  "ospite": "Sovrani e principi ereditari in visita per il Giubileo di diamante (sultano del Brunei, re di Svezia, ecc.)",
+  "occasione": "Banchetto di Stato per il Giubileo di diamante di re Bhumibol",
+  "luogo": "Barommaratchasathit Maholan Hall, Chakri Maha Prasat, Grand Palace, Bangkok",
+  "piatti": [
+   "Lobster salad (insalata di aragosta)",
+   "Clear vegetable soup (zuppa chiara di verdure)",
+   "Rainbow trout with 'sweet source' (trota iridea con salsa dolce)",
+   "Veal dish (vitello)",
+   "Apple charlotte and ice cream (charlotte di mele con gelato)",
+   "Tè, caffè e dolcetti"
+  ],
+  "vini": [
+   {
+    "vino": "Tè e caffè",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": null,
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://soravij.com/royalty/rama9/diamondjubilee/djdiary13062006.html"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "media",
+  "note": "[aperta] Diario di Soravij: cinque portate, cuoco Norbert Kostner dell'Oriental Hotel, pesce, aragosta e verdure dei Progetti reali. Nessun vino citato."
+ },
+ {
+  "paese": "Thailandia",
+  "data": "1910-01-27",
+  "ospitante": "Re Chulalongkorn (Rama V)",
+  "ospite": "Duca e duchessa di Meclemburgo (viaggio di nozze)",
+  "occasione": "Cena a palazzo",
+  "luogo": "Palazzo Chakri, Bangkok",
+  "piatti": [
+   "Melon Refraichi",
+   "Mulligatawny",
+   "Kapong au Vin du Rhin, Sauce Bernaise",
+   "Becassines à la Daupine",
+   "Selle de Mouton, Sauce Menthe",
+   "Dindonneaux farcis aux Marrons",
+   "Salade Waldorf",
+   "Cabinet Pudding",
+   "Péches à la Citronade Glacée",
+   "Fruits"
+  ],
+  "vini": [
+   {
+    "vino": "Vino bianco del Reno (usato per cuocere il kapong)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Germania",
+    "regione_vino": "Reno"
+   }
+  ],
+  "fonti": [
+   "https://www.royal-menus.com/king-of-siam-menu-1910"
+  ],
+  "tipo_fonte": "collezione/asta",
+  "affidabilita": "media",
+  "note": "[aperta] Cartolina di menù (royal-menus.com, cita The Times del 27/1/1910 e Archivi Nazionali della Thailandia). Nessun vino a tavola elencato: il vino del Reno compare solo nel nome del piatto."
+ },
+ {
+  "paese": "Giappone",
+  "data": "1904-05-26",
+  "ospitante": "Imperatore Meiji (Mutsuhito)",
+  "ospite": "Principe Karl Anton di Hohenzollern (osservatore tedesco nella guerra russo-giapponese)",
+  "occasione": "Pranzo imperiale",
+  "luogo": "Palazzo imperiale / palazzo Shiba Riku, Tokyo",
+  "piatti": [
+   "Consommé à neige",
+   "Saumon au vin blanc",
+   "Filet de bœuf à la Godard",
+   "Côtelettes de cailles à la Chantilly",
+   "Marquise au cherry brandy",
+   "Chapon truffé rôti, Salade japonaise",
+   "Asperges à la béchamel",
+   "Fonds d'artichauts à l'Impératrice",
+   "Thé glacé à la chrysanthème"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.royal-menus.com/emperormeiji-of-japan-menu-1904"
+  ],
+  "tipo_fonte": "collezione/asta",
+  "affidabilita": "media",
+  "note": "[aperta] Cartolina di menù su royal-menus.com; la pagina è incoerente sul luogo (didascalia: palazzo Shiba Riku; testo: Palazzo imperiale). Nessun vino elencato."
+ },
+ {
+  "paese": "Giappone",
+  "data": "1925-11-14",
+  "ospitante": "Imperatrice Sadako (Teimei) e principe reggente Hirohito",
+  "ospite": "Giulio della Torre di Lavagna (nuovo ambasciatore d'Italia) e consorte; principe Kan'in; barone Shidehara",
+  "occasione": "Pranzo imperiale",
+  "luogo": "Sala Houmei, Palazzo imperiale, Tokyo",
+  "piatti": [
+   "Consommé à l'Ambassadrice",
+   "Filet de Turbot à l'Italienne",
+   "Bécassines à la Riche",
+   "Céleris au Jus",
+   "Pudding à l'Anglaise",
+   "Dessert"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.royal-menus.com/empressteimei-of-japan-menu-1925"
+  ],
+  "tipo_fonte": "collezione/asta",
+  "affidabilita": "media",
+  "note": "[aperta] Cartolina di menù con appunti a mano (royal-menus.com). Menù legato all'Italia (ambasciatore italiano). Nessun vino elencato."
+ },
+ {
+  "paese": "Australia",
+  "data": "1954-02-16",
+  "ospitante": "Governo australiano (primo ministro Robert Menzies)",
+  "ospite": "Regina Elisabetta II (prima visita reale in Australia)",
+  "occasione": "Banchetto reale",
+  "luogo": "Parliament House, Canberra",
+  "piatti": [
+   "Paw paw cocktail (cocktail di papaia)",
+   "Grilled Murray River cod with butter sauce (merluzzo del Murray alla griglia con salsa al burro)",
+   "Roast breast of chicken with asparagus tips (petto di pollo arrosto con punte di asparago)",
+   "Ice pudding royal style",
+   "Chocolate liqueurs (cioccolatini ai liquori)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://menziescollection.esrc.unimelb.edu.au/biogs/E000532b.htm"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "bassa",
+  "note": "[sintesi] Pagina della Menzies Collection (Univ. di Melbourne) non raggiungibile da qui: dati dal riassunto di una ricerca web. Nessun vino noto: da riprendere aprendo la pagina."
+ },
+ {
+  "paese": "Nuova Zelanda",
+  "data": "1977",
+  "ospitante": "Governo neozelandese",
+  "ospite": "Regina Elisabetta II e principe Filippo (Giubileo d'argento)",
+  "occasione": "Cena di Stato (riproposta nel 2022 da Bellamys)",
+  "luogo": "Wellington (luogo originale non confermato)",
+  "piatti": [
+   "Cream of chicken soup (crema di pollo)",
+   "Fillet steak béarnaise (filetto con salsa bernese)",
+   "Insalata",
+   "Meringue Aotearoa (dessert)",
+   "Hawke's Bay fruit bowl and cheese board (frutta e formaggi)",
+   "Caffè"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.nzherald.co.nz/nz/dine-like-a-royal-parliaments-restaurant-recreates-1977-state-dinner/PFP4LMNZ6FAMRVBNA653XKWPGY"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Articolo del NZ Herald sulla ricostruzione del 2022 (Wellington on a Plate, ristorante Bellamys): menù riassunto, non parola per parola. Vini del 1977 non elencati; l'articolo dice solo che la regina bevve vini Te Mata Estate in altre cene di Stato."
+ },
+ {
+  "paese": "Australia",
+  "data": "2014-11-06",
+  "ospitante": "Tony Abbott (primo ministro d'Australia)",
+  "ospite": "Mark Rutte (primo ministro dei Paesi Bassi)",
+  "occasione": "Cena ufficiale in onore",
+  "luogo": "Prime Minister's Dining Room, Parliament House, Canberra",
+  "piatti": [
+   "Entrée: Quail Ballotine with fresh peas, braised fennel, buttermilk and tarragon (ballottina di quaglia con piselli, finocchio brasato, latticello ed estragone)",
+   "Main: Rib Eye of Beef with mustard crust, smoked potato, baby onions and braised lentils (costata di manzo in crosta di senape, patata affumicata, cipolline, lenticchie brasate)",
+   "Dessert: Chocolate Delice with licorice custard, poached strawberry and shiso granita",
+   "Tea and Coffee"
+  ],
+  "vini": [
+   {
+    "vino": "Devil's Lair Chardonnay",
+    "cantina": "Devil's Lair",
+    "annata": 2012,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Margaret River (Australia Occidentale)"
+   },
+   {
+    "vino": "Esprit",
+    "cantina": "Spinifex",
+    "annata": 2007,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": "Barossa Valley (Australia Meridionale)"
+   }
+  ],
+  "fonti": [
+   "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2014-215%20-%20Documents%20relevant%20to%20FOI%20request%20marked-up_Redacted_0.pdf"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Cartoncino del menù pubblicato dal Dipartimento del Primo Ministro (documento FOI 2014-215, richiesta di accesso agli atti; scaricato e letto il PDF, pagina del cartoncino). Visita legata al vertice G20 di Brisbane, novembre 2014. Spinifex Esprit è un blend rosso (la tipologia è dedotta, non scritta nel cartoncino)."
+ },
+ {
+  "paese": "Australia",
+  "data": "2014-11-16",
+  "ospitante": "Tony Abbott (primo ministro d'Australia)",
+  "ospite": "Angela Merkel (cancelliera della Germania)",
+  "occasione": "Cena ufficiale in onore",
+  "luogo": "Admiralty House, Sydney",
+  "piatti": [
+   "Entrée: King Prawns with mango, red onion, cucumber, coriander and red capsicum salsa (gamberoni con salsa di mango, cipolla rossa, cetriolo, coriandolo e peperone rosso)",
+   "Main: Rack of Lamb with thyme, garlic and honey baked vegetables (carré di agnello con timo, aglio e verdure al forno al miele)",
+   "Dessert: Chocolate Mousse with fresh blueberries, raspberries and crushed pistachios",
+   "Musica: Solveig Hu, arpista"
+  ],
+  "vini": [
+   {
+    "vino": "Riesling",
+    "cantina": "Nick O'Leary",
+    "annata": 2013,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Canberra Region"
+   },
+   {
+    "vino": "White Label Chardonnay",
+    "cantina": "Scarborough",
+    "annata": 2012,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Hunter Valley"
+   },
+   {
+    "vino": "Rifle Range Cabernet Sauvignon",
+    "cantina": "Rockford",
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": "Barossa Valley"
+   }
+  ],
+  "fonti": [
+   "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2014-215%20-%20Documents%20relevant%20to%20FOI%20request%20marked-up_Redacted_0.pdf"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Cartoncino del menù pubblicato dal Dipartimento del Primo Ministro (documento FOI 2014-215, richiesta di accesso agli atti; scaricato e letto il PDF, pagina del cartoncino). Visita legata al vertice G20 di Brisbane, novembre 2014. "
+ },
+ {
+  "paese": "Australia",
+  "data": "2014-11-17",
+  "ospitante": "Tony Abbott (primo ministro d'Australia) e Margie Abbott",
+  "ospite": "Xi Jinping (presidente della Cina) e Peng Liyuan, visita di Stato",
+  "occasione": "Cena ufficiale in onore, dopo il discorso di Xi al Parlamento",
+  "luogo": "Great Hall, Parliament House, Canberra",
+  "piatti": [
+   "Entrée: King prawns with a potato and lemon myrtle mousse, asparagus crème, fennel and a lobster bisque vinaigrette (gamberoni con mousse di patata e lemon myrtle, crema di asparagi, finocchio e vinaigrette alla bisque di astice)",
+   "Main: Crookwell beef fillet with a rye nut crust, potato pavé, pea purée, heirloom carrots, green beans and a shiraz jus (filetto di manzo di Crookwell in crosta di segale e noci, patate pavé, purea di piselli, carote antiche, fagiolini, salsa di shiraz)",
+   "Dessert: Crème brûlée tart with a dark chocolate shard and whipped cream",
+   "Intrattenimento: Sydney Symphony Orchestra, William Barton, Katie Noonan"
+  ],
+  "vini": [
+   {
+    "vino": "Heytesbury Chardonnay",
+    "cantina": "Vasse Felix",
+    "annata": 2013,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Margaret River"
+   },
+   {
+    "vino": "Shiraz Viognier",
+    "cantina": "Clonakilla",
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": "Canberra Region"
+   }
+  ],
+  "fonti": [
+   "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2014-215%20-%20Documents%20relevant%20to%20FOI%20request%20marked-up_Redacted_0.pdf"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Cartoncino del menù pubblicato dal Dipartimento del Primo Ministro (documento FOI 2014-215, richiesta di accesso agli atti; scaricato e letto il PDF, pagina del cartoncino). Visita legata al vertice G20 di Brisbane, novembre 2014. Il cartoncino scrive 'Shiraz Voignier' (refuso di Shiraz Viognier). Traduzione e interpretazione dei piatti mie."
+ },
+ {
+  "paese": "Australia",
+  "data": "2014-11-18",
+  "ospitante": "Tony Abbott (primo ministro d'Australia)",
+  "ospite": "Narendra Modi (primo ministro dell'India)",
+  "occasione": "Cena ufficiale in onore",
+  "luogo": "Members' Dining Room, MCG, Melbourne",
+  "piatti": [
+   "Entrée: Spencer Gulf Prawn, Lake Tyers Sand Crab Croquette and cured Port Lincoln Kingfish (gambero del Golfo Spencer, crocchetta di granchio di sabbia di Lake Tyers e ricciola di Port Lincoln marinata)",
+   "Main: Grilled Lamb Cutlets with desiree crush, sweet pea and basil, pomegranate yoghurt (costolette di agnello alla griglia con patate desiree schiacciate, piselli, basilico, yogurt al melograno)",
+   "Dessert: Assam Tea and Chocolate Delice with tonka bean brulee and chocolate feathers",
+   "Intrattenimento: The String Diva, Circus Oz"
+  ],
+  "vini": [
+   {
+    "vino": "Ninth Island Sparkling NV",
+    "cantina": "Ninth Island",
+    "annata": null,
+    "tipo": "spumante",
+    "paese_vino": "Australia",
+    "regione_vino": "Tasmania"
+   },
+   {
+    "vino": "Coueslant Chardonnay Pinot NV",
+    "cantina": "Tahbilk",
+    "annata": null,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Victoria"
+   },
+   {
+    "vino": "Art Series Riesling",
+    "cantina": "Leeuwin Estate",
+    "annata": 2013,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Australia Occidentale"
+   },
+   {
+    "vino": "Village Chardonnay",
+    "cantina": "Yering Station",
+    "annata": 2011,
+    "tipo": "bianco",
+    "paese_vino": "Australia",
+    "regione_vino": "Victoria"
+   },
+   {
+    "vino": "The Stag Pinot Noir",
+    "cantina": "St Huberts",
+    "annata": 2013,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": "Victoria"
+   },
+   {
+    "vino": "Cabernet Merlot",
+    "cantina": "Vasse Felix",
+    "annata": 2012,
+    "tipo": "rosso",
+    "paese_vino": "Australia",
+    "regione_vino": "Australia Occidentale"
+   }
+  ],
+  "fonti": [
+   "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2014-215%20-%20Documents%20relevant%20to%20FOI%20request%20marked-up_Redacted_0.pdf"
+  ],
+  "tipo_fonte": "ufficiale",
+  "affidabilita": "alta",
+  "note": "[aperta] Cartoncino del menù pubblicato dal Dipartimento del Primo Ministro (documento FOI 2014-215, richiesta di accesso agli atti; scaricato e letto il PDF, pagina del cartoncino). Visita legata al vertice G20 di Brisbane, novembre 2014. Cena nello stadio MCG di Melbourne, non a Canberra."
+ },
+ {
+  "paese": "Corea del Sud",
+  "data": "2018-04-27",
+  "ospitante": "Moon Jae-in (presidente della Corea del Sud)",
+  "ospite": "Kim Jong Un (leader della Corea del Nord)",
+  "occasione": "Banchetto del vertice intercoreano",
+  "luogo": "Casa della Pace, Panmunjom (zona demilitarizzata)",
+  "piatti": [
+   "Insalata fredda di polpo di Tongyeong",
+   "Rösti (frittella di patate svizzera in versione coreana), omaggio agli studi di Kim in Svizzera",
+   "Pyeonsu: ravioli al vapore di corvina e cetriolo di mare dell'isola di Gageo",
+   "Dalgogi (pesce San Pietro) arrosto, piatto di Busan, città di Moon",
+   "Manzo alla brace da un allevamento di Seosan",
+   "Naengmyeon di Pyongyang (noodle freddi) preparati da uno chef del ristorante Okryugwan",
+   "Bibimbap con riso del villaggio di Bongha e verdure della zona demilitarizzata",
+   "Pagello rosso e pesce gatto al vapore",
+   "Dessert: mousse di mango; tè di funghi pino della catena Baekdudaegan; torte di riso con hallabong (mandarino di Jeju)"
+  ],
+  "vini": [
+   {
+    "vino": "Myeoncheon dugyeonju (vino di riso con fiori di azalea)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "altro",
+    "paese_vino": "Corea del Sud",
+    "regione_vino": null
+   },
+   {
+    "vino": "Munbaeju (distillato risalente alla dinastia Goryeo)",
+    "cantina": null,
+    "annata": null,
+    "tipo": "liquore",
+    "paese_vino": "Corea del Sud",
+    "regione_vino": null
+   }
+  ],
+  "fonti": [
+   "https://www.koreajoongangdaily.com/korea/posttalk-banquet-dishes-have-political-flavors/10002784",
+   "https://www.bloomberg.com/news/articles/2018-04-24/two-korean-leaders-to-dine-on-sunshine-menu-at-summit-banquet"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] JoongAng Daily del 25/4/2018, menù annunciato dalla Casa Blu il giorno prima. Il giornale ammette che i leader non avevano ancora deciso quale liquore usare per il brindisi; altri resoconti parlano di champagne e alcolici coreani. Elenco dei piatti non in ordine di portata; i nomi dei piatti sono tradotti da me."
+ },
+ {
+  "paese": "Singapore",
+  "data": "2018-06-12",
+  "ospitante": "Lee Hsien Loong (primo ministro di Singapore)",
+  "ospite": "Donald Trump (presidente degli Stati Uniti) e delegazione",
+  "occasione": "Pranzo ufficiale in margine al vertice Trump-Kim",
+  "luogo": "Istana, Singapore (catering Gordon Grill, Goodwood Park Hotel)",
+  "piatti": [
+   "Chilled capellini with crabmeat, seaweed, dried shrimp, caviar, miso cress and white truffle oil (capellini freddi con granchio, alga, gamberi secchi, caviale, cime al miso, olio al tartufo bianco)",
+   "Lobster bisque with celery, carrot and cognac foam (bisque di astice con schiuma al cognac)",
+   "Slow-roasted US Black Angus beef tenderloin with garlic potato mash, mushroom fricassee, caramelised shallot jus (filetto di Black Angus americano arrosto lento, purè all'aglio, fricassea di funghi, salsa di scalogno caramellato)",
+   "Cherry jubilee with clotted ice cream",
+   "Torta di spugna con fragole per il compleanno anticipato di Trump"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://guide.michelin.com/en/article/features/trump-kim-summit-food"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Michelin Guide, articolo sul vertice: quattro portate; nessuna bevanda indicata (Trump non beve alcol). È un pranzo, non una cena."
+ },
+ {
+  "paese": "Singapore",
+  "data": "2018-06-12",
+  "ospitante": "Vertice Trump-Kim (organizzato dal governo di Singapore)",
+  "ospite": "Donald Trump e Kim Jong Un con le delegazioni",
+  "occasione": "Pranzo di lavoro del vertice",
+  "luogo": "Ristorante Cassia, Capella Singapore, Sentosa",
+  "piatti": [
+   "Prawn cocktail with avocado salad (cocktail di gamberi con insalata di avocado)",
+   "Green mango herb salad with honey-lime octopus (insalata di mango verde e erbe con polpo al miele e lime)",
+   "Oiseon (cetriolo coreano ripieno di manzo, uovo e carota)",
+   "Braised beef short rib with potato dauphinois, broccolini and red wine sauce (costata di manzo brasata con patate delfinesi, broccolini, salsa al vino rosso servita a parte)",
+   "Yangzhou fried rice with sweet-and-sour pork and X.O. sauce",
+   "Daegu jorim (merluzzo brasato alla soia con ravanello e verdure)",
+   "Dark chocolate tartlet with vanilla ice cream and cherry coulis (Häagen-Dazs)",
+   "Tarte Tropézienne"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://guide.michelin.com/en/article/features/trump-kim-summit-food"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "media",
+  "note": "[aperta] Michelin Guide: pranzo dalle 11:54 alle 12:37, un menù diverso per i due leader a seconda dei piatti (alcuni solo coreani). Nessuna bevanda indicata."
+ },
+ {
+  "paese": "Nuova Zelanda",
+  "data": "1967-10-10",
+  "ospitante": "Governo neozelandese (primo ministro Keith Holyoake)",
+  "ospite": "Sir Bernard Fergusson, governatore generale, a fine mandato",
+  "occasione": "Pranzo di Stato di commiato dal governatore generale",
+  "luogo": "Parliament House, Wellington",
+  "piatti": [
+   "Grapefruit Maraschino",
+   "Pan Fried Whitebait Fritters, Lemon Slice / Crumbed Fillet of Flounder, Tartare Sauce",
+   "Roast Canterbury Lamb, Mint Sauce / Braised York Ham, Pineapple Sauce",
+   "Garden Green Peas / Steamed New Potatoes",
+   "Fresh Strawberries, Whipped Cream / Bellamy's Trifle",
+   "Dessert",
+   "Coffee"
+  ],
+  "vini": [
+   {
+    "vino": "Dry Sack (sherry)",
+    "cantina": "Williams and Humbert",
+    "annata": null,
+    "tipo": "liquore",
+    "paese_vino": "Spagna",
+    "regione_vino": "Jerez"
+   },
+   {
+    "vino": "Champagne Mumm (annata letta 1955, incerta)",
+    "cantina": "Mumm",
+    "annata": 1955,
+    "tipo": "champagne",
+    "paese_vino": "Francia",
+    "regione_vino": "Champagne"
+   },
+   {
+    "vino": "Pyramid (porto)",
+    "cantina": "Robertson's",
+    "annata": null,
+    "tipo": "liquore",
+    "paese_vino": "Portogallo",
+    "regione_vino": "Douro"
+   }
+  ],
+  "fonti": [
+   "https://www.flickr.com/photos/archivesnz/10567943663/",
+   "https://digitalnz.org/records/32384974"
+  ],
+  "tipo_fonte": "archivio",
+  "affidabilita": "alta",
+  "note": "[aperta] Cartoncino del menù conservato negli Archivi Nazionali della Nuova Zelanda (rif. ACGO 8363 IA 31 8/120), foto su Flickr con licenza CC-BY; letto dall'immagine. Brindisi alla Regina e al governatore generale. L'annata dello champagne sembra 1955 ma la scritta è piccola (potrebbe essere 1953). Non è una cena per un ospite straniero: è un pranzo di Stato di commiato. Il solo vino neozelandese non compare: sherry, champagne e porto."
+ },
+ {
+  "paese": "Taiwan",
+  "data": "2025-06",
+  "ospitante": "Lai Ching-te (presidente di Taiwan)",
+  "ospite": "Bernardo Arévalo (presidente del Guatemala)",
+  "occasione": "Banchetto di Stato",
+  "luogo": "Ufficio presidenziale, Taipei",
+  "piatti": [
+   "Yuanyang xiaqiu 鴛鴦蝦球 (palline di gambero 'anatre mandarine', con gamberi del Guatemala; il nome simboleggia l'amicizia tra i due paesi)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.cna.com.tw/news/aipl/202602170100.aspx",
+   "https://english.president.gov.tw/news/7198"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Agenzia CNA (febbraio 2026): cita un solo piatto del banchetto, non il menù intero; il giorno esatto non è dato (Ufficio presidenziale: 5 giugno 2025, a mezzogiorno). Nessuna bevanda citata. Nel menù tipico si contano 6-7 piatti principali più frutta e dessert, senza pinne di squalo né nidi di rondine."
+ },
+ {
+  "paese": "Taiwan",
+  "data": "2025-11",
+  "ospitante": "Lai Ching-te (presidente di Taiwan)",
+  "ospite": "Feleti Teo (primo ministro di Tuvalu) e consorte",
+  "occasione": "Banchetto di Stato",
+  "luogo": "Ufficio presidenziale, Taipei",
+  "piatti": [
+   "Tonno obeso (大目鮪) scottato con olio 'hu-di' 壺底油 (piatto pensato per l'accordo di cooperazione sulla pesca firmato durante la visita)"
+  ],
+  "vini": [],
+  "fonti": [
+   "https://www.cna.com.tw/news/aipl/202602170100.aspx"
+  ],
+  "tipo_fonte": "stampa",
+  "affidabilita": "bassa",
+  "note": "[aperta] Agenzia CNA: un solo piatto citato, menù intero non pubblicato lì; traduzione del nome mia. Nessuna bevanda citata."
+ }
+]
